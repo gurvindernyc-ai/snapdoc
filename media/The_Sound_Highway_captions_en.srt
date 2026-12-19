@@ -1,0 +1,163 @@
+1
+00:00:00,800 --> 00:00:08,660
+In the spring of 1944, two scientists hung an underwater microphone from a research ship in the Atlantic.
+
+2
+00:00:08,660 --> 00:00:15,151
+A second ship dropped small explosive charges deep into the ocean, up to 900 miles away.
+
+3
+00:00:15,151 --> 00:00:17,652
+Every time, the sound arrived.
+
+4
+00:00:17,652 --> 00:00:20,213
+Clear, sharp, and unmistakable.
+
+5
+00:00:23,000 --> 00:00:25,687
+They had found a hidden highway for sound.
+
+6
+00:00:28,000 --> 00:00:31,970
+Sound travels about four times faster in water than in air.
+
+7
+00:00:31,970 --> 00:00:34,486
+But its speed changes with depth.
+
+8
+00:00:34,486 --> 00:00:38,009
+Near the surface, warm water carries sound quickly.
+
+9
+00:00:38,009 --> 00:00:41,588
+Deeper down, the water gets colder, and sound slows.
+
+10
+00:00:41,588 --> 00:00:45,111
+Deeper still, crushing pressure speeds it up again.
+
+11
+00:00:45,111 --> 00:00:50,591
+In between, often around a kilometre down, lies a layer where sound is slowest of all.
+
+12
+00:00:52,399 --> 00:00:55,580
+Sound waves bend toward slower water.
+
+13
+00:00:55,580 --> 00:01:04,278
+So sound that starts in this layer is bent back toward it, again and again, trapped like light inside a fibre optic cable.
+
+14
+00:01:04,278 --> 00:01:09,146
+Low pitched sounds can travel thousands of kilometres this way.
+
+15
+00:01:10,933 --> 00:01:14,169
+The United States Navy saw a lifesaving use.
+
+16
+00:01:14,169 --> 00:01:23,762
+A survivor on a life raft could drop a small charge into the sea, and listening stations on shore could find the raft from the arrival times of the sound.
+
+17
+00:01:23,762 --> 00:01:27,229
+The project was called Sound Fixing and Ranging.
+
+18
+00:01:27,229 --> 00:01:28,269
+SOFAR.
+
+19
+00:01:28,269 --> 00:01:30,581
+And the layer took its name.
+
+20
+00:01:32,366 --> 00:01:40,098
+In the Cold War, the Navy secretly laid long lines of hydrophones on the seafloor to listen for Soviet submarines.
+
+21
+00:01:40,098 --> 00:01:45,130
+The system, called SOSUS, stayed classified until 1991.
+
+22
+00:01:45,130 --> 00:01:51,021
+Its operators also heard a strange, repeating sound they called the Jezebel Monster.
+
+23
+00:01:51,021 --> 00:01:54,211
+It turned out to be fin and blue whales.
+
+24
+00:01:55,999 --> 00:02:01,061
+Whales had been using the channel all along, calling across hundreds of miles.
+
+25
+00:02:01,061 --> 00:02:07,134
+Then in 1997, hydrophones in the Pacific recorded an extremely loud, low sound.
+
+26
+00:02:07,134 --> 00:02:10,621
+People called it the Bloop, and theories ran wild.
+
+27
+00:02:10,621 --> 00:02:14,389
+Years later, NOAA scientists matched it to an icequake.
+
+28
+00:02:14,389 --> 00:02:17,482
+Antarctic ice, cracking and breaking apart.
+
+29
+00:02:19,266 --> 00:02:23,642
+In 1991, scientists tested the channel's limits.
+
+30
+00:02:23,642 --> 00:02:29,593
+From a ship near Heard Island, in the far southern Indian Ocean, they broadcast a low hum.
+
+31
+00:02:29,593 --> 00:02:35,252
+It was detected across the world's oceans, as far as 12,000 kilometres away.
+
+32
+00:02:35,252 --> 00:02:37,935
+The goal was a global thermometer.
+
+33
+00:02:37,935 --> 00:02:44,119
+Sound moves faster in warmer water, so tiny changes in travel time can reveal a warming ocean.
+
+34
+00:02:45,933 --> 00:02:52,396
+Today, hydrophones hang in the sound channel at monitoring stations built to detect nuclear tests.
+
+35
+00:02:52,396 --> 00:03:01,326
+In November 2017, two of them recorded an unusual signal near the last known position of the Argentine submarine ARA San Juan.
+
+36
+00:03:01,326 --> 00:03:07,907
+A year later, the submarine was found on the seabed, less than 20 kilometres from that location.
+
+37
+00:03:07,907 --> 00:03:11,021
+All 44 of its crew had been lost.
+
+38
+00:03:12,833 --> 00:03:14,792
+The ocean is not silent.
+
+39
+00:03:14,792 --> 00:03:20,832
+It is full of voices, carried around the world by a layer of water most people have never heard of.
+
+40
+00:03:20,832 --> 00:03:23,390
+We only had to learn how to listen.
+
+41
+00:03:23,390 --> 00:03:26,763
+Subscribe, for more stories from the hidden world.
