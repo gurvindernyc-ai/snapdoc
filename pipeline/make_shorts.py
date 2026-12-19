@@ -8,6 +8,10 @@ SW, SH, FPS = 1080, 1920, 30
 def plan_for(which):
     if which == 'deep':
         return R.scene_plan(), '/home/claude/The_Deep_Documentary.mp4'
+    if which == 'ep3':
+        sys.path.insert(0, '/home/claude/ep3'); sys.path.insert(0, '/home/claude/sofar'); import render3
+        old = os.getcwd(); os.chdir('/home/claude/ep3'); p = render3.scene_plan(); os.chdir(old)
+        return p, '/home/claude/ep3/Life_at_the_Bottom_of_the_World.mp4'
     sys.path.insert(0, '/home/claude/sofar'); import render2
     old = os.getcwd(); os.chdir('/home/claude/sofar'); p = render2.scene_plan(); os.chdir(old)
     return p, '/home/claude/sofar/The_Sound_Highway_Documentary.mp4'

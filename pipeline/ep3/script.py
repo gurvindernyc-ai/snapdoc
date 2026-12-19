@@ -1,0 +1,13 @@
+
+SCENES = [
+ ("s01_open", "For decades, scientists believed the deepest trenches on Earth were almost empty. Too dark, too cold, and too crushed by pressure for much to live there. Then a crewed submersible called Fendouzhe went down to look."),
+ ("s02_title", "This is life at the bottom of the world."),
+ ("s03_hadal", "Below six thousand metres lies the hadal zone. Narrow trenches, up to eleven kilometres deep, formed where one tectonic plate slides beneath another. Less than a thousandth of a percent of the deep seafloor has ever been seen directly."),
+ ("s04_expedition", "On an expedition to the Kuril Kamchatka Trench and the western Aleutian Trench, in the northwest Pacific, Fendouzhe made twenty three dives with scientists on board. On nineteen of them, the crew found something no one had ever seen."),
+ ("s05_colonies", "Vast colonies of tube worms with bright red tentacles, and dense beds of clams. Some patches held up to five thousand animals in a single square metre. They stretched along two thousand five hundred kilometres of trench, from five thousand eight hundred, to nine thousand five hundred and thirty three metres deep."),
+ ("s06_chemo", "No sunlight ever reaches this place, and very little food drifts down from above. Instead, methane and hydrogen sulfide seep up through faults in the seafloor. Microbes turn those chemicals into energy, and the animals depend on the microbes. It is called chemosynthesis."),
+ ("s07_record", "Before this, the deepest chemosynthetic community ever recorded lay at seven thousand four hundred and thirty four metres, in the Japan Trench. These colonies are more than two kilometres deeper. The discovery was published in the journal Nature, in July twenty twenty five."),
+ ("s08_feathers", "Then, in May twenty twenty six, the same research programme reported a second surprise, in the journal Science. After ninety eight dives across seven trenches, they found bare rock walls covered in tiny single celled creatures called rock feathers. Up to four thousand three hundred of them, in a patch just ten centimetres across."),
+ ("s09_ancient", "Most of the thirty two species they found were new to science. One, a tiny colonial animal living at nine thousand nine hundred and eighty one metres, belongs to a lineage first known from rocks of the age of dinosaurs. The researchers suggest the trenches may be a refuge for ancient life."),
+ ("s10_close", "The deepest places on Earth are not empty. They are alive, and we have only just started to look. Subscribe to Hadal Stories, and come back to the bottom of the world with us."),
+]
