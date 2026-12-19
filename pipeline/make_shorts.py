@@ -13,13 +13,21 @@ def plan_for(which):
     return p, '/home/claude/sofar/The_Sound_Highway_Documentary.mp4'
 
 def caption_imgs(spans):
+    from numfix import fix
     out = []
     for txt, a, b in spans:
-        from numfix import fix
         lines = textwrap.wrap(fix(txt), 32)
-        imgs = [text_img(l, "Bold", 50, color=(255, 255, 255)) for l in lines]
-        out.append((imgs, a, b))
+        chunks = [lines[i:i + 3] for i in range(0, len(lines), 3)]
+        tot = sum(len(' '.join(c)) for c in chunks); t = a
+        for c in chunks:
+            d = (b - a) * len(' '.join(c)) / tot
+            out.append(([text_img(l, "Bold", 50, color=(255, 255, 255)) for l in c], t, t + d)); t += d
     return out
+
+def fit(im, maxw=1000):
+    if im.shape[1] <= maxw: return im
+    k = maxw / im.shape[1]
+    return cv2.resize(im, (maxw, int(im.shape[0] * k)), interpolation=cv2.INTER_AREA)
 
 def make(which, sid, hook1, hook2, out, extra_pre=0.0):
     plan, src = plan_for(which)
@@ -33,8 +41,8 @@ def make(which, sid, hook1, hook2, out, extra_pre=0.0):
     for y in range(SH):
         u = y / SH; bg[y] = (np.array([0.13, 0.06, 0.02]) * (1 - u) + np.array([0.04, 0.01, 0.0]) * u) * 255
     bg = bg.astype(np.uint8)
-    h1 = text_img(hook1, "Black", 84, color=(255, 255, 255), display=True)
-    h2 = text_img(hook2, "Black", 84, color=(120, 225, 255), display=True)
+    h1 = fit(text_img(hook1, "Black", 84, color=(255, 255, 255), display=True))
+    h2 = fit(text_img(hook2, "Black", 84, color=(120, 225, 255), display=True))
     for im, y in ((h1, 250), (h2, 250 + h1.shape[0] + 6)):
         R.blend(bg, im, (SW - im.shape[1]) // 2, y)
     lock = R.brand_lockup(); R.blend(bg, lock, (SW - lock.shape[1]) // 2, 1640)

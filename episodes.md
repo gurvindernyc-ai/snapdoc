@@ -7,3 +7,8 @@
 | S1 | Mount Everest Fits Inside This Trench #shorts | Short from Ep1 | Metricool 475582380 | 2026-12-19 18:00 |
 | S2 | The Ocean's "Bloop" Mystery, Solved #shorts | Short from Ep2 | Metricool 475582398 | 2026-12-21 12:00 |
 | S3 | This Sound Was Heard 12,000 km Away #shorts | Short from Ep2 | Metricool 475582420 | 2026-12-23 18:00 |
+| S4 | We Know Mars Better Than This #shorts | Short from Ep1 | Metricool | 2026-12-20 12:00 |
+| S5 | 3 in 4 of These Animals Make Their Own Light #shorts | Short from Ep1 | Metricool | 2026-12-22 12:00 |
+| S6 | The Navy Heard a "Sea Monster" #shorts | Short from Ep2 | Metricool | 2026-12-24 12:00 |
+| S7 | Life Without Sunlight #shorts | Short from Ep1 | Metricool | 2026-12-25 12:00 |
+| S8 | Saved by an Underwater Sound #shorts | Short from Ep2 | Metricool | 2026-12-26 12:00 |
