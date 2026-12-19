@@ -15,3 +15,6 @@
 | 3 | We Found Life at the Bottom of the World (9,533 m Down) | Fendouzhe hadal-trench discoveries (Nature 2025, Science 2026) | Metricool 476245127 (thumbnail set) | 2026-12-26 15:00 |
 | S9 | Life Found 9.5 km Down #shorts | Short from Ep3 | Metricool 476224287 | 2026-12-27 12:00 |
 | S10 | "Rock Feathers" 10 km Deep #shorts | Short from Ep3 | Metricool 476224305 | 2026-12-28 12:00 |
+| S11 | No Sunlight. Still Alive. #shorts | Short from Ep3 | Metricool 476282550 | 2026-12-20 18:00 |
+| S12 | A Dinosaur-Age Lineage, Alive 10 km Down #shorts | Short from Ep3 | Metricool 476282564 | 2026-12-21 18:00 |
+| S13 | We've Seen Under 0.001% of the Deep Seafloor #shorts | Short from Ep3 | Metricool 476282575 | 2026-12-22 18:00 |
