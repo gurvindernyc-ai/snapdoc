@@ -12,6 +12,6 @@
 | S6 | The Navy Heard a "Sea Monster" #shorts | Short from Ep2 | Metricool | 2026-12-24 12:00 |
 | S7 | Life Without Sunlight #shorts | Short from Ep1 | Metricool | 2026-12-25 12:00 |
 | S8 | Saved by an Underwater Sound #shorts | Short from Ep2 | Metricool | 2026-12-26 12:00 |
-| 3 | We Found Life at the Bottom of the World (9,533 m Down) | Fendouzhe hadal-trench discoveries (Nature 2025, Science 2026) | Metricool 476224253 | 2026-12-26 15:00 |
+| 3 | We Found Life at the Bottom of the World (9,533 m Down) | Fendouzhe hadal-trench discoveries (Nature 2025, Science 2026) | Metricool 476245127 (thumbnail set) | 2026-12-26 15:00 |
 | S9 | Life Found 9.5 km Down #shorts | Short from Ep3 | Metricool 476224287 | 2026-12-27 12:00 |
 | S10 | "Rock Feathers" 10 km Deep #shorts | Short from Ep3 | Metricool 476224305 | 2026-12-28 12:00 |
