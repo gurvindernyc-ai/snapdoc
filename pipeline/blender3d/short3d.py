@@ -84,6 +84,10 @@ for f in range(int(T * FPS)):
     for big, small, a, b in labels:
         al = sstep(a, a + 0.5, t) * (1 - sstep(b - 0.5, b, t))
         if al > 0:
+            bw = max(big.shape[1], small.shape[1]) + 90; bh = big.shape[0] + small.shape[0] + 60
+            x0, y0 = (SW - bw) // 2, 980 - 25
+            roi = fr[y0:y0 + bh, x0:x0 + bw]
+            fr[y0:y0 + bh, x0:x0 + bw] = (roi * (1 - 0.55 * al)).astype(np.uint8)
             R.blend(fr, big, (SW - big.shape[1]) // 2, 980, al)
             R.blend(fr, small, (SW - small.shape[1]) // 2, 980 + big.shape[0] + 10, al)
     for imgs, a, b in caps:
