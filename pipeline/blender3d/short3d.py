@@ -53,15 +53,15 @@ grad[g0:, 0] = 1 - 0.65 * np.clip((np.arange(g0, SH) - g0) / 380, 0, 1)
 shade = (vig * grad)[:, :, None]
 grains = [cv2.resize(rng.normal(0, 3.0, (SH // 2, SW // 2)).astype(np.float32), (SW, SH)) for _ in range(6)]
 
-h1 = fit(text_img(cfg['hook'][0], "Black", 96, color=(255, 255, 255), display=True))
-h2 = fit(text_img(cfg['hook'][1], "Black", 96, color=(120, 225, 255), display=True))
+h1 = fit(text_img(cfg['hook'][0] or ' ', "Black", 96, color=(255, 255, 255), display=True))
+h2 = fit(text_img(cfg['hook'][1] or ' ', "Black", 96, color=(120, 225, 255), display=True))
 tag = text_img(cfg['tag'], "SemiBold", 24, color=(215, 230, 240), spacing=2)
 lock = R.brand_lockup(); sub = text_img("Full documentaries on the channel", "Regular", 36, color=(205, 228, 240))
 labels = []
 for L in cfg.get('labels', []):
     big = text_img(L['big'], "Black", 92, color=(120, 225, 255), display=True)
     small = text_img(L['small'], "SemiBold", 32, color=(225, 235, 245), spacing=2)
-    labels.append((big, small, L['t0'], L['t1']))
+    labels.append((big, small, L['t0'], L['t1'], L.get('y', 980)))
 
 tmpv = OUT.replace('.mp4', '.v.mp4')
 enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{SW}x{SH}', '-r', str(FPS), '-i', '-',
@@ -72,24 +72,24 @@ for f in range(int(T * FPS)):
     fr = shot_frame(i, t)
     if i + 1 < len(SHOTS) and t > SHOTS[i][2] - XF:
         al = sstep(SHOTS[i][2] - XF, SHOTS[i][2], t); fr = cv2.addWeighted(fr, 1 - al, shot_frame(i + 1, t), al, 0)
-    fr = snow(fr, t)
-    flick = 1 + 0.025 * math.sin(t * 7.1) + 0.015 * math.sin(t * 13.3 + 1)
+    if cfg.get('snow', True): fr = snow(fr, t)
+    flick = (1 + 0.025 * math.sin(t * 7.1) + 0.015 * math.sin(t * 13.3 + 1)) if cfg.get('flicker', True) else 1.0
     fr = np.clip(fr.astype(np.float32) * shade * flick + grains[f % 6][:, :, None], 0, 255).astype(np.uint8)
     if t < 0.5: fr = (fr * sstep(0, 0.5, t)).astype(np.uint8)
-    ah = 1 - sstep(3.6, 4.2, t)
+    ah = (1 - sstep(3.6, 4.2, t)) if cfg['hook'][0] else 0
     if ah > 0:
         R.blend(fr, h1, (SW - h1.shape[1]) // 2, 300, ah * sstep(0.2, 0.6, t))
         R.blend(fr, h2, (SW - h2.shape[1]) // 2, 300 + h1.shape[0] + 8, ah * sstep(0.4, 0.8, t))
     R.blend(fr, tag, (SW - tag.shape[1]) // 2, 150, 0.85 * sstep(0.5, 1.2, t))
-    for big, small, a, b in labels:
+    for big, small, a, b, ly in labels:
         al = sstep(a, a + 0.5, t) * (1 - sstep(b - 0.5, b, t))
         if al > 0:
             bw = max(big.shape[1], small.shape[1]) + 90; bh = big.shape[0] + small.shape[0] + 60
-            x0, y0 = (SW - bw) // 2, 980 - 25
+            x0, y0 = (SW - bw) // 2, ly - 25
             roi = fr[y0:y0 + bh, x0:x0 + bw]
             fr[y0:y0 + bh, x0:x0 + bw] = (roi * (1 - 0.55 * al)).astype(np.uint8)
-            R.blend(fr, big, (SW - big.shape[1]) // 2, 980, al)
-            R.blend(fr, small, (SW - small.shape[1]) // 2, 980 + big.shape[0] + 10, al)
+            R.blend(fr, big, (SW - big.shape[1]) // 2, ly, al)
+            R.blend(fr, small, (SW - small.shape[1]) // 2, ly + big.shape[0] + 10, al)
     for imgs, a, b in caps:
         if a - 0.05 <= t < b:
             al = sstep(a - 0.05, a + 0.15, t) * (1 - sstep(b - 0.15, b, t)); y = 1400
