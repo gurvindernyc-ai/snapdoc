@@ -4,7 +4,8 @@ from mathutils import Vector, Euler, Matrix
 args = sys.argv[sys.argv.index('--') + 1:]
 BLEND, SHOT = args[0], args[1]
 FR = 8
-RES = (768, 432)
+VERT = os.environ.get('VERT') == '1'
+RES = (432, 768) if VERT else (768, 432)
 bpy.ops.wm.open_mainfile(filepath=BLEND)
 S = bpy.context.scene
 ns = {}; exec(open('/home/claude/blend/scene_helpers.py').read(), ns)
@@ -91,7 +92,7 @@ CAM = S.camera
 tgt = bpy.data.objects.new('tgt', None); S.collection.objects.link(tgt)
 c = CAM.constraints.new('TRACK_TO'); c.target = tgt; c.track_axis = 'TRACK_NEGATIVE_Z'; c.up_axis = 'UP_Y'
 def cam_move(f0, f1, p0, p1, t0, t1, lens=26):
-    CAM.data.lens = lens
+    CAM.data.lens = lens * (0.8 if VERT else 1.0)
     for f, p, t in ((f0, p0, t0), (f1, p1, t1)):
         CAM.location = p; CAM.keyframe_insert('location', frame=f)
         tgt.location = t; tgt.keyframe_insert('location', frame=f)
@@ -173,6 +174,6 @@ if len(args) > 2 and args[2] == 'test':
     S.frame_start = S.frame_end = n // 2
 S.render.image_settings.file_format = 'JPEG'; S.render.image_settings.quality = 93
 S.render.use_overwrite = False; S.render.use_placeholder = True
-outd = f'/home/claude/a84/anim/{SHOT}/'; os.makedirs(outd, exist_ok=True)
+outd = f'/home/claude/a84/anim/{"v_" if VERT else ""}{SHOT}/'; os.makedirs(outd, exist_ok=True)
 S.render.filepath = outd
 t = time.time(); bpy.ops.render.render(animation=True); print('DONE', SHOT, n, round(time.time() - t, 1))
