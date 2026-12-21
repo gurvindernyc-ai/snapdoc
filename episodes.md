@@ -26,3 +26,4 @@
 | S18 | An Iceberg Broke Off. This Was Underneath #shorts | Vertical 3D Short from Ep4 (A-84) | Metricool 477895429 | 2026-12-28 18:00 |
 | S19 | Why Antarctic Animals Grow Huge #shorts | Vertical 3D Short from Ep4, polar gigantism (J Exp Biol 2012) | Metricool 477895452 | 2026-12-29 12:00 |
 | 5 | How Ice Carved a 1,300-Metre-Deep Valley \| Fjords Explained | Code-rendered fjord film (Sognefjord facts) | Metricool 477992763 (thumbnail set) | 2026-12-21 02:05 |
+| 6 | We Drained the Black Sea. What's at the Bottom Hasn't Rotted in 2,400 Years | Drain-format film: anoxic Black Sea, intact ancient wrecks (Black Sea MAP 2018, Ballard 2000/2001), flood debate, methane reefs (breakout score 86) — Blender 3D + motion graphics, 4:31, captions media/ep6_black_sea_captions.srt | Metricool 478725069 (thumbnail set) | 2026-12-22 15:00 |

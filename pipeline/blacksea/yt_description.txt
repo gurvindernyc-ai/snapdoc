@@ -17,8 +17,8 @@ Pull the plug on the Black Sea and go down metre by metre: the Bosphorus runs dr
 How this film was made: the coastline is real (global land mask data). The shape of the seafloor is a SCHEMATIC model built from published figures (maximum depth 2,212 m; about a quarter of the sea shallower than 100 m, mostly in the north-west), with the vertical scale exaggerated 25 times. The ships and reefs are 3D reconstructions made for this video, not expedition footage. For the real images, see Black Sea MAP (University of Southampton) and the papers below. Narration voice is AI-generated.
 
 Sources
-• University of Southampton (23 Oct 2018), "World's oldest intact shipwreck discovered" — Black Sea MAP, 65 wrecks, 2,000 km² surveyed, Greek ship ~400 BC at >2 km: https://www.southampton.ac.uk/archaeology/news/2018/10/23-oldest-intact-shipwreck-found.page
-• BBC News (23 Oct 2018), 23 m Greek merchant ship, >80 km off Burgas, rudder and rowing benches intact: https://www.bbc.co.uk/news/world-europe-45951132
+• University of Southampton (23 Oct 2018), "World's oldest intact shipwreck discovered" — Black Sea MAP, 65 wrecks, 2,000 km² surveyed, Greek ship ~400 BC at over 2 km: https://www.southampton.ac.uk/archaeology/news/2018/10/23-oldest-intact-shipwreck-found.page
+• BBC News (23 Oct 2018), 23 m Greek merchant ship, over 80 km off Burgas, rudder and rowing benches intact: https://www.bbc.co.uk/news/world-europe-45951132
 • Ballard et al. (2000), "Further evidence of abrupt Holocene drowning of the Black Sea shelf", Marine Geology 170 — paleoshoreline at 155 m off Sinop: https://doi.org/10.1016/S0025-3227(00)00108-0
 • Ballard et al. (2001), "Deepwater Archaeology of the Black Sea: The 2000 Season at Sinop, Turkey", American Journal of Archaeology 105(4) — intact ship at 324 m, ~450 AD: https://www.journals.uchicago.edu/doi/10.2307/507409
 • Ryan et al. (1997), "An abrupt drowning of the Black Sea shelf", Marine Geology 138: https://doi.org/10.1016/S0025-3227(97)00007-8
@@ -27,7 +27,7 @@ Sources
 • Aksu et al. (2022), Earth-Science Reviews review of the Outflow vs Flood hypotheses: https://www.sciencedirect.com/science/article/abs/pii/S0012825222000447
 • European Environment Agency, The Black Sea (2002) — ~87% anoxic, max depth 2,212 m: https://www.eea.europa.eu/en/analysis/publications/report_2002_0524_154909/regional-seas-around-europe/BlackSea.pdf
 • Black Sea Commission, The Black Sea in figures — volume 547,000 km³, max depth 2,212 m: https://www.blackseacommission.org/The%20Black%20Sea/Geography
-• Annual Review of Earth and Planetary Sciences (2026), "The Black Sea as an Extreme Habitat of Earth's Ocean" — shelf <100 m ≈25% of area; oxygen inventory −44% 1955–2015 and oxygen penetration 140 → 90 m (citing Capet et al. 2016, Biogeosciences): https://open.metu.edu.tr/bitstream/handle/11511/119792/annurev-earth-032524-011942.pdf
+• Annual Review of Earth and Planetary Sciences (2026), "The Black Sea as an Extreme Habitat of Earth's Ocean" — shelf under 100 m ≈25% of area; oxygen inventory −44% 1955–2015 and oxygen penetration 140 → 90 m (citing Capet et al. 2016, Biogeosciences): https://open.metu.edu.tr/bitstream/handle/11511/119792/annurev-earth-032524-011942.pdf
 • Michaelis et al. (2002), "Microbial Reefs in the Black Sea Fueled by Anaerobic Oxidation of Methane", Science 297: https://doi.org/10.1126/science.1072502
 • Science Advances (2021), sulfidic waters below ~150 m; largest anoxic marine basin: https://www.science.org/doi/10.1126/sciadv.abf6199
 
