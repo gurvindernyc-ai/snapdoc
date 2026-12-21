@@ -20,12 +20,14 @@ for name, cfg in SHORTS.items():
         off += b - a
     ass = ['[Script Info]', 'PlayResX: 1080', 'PlayResY: 1920', '', '[V4+ Styles]',
            'Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV',
-           'Style: C,Inter,62,&H00FFFFFF,&H00000000,&H80000000,1,1,5,0,2,70,70,430', '', '[Events]', 'Format: Layer, Start, End, Style, Text']
+           'Style: C,Inter,62,&H00FFFFFF,&H00000000,&H80000000,1,1,5,0,2,70,70,430', 'Style: E,Inter,64,&H00FFFFFF,&H00000000,&H10000000,1,3,28,0,5,60,60,0', '', '[Events]', 'Format: Layer, Start, End, Style, Text']
     for s0, s1, txt in ev: ass.append(f'Dialogue: 0,{ts(s0)},{ts(s1)},C,{txt}')
-    ass.append(f'Dialogue: 0,{ts(total)},{ts(total + endcard)},C,{{\\an5\\fs64}}Full documentary on Hadal Stories:\\N{{\\c&H55D8FF&}}The Loudest Animal on Earth\\NHunts in Total Darkness')
+    ass.append(f'Dialogue: 0,{ts(total)},{ts(total + endcard)},E,Full documentary on Hadal Stories:\\N{{\\c&H55D8FF&}}The Loudest Animal on Earth\\NHunts in Total Darkness')
     open(f'{B}/{name}.ass', 'w').write('\n'.join(ass))
-    parts = ''.join(f'[0:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}];[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS[a{i}];' for i, (a, b) in enumerate(segs))
-    cat = ''.join(f'[v{i}][a{i}]' for i in range(len(segs))) + f'concat=n={len(segs)}:v=1:a=1[vc][ac];'
+    parts = ''
+    cat = ''.join(f'[{i}:v][{i}:a]' for i in range(len(segs))) + f'concat=n={len(segs)}:v=1:a=1[vc][ac];'
+    ins = []
+    for a, b in segs: ins += ['-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', f'{B}/film_final.mp4']
     h1, h2 = cfg['head']
     fc = (parts + cat +
           f'[vc]tpad=stop_mode=clone:stop_duration={endcard}[vp];[ac]apad=pad_dur={endcard}[ap];'
@@ -34,6 +36,6 @@ for name, cfg in SHORTS.items():
           f"drawtext=fontfile={FONT}:text='{h1}':fontcolor=white:fontsize=78:x=(w-text_w)/2:y=300,"
           f"drawtext=fontfile={FONT}:text='{h2}':fontcolor=0xFFD24D:fontsize=78:x=(w-text_w)/2:y=395,"
           f"subtitles={B}/{name}.ass,format=yuv420p[vo]")
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{B}/film_final.mp4', '-filter_complex', fc, '-map', '[vo]', '-map', '[ap]',
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + ins + ['-filter_complex', fc, '-map', '[vo]', '-map', '[ap]',
                     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-b:a', '160k', '-r', '30', f'{B}/{name}.mp4'], check=True)
     print(name, round(total + endcard, 1), 's')

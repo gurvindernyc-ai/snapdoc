@@ -3,7 +3,7 @@ import sys, json, math, numpy as np, cv2, cairocffi as cairo
 sys.path.insert(0, '/home/claude/snapdoc/pipeline/spermwhale'); sys.path.insert(0, '/home/claude/sw')
 B = '/home/claude/sw'; W, H = 1920, 1080
 im = cv2.imread(f'{B}/anim/thumb/0022.jpg'); im = cv2.resize(im, (W, H)).astype(np.float32) / 255
-im = np.clip((im - 0.02) * 1.35, 0, 1)
+im = np.clip((im - 0.015) * 1.8, 0, 1) ** 0.9
 yy, xx = np.mgrid[0:H, 0:W]; vig = 1 - 0.55 * (((xx - W * 0.55) / W) ** 2 + ((yy - H / 2) / H) ** 2) * 2; im *= np.clip(vig, 0.25, 1)[..., None]
 m = json.load(open(f'{B}/anim/thumb/0022.json'))
 surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); buf = np.ndarray((H, W, 4), np.uint8, surf.get_data())
