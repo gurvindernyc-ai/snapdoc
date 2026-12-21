@@ -137,3 +137,35 @@ Multipliers are outlierkit's (views vs the channel's recent long-form median). "
 | Microbial reefs up to 4 m at methane seeps in anoxic water, NW | Michaelis et al. 2002, Science 297 | ✔ |
 | Oxygen inventory −44% 1955-2015; penetration 140 → 90 m | Capet et al. 2016 (cited in AnnRev 2026) | ✔ |
 | Survey covered < 1% of the sea | 2,000 km² / ~432,000 km² = 0.46% (computed) | ✔ |
+
+## 2026-12-21 — weekly pick: sperm whale, the sound angle (score 83)
+Highest unproduced 80+ after Black Sea (86, produced as Ep6): sperm whale (83) and Antarctica under the ice (83). Antarctica stays on hold so it doesn't cannibalise Ep4 (A-84, Dec 28). The sperm-whale lane is crowded, so per the round-2 note it is produced only with a unique angle: **sound**. It ties into Ep2 (SOFAR). The competitors (Depth Theory 10.7M, OctoLab, DEEPZO) sell danger and depth. None of them explains the nose as a sound machine, and none debunks the "stun gun" myth.
+
+### Developed concept
+- Title: The Loudest Animal on Earth Hunts in Total Darkness
+- Thumbnail: a dark-blue deep-sea frame with the sperm whale's head in profile (3D reconstruction, labelled). Glowing cyan sound arcs beam forward from the nose. Text: "LOUDEST ANIMAL ON EARTH". No invented creatures and no fake footage.
+- Hook (0–2 s): one click sounds on the first word, then "The loudest sound made by any animal on Earth... comes out of a nose."
+- Structure (~4:10): the claim → who (largest toothed whale, head ≈ 1/3) → the dive (45 min, 644–985 m average maximum depth) → darkness means listening (clicks ~80% of the dive) → inside the nose (phonic lips → spermaceti organ → air sac → junk → beam; the bent-horn model) → how loud (230+ dB re 1 µPa) plus an honest caveat about water vs air decibels and 10–20 km detection → the hunt (18 attempts per dive, squid 0.5 m, the buzz at ~9 m) → myth busted (no acoustic stunning) → codas (7 Pacific clans, identity codas) → the Dominica "phonetic alphabet" → meaning still unknown → close.
+
+### Fact-check (primary sources)
+| Claim in narration | Source | Status |
+|---|---|---|
+| Loudest sound known from any animal | Guinness World Records "Loudest animal sound" (sperm whale, 236 dB re 1 µPa) | ✔ |
+| Clicks measured at more than 230 dB (underwater) | Møhl et al. 2003, JASA 114:1143 (apparent source levels up to ~235–236 dB re 1 µPa rms, as cited by NOAA repository doc noaa:59240 and Guinness); Zimmer et al. 2005, JASA (229 dB peak, modelled) | ✔ ("more than 230") |
+| Largest toothed whale; male ~52 ft (16 m), 45 short tons (>40 t); head ≈ 1/3 of length | NOAA Fisheries species page | ✔ |
+| Typical dive ~45 min, ~9 min surface interval; average max depth 644 m (Gulf of Mexico) to 985 m (Atlantic) | Watwood et al. 2006, J. Anim. Ecol. 75:814 (37 whales, 198 dives) | ✔ |
+| Some dives far deeper, breath-holds over an hour | NOAA Fisheries feature "Sperm whales: revealing mysteries of the deep" | ✔ |
+| Regular clicking for ~80% of a dive (81%) | Watwood et al. 2006 | ✔ |
+| ~2 clicks per second (inter-click interval ~0.5 s) | Fais et al. 2016, Sci. Rep. 6:28562 | ✔ |
+| Sound path: phonic lips → spermaceti organ → frontal air sac → junk → forward beam ("bent horn") | Zimmer et al. 2005, JASA 117:1473 (supports Møhl's bent-horn model) | ✔ |
+| Narrow forward beam | Zimmer et al. 2005 (P1 directivity index ~27 dB) | ✔ |
+| Water dB ≠ air dB (different reference pressure, re 1 µPa vs 20 µPa) | standard acoustics; stated as a caveat, no conversion given | ✔ |
+| Clicks detectable 10–20 km away | NOAA Institutional Repository noaa:59240 | ✔ |
+| ~18 buzzes (catch attempts) per dive | Watwood et al. 2006 | ✔ |
+| Prey mostly squid ~0.5 m, 1–3 kg | Fais et al. 2016 | ✔ |
+| Buzz begins at ~9 m (median), about one body length; ICI drops from ~0.5 s to 10–20 ms | Fais et al. 2016 | ✔ |
+| Stunning hypothesis rejected; buzz source levels 20–40 dB lower | Fais et al. 2016 | ✔ |
+| 23,429 codas, 23 Pacific locations, 7 clans; identity codas mark the clan | Hersh et al. 2022, PNAS 119:e2201692119 | ✔ |
+| 8,719 codas off Dominica (2005–2018); rubato, ornamentation; "Sperm Whale Phonetic Alphabet"; ≥143 frequent rhythm–tempo combinations | Sharma et al. 2024, Nat. Commun. 15:3617 | ✔ |
+| Endangered (ESA) | NOAA Fisheries (description only) | ✔ |
+Deliberately left out: "the click could kill a human" and other unverified viral claims; any comparison to jet engines or rockets in air dB.
