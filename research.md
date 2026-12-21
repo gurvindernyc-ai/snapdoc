@@ -41,3 +41,11 @@ Rubric (out of 100): demand 30 · curiosity/emotion 25 · title+thumbnail 20 · 
 - Hook (0-2 s): "For centuries, 150 metres of ice sat over this seafloor. Then the ice broke away."
 - Structure: the break → the race (12 days) → the descent → the giants (polar gigantism) → the puzzle (food without sunlight) → what's still unknown
 - Sources: Schmidt Ocean Institute / Univ. Cambridge / UEA releases (2025); National Geographic (Mar 24 2025); polar gigantism: Woods et al. (Proc R Soc B 2008/2009), Antarctic Sun 2015.
+
+## Next candidate: brine pools (score 81) — fact notes, Dec 20
+- Gulf of Mexico "Jacuzzi of Despair" (found 2015, E/V Nautilus / Ocean Exploration Trust): ~1,000 m (3,300 ft) deep, ~25–30 m across, ~3.7 m (12 ft) deep, rises ~3 m above seafloor with a brine "waterfall"; 4–5x saltier than seawater, ~19 °C, no oxygen, H2S + methane; dead crabs/amphipods preserved on the rim. Sources: Oceanography paper (Wankel/Cordes), CS Monitor 2016, Discover Wildlife.
+- 2014: Alvin "landed" on a brine pool surface because the brine is so dense (Discover Wildlife).
+- Brine pools known in only three seas: Gulf of Mexico, Mediterranean, Red Sea (Purkis et al. 2022, Communications Earth & Environment).
+- NEOM Brine Pools, Gulf of Aqaba (2022, Univ. of Miami + OceanX): 1,770 m deep, ~2 km from shore, one 10,000 m² pool + three tiny ones; found in the last minutes of a dive; sediment holds ~1,000-year record of floods, tsunamis, earthquakes; microbes studied for antibacterial/anticancer molecules; analog for early Earth / life elsewhere.
+- Univ. of Mississippi review (Feb 2026, Marine and Petroleum Geology): pools as sources of lithium/rare earths and as models for life in space.
+- Hook idea: "There are lakes at the bottom of the ocean. Swim into one and you die." Visual: 3D seafloor lake with a shoreline and waves, ROV floating on the brine surface.
