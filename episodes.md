@@ -23,3 +23,5 @@
 | S16 | The Deepest Trash on Earth (3D) #shorts | Blender animated Short, plastic bag at 10,898 m (Marine Policy 2018) | Metricool | 2026-12-27 18:00 |
 | S17 | 2019 Was 8 Years Ago? Why Time Speeds Up #shorts | Motion graphics, time perception (Psych Reports 2005, Eur Review 2019, PLOS ONE 2020) | Metricool 477091981 | 2026-12-20 10:01 (moved up from Dec 29) |
 | 4 | An Iceberg Broke Off. Under It, a World Sealed for Centuries | A-84 seafloor (breakout score 83; Cambridge/UEA/SOI 2025) — 3D + motion graphics, 2:57 | Metricool 477808378 (thumbnail set) | 2026-12-28 15:00 |
+| S18 | An Iceberg Broke Off. This Was Underneath #shorts | Vertical 3D Short from Ep4 (A-84) | Metricool 477895429 | 2026-12-28 18:00 |
+| S19 | Why Antarctic Animals Grow Huge #shorts | Vertical 3D Short from Ep4, polar gigantism (J Exp Biol 2012) | Metricool 477895452 | 2026-12-29 12:00 |
