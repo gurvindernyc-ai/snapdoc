@@ -25,3 +25,4 @@
 | 4 | An Iceberg Broke Off. Under It, a World Sealed for Centuries | A-84 seafloor (breakout score 83; Cambridge/UEA/SOI 2025) — 3D + motion graphics, 2:57 | Metricool 477808378 (thumbnail set) | 2026-12-28 15:00 |
 | S18 | An Iceberg Broke Off. This Was Underneath #shorts | Vertical 3D Short from Ep4 (A-84) | Metricool 477895429 | 2026-12-28 18:00 |
 | S19 | Why Antarctic Animals Grow Huge #shorts | Vertical 3D Short from Ep4, polar gigantism (J Exp Biol 2012) | Metricool 477895452 | 2026-12-29 12:00 |
+| 5 | How Ice Carved a 1,300-Metre-Deep Valley \| Fjords Explained | Code-rendered fjord film (Sognefjord facts) | Metricool 477992763 (thumbnail set) | 2026-12-21 02:05 |
