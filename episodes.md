@@ -22,3 +22,4 @@
 | S15 | Oxygen Made in Total Darkness (3D) #shorts | Blender animated Short, dark oxygen (Nature Geoscience 2024) | Metricool | 2026-12-25 18:00 |
 | S16 | The Deepest Trash on Earth (3D) #shorts | Blender animated Short, plastic bag at 10,898 m (Marine Policy 2018) | Metricool | 2026-12-27 18:00 |
 | S17 | 2019 Was 8 Years Ago? Why Time Speeds Up #shorts | Motion graphics, time perception (Psych Reports 2005, Eur Review 2019, PLOS ONE 2020) | Metricool 477091981 | 2026-12-20 10:01 (moved up from Dec 29) |
+| 4 | An Iceberg Broke Off. Under It, a World Sealed for Centuries | A-84 seafloor (breakout score 83; Cambridge/UEA/SOI 2025) — 3D + motion graphics, 2:57 | Metricool 477808378 (thumbnail set) | 2026-12-28 15:00 |
