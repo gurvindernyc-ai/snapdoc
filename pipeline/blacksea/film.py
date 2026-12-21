@@ -91,7 +91,7 @@ def column(c, tt, mode):
     c.set_source(g); c.rectangle(x0, ox, x1 - x0, bot - ox); c.fill()
     c.set_source_rgba(0.85, 0.85, 0.3, 0.9); c.set_line_width(3); c.move_to(x0, ox); c.line_to(x1, ox); c.stroke()
     a = fade(tt, T0[mode], T1[mode], 0.4)
-    text(c, 'OXYGEN', x0 + 30, top + 60, 40, WHITE, a, center=False)
+    text(c, 'OXYGEN', x0 + 30, top + 60, 40, WHITE, a if mode != 's09' else a * (1 - ss(T0['s09'] + 1.5, T0['s09'] + 2.0, tt)), center=False)
     text(c, '~100 m', x1 + 20, ox + 12, 34, GOLD, a, center=False)
     text(c, '2,212 m', x1 + 20, bot, 34, DIM, a, center=False)
     text(c, 'Layer thickness not to scale', W / 2, H - 22, 22, DIM, a * 0.8, bold=False)
@@ -113,7 +113,7 @@ def column(c, tt, mode):
         for k in range(3):
             y = top + 25 + k * 22; off = (tt * 120) % 200
             c.move_to(x0 + 40 + off, y); c.line_to(x0 + 260 + off, y); c.stroke()
-        text(c, 'FRESHER RIVER WATER (DANUBE...) FLOATS ON TOP', W / 2 + 80, ox - 40, 34, WHITE, b1, box=True)
+        text(c, 'FRESHER RIVER WATER (DANUBE...) FLOATS ON TOP', W / 2, top - 40, 34, WHITE, b1, box=True)
         c.set_source_rgba(*GOLD, b2); c.set_line_width(10)
         for k in range(4):
             p = ((tt * 0.25 + k * 0.25) % 1.0)
@@ -167,7 +167,18 @@ NOTES = [  # (scene, start offset, end offset or None=scene end, lines)
  ('s16', 3.5, None, [('\u22122,212 m', 80, WHITE), ('the deepest point of the Black Sea', 32, WHITE)]),
  ('s18', 9.0, None, [('SURVEYED: < 1% OF THE SEAFLOOR', 44, WHITE)]),
 ]
+PR = np.random.default_rng(11); PX = PR.uniform(0, W, 260); PY = PR.uniform(0, H, 260); PZ = PR.uniform(0.2, 1, 260)
+BX = PR.uniform(500, 1500, 70); BS = PR.uniform(0.6, 1.4, 70); BP = PR.uniform(0, 1, 70)
+def particles(c, tt, reef=False):
+    for k in range(260):
+        z = PZ[k]; x = (PX[k] + tt * 6 * z) % W; y = (PY[k] + tt * 14 * z) % H
+        c.set_source_rgba(0.8, 0.82, 0.78, 0.05 + 0.18 * z); c.arc(x, y, 0.8 + 2.2 * z, 0, 6.283); c.fill()
+    if reef:
+        for k in range(70):
+            ph = (BP[k] + tt * 0.12 * BS[k]) % 1.0; x = BX[k] + 14 * math.sin(tt * 2 + k); y = 900 - ph * 950
+            c.set_source_rgba(0.85, 0.93, 1.0, 0.55 * (1 - ph)); c.set_line_width(2); c.arc(x, y, 3 + 4 * BS[k], 0, 6.283); c.stroke()
 def overlay(c, tt, L, kind):
+    if kind == '3D': particles(c, tt, reef=(T0['s15'] <= tt < T0['s16']))
     if kind == 'MG':
         if tt < T0['s10']:
             if tt < T0['s07']: debate(c, tt)
@@ -180,6 +191,11 @@ def overlay(c, tt, L, kind):
         c.set_source_rgba(0, 0, 0, 0.45 * ta); c.paint()
         text(c, 'WE DRAINED', W / 2, 470, 90, WHITE, ta, spacing=10); text(c, 'THE BLACK SEA', W / 2, 590, 120, WHITE, ta, spacing=10)
         text(c, 'HADAL STORIES', W / 2, 680, 30, DIM, ta, spacing=8)
+    ba = fade(tt, T0['s02'] + 7.5, T1['s02'] - 0.2, 0.45)
+    if ba > 0:
+        z = 1.0 + 0.05 * ss(T0['s02'], T0['s03'], tt); bx = W / 2 + (314 - W / 2) * z; by = H / 2 + (991 - H / 2) * z
+        c.set_source_rgba(*GOLD, ba); c.set_line_width(5); c.arc(bx, by, 34 + 6 * math.sin(tt * 4), 0, 6.283); c.stroke()
+        text(c, 'BOSPHORUS', bx + 60, by + 12, 34, GOLD, ba, center=False, box=True)
     for sid, a0, a1, lines in NOTES:
         st = T0[sid] + a0; en = (T0[sid] + a1) if a1 else T1[sid] - 0.2
         a = fade(tt, st, en, 0.45)
@@ -213,7 +229,7 @@ def render(t_from=0.0, t_to=None, out='/home/claude/bs/film_video.mp4', step=1):
         if im is None: buf[:] = 0; buf[..., 3] = 255
         else:
             g = (np.clip(im, 0, 1) * 255).astype(np.uint8); buf[..., :3] = g; buf[..., 3] = 255
-        c = cairo.Context(surf); overlay(c, tt, L, kind); surf.flush()
+        surf.mark_dirty(); c = cairo.Context(surf); overlay(c, tt, L, kind); surf.flush()
         p.stdin.write(buf.tobytes())
         if n % 300 == 0: print('t', round(tt, 1), flush=True)
     p.stdin.close(); p.wait()

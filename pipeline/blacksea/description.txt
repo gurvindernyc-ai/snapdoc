@@ -2,7 +2,19 @@ We Drained the Black Sea. What's at the Bottom Hasn't Rotted in 2,400 Years
 
 Pull the plug on the Black Sea and go down metre by metre: the Bosphorus runs dry, a drowned Ice Age shelf appears, an ancient beach 155 m down, the line where oxygen ends, a Byzantine trading ship intact at 324 m, the world's oldest intact shipwreck more than 2 km down, and reefs built by microbes that eat methane.
 
-CHAPTERS_PLACEHOLDER
+0:00 Pull the plug
+0:12 One door: the Bosphorus
+0:36 −100 m: the drowned shelf
+0:49 −155 m: an ancient beach
+1:05 Sudden flood or slow rise?
+1:31 The line where oxygen ends
+2:12 −324 m: the first ship
+2:37 60+ wrecks
+2:56 The oldest intact shipwreck
+3:24 Reefs that eat methane
+3:41 −2,212 m: the bottom
+3:49 A dead zone that is growing
+4:07 Let the water back in
 
 How this film was made: the coastline is real (global land mask data). The shape of the seafloor is a SCHEMATIC model built from published figures (maximum depth 2,212 m; about a quarter of the sea shallower than 100 m, mostly in the north-west), with the vertical scale exaggerated 25 times. The ships and reefs are 3D reconstructions made for this video, not expedition footage. For the real images, see Black Sea MAP (University of Southampton) and the papers below. Narration voice is AI-generated.
 

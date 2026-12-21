@@ -7,6 +7,7 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene; sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'; sc.cycles.samples = SPP; sc.cycles.use_denoising = True
 sc.render.resolution_x, sc.render.resolution_y = RW, RH; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - High Contrast'
 sc.frame_start, sc.frame_end = 1, NF
+sc.render.use_persistent_data = True
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs['Color'].default_value = (0.0, 0.004, 0.008, 1)
 def mat(name, col, rough=0.9, bump=0.0, scale=20.0, wave=False):
     m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; b = nt.nodes['Principled BSDF']
@@ -55,6 +56,7 @@ def hull(L=23.0, B=6.4, D=2.4, wood=(0.16, 0.10, 0.06), name='hull'):
         x = -L*0.32 + k*L*0.075; u = x/L+0.5; bw = B/2*max(0.02, (1-abs(2*u-1)**2.2))**0.55
         bpy.ops.mesh.primitive_cube_add(size=1, location=(x, 0, D*0.62)); bb = bpy.context.object; bb.scale = (0.28, bw*1.85, 0.09); add(bb, wm); parts.append(bb)
     bpy.ops.mesh.primitive_cylinder_add(radius=0.16, depth=12.0, location=(-L*0.04, 0, D*0.6+6.0)); mast = bpy.context.object; add(mast, wm); parts.append(mast)
+    if name == 'hull': mast.location = (-L*0.05, B*0.12, D*0.75); mast.rotation_euler = (0, math.radians(86), math.radians(4))
     for sgn in (-1, 1):   # twin steering oars at the stern quarter
         bpy.ops.mesh.primitive_cube_add(size=1, location=(L*0.43, sgn*(B*0.36), D*0.55)); r = bpy.context.object
         r.scale = (0.12, 0.5, 2.6); r.rotation_euler = (0, math.radians(-28), 0); add(r, wm); parts.append(r)
@@ -82,21 +84,19 @@ def campath(p0, p1, tgt0, tgt1):
         cam.keyframe_insert('location', frame=f); cam.keyframe_insert('rotation_euler', frame=f); cam.data.keyframe_insert('dof.focus_distance', frame=f)
 if mode == 'greek':
     seabed(col=(0.045, 0.04, 0.036))
-    h = hull(); h.rotation_euler = (math.radians(74), 0, math.radians(18)); h.location = (0, 0, 1.6)
+    h = hull(); h.rotation_euler = (math.radians(52), 0, math.radians(18)); h.location = (0, 0, 1.3)
     # partially sunk into mud
-    spot((-8, -14, 14), (0, 0, 1), 16000, 42); spot((10, -12, 12), (2, 0, 1), 10000, 42, (1.0, 0.92, 0.8)); spot((0, 10, 12), (0, 0, 1), 4000, 50, (0.6, 0.75, 1.0))
-    snow(450, (50, 50, 16))
+    spot((-8, -14, 14), (0, 0, 1), 16000, 42); spot((10, -12, 12), (2, 0, 1), 10000, 42, (1.0, 0.92, 0.8)); spot((-10, 14, 12), (0, 0, 1), 14000, 45, (0.85, 0.9, 1.0)); spot((8, 12, 10), (0, 0, 1), 6000, 45, (1.0, 0.9, 0.8))
     if os.environ.get('ALT'):
-        campath((6, -9, 2.4), (9, -6, 2.0), (6, 0, 1.6), (9.5, 0, 1.3))
+        campath((-2, -13, 13), (5, -12, 12), (-1, 0, 1.0), (4, 0, 1.0))
     else:
-        campath((-13, -17, 3.6), (-1, -19, 2.8), (0, 0, 1.2), (2, 0, 1.0))
+        campath((-9, -21, 19), (7, -21, 18), (-1, 0, 1.0), (1, 0, 1.0))
 elif mode == 'sinop':
     seabed(col=(0.07, 0.065, 0.055), slope=0.12)
     h = hull(L=16, B=5, D=2.0, wood=(0.13, 0.085, 0.05), name='sin'); h.location = (0, 0, -0.6); h.rotation_euler = (math.radians(6), math.radians(-4), math.radians(-30))
     for ch in h.children:
         if ch.dimensions.z > 8: ch.scale.z = 0.55; ch.location.z -= 1.6   # broken mast stump
     spot((-6, -12, 10), (0, 0, 0), 6000, 45); spot((8, -9, 9), (0, 0, 0), 4000, 45, (1.0, 0.9, 0.78))
-    snow(350, (40, 40, 14), -1)
     campath((14, -16, 5), (4, -18, 3.2), (0, 0, 0.5), (-1, 0, 0.6))
 elif mode == 'reef':
     seabed(col=(0.06, 0.055, 0.05))
@@ -108,12 +108,6 @@ elif mode == 'reef':
         tx = bpy.data.textures.new('t', 'CLOUDS'); tx.noise_scale = 0.4; dm = o.modifiers.new('d', 'DISPLACE'); dm.texture = tx; dm.strength = 0.35
         o.data.materials.append(mm if k % 3 else cm)
         for p in o.data.polygons: p.use_smooth = True
-    # methane bubbles rising
-    bm_ = mat('bub', (0.9, 0.95, 1.0), 0.05); bm_.node_tree.nodes['Principled BSDF'].inputs['Transmission Weight'].default_value = 1.0
-    for k in range(60):
-        x, y = rng.normal(0, 4), rng.normal(0, 4); z0 = rng.uniform(0, 6)
-        bpy.ops.mesh.primitive_uv_sphere_add(radius=rng.uniform(0.04, 0.1), location=(x, y, z0)); o = bpy.context.object; o.data.materials.append(bm_)
-        o.keyframe_insert('location', frame=1); o.location.z = z0 + rng.uniform(4, 7); o.keyframe_insert('location', frame=NF)
     spot((-7, -11, 9), (0, 0, 1.5), 7000, 50); spot((8, -9, 8), (0, 0, 1.5), 4500, 50, (1.0, 0.85, 0.75))
     campath((-10, -15, 3.0), (2, -14, 2.4), (0, 0, 1.6), (0.5, 0, 1.8))
 for o in sc.objects:

@@ -108,3 +108,32 @@ Multipliers are outlierkit's (views vs the channel's recent long-form median). "
 | 24 | Ancient Egypt after dark | 15 | 15 | 12 | 5 | 1 | 48 | off-brand. |
 | 25 | Why humans started wearing clothes | 20 | 12 | 10 | 4 | 1 | 47 | off-brand. |
 | 26 | Saudi/desert water engineering | 22 | 12 | 12 | 6 | 1 | 53 | off-brand. |
+
+### Developed concept (86): We Drained the Black Sea
+- Title: We Drained the Black Sea. What's at the Bottom Hasn't Rotted in 2,400 Years
+- Thumbnail: half-drained Black Sea basin; on the dark mud floor an intact ancient wooden ship lit by a single beam; text "2,400 YEARS. STILL INTACT." (ship = the real 23 m Greek wreck, shown as reconstruction; no invented creatures/treasure).
+- Hook (0-2 s): water level already falling on the real coastline + "Pull the plug on the Black Sea... and the ships at the bottom are still there."
+- Structure (depth countdown, ~4:30): 0 m one door (Bosphorus) → −50 m cut off → −100 m the drowned NW shelf (~25% of seafloor) → −155 m ancient beach off Sinop + flood debate (both sides) → ~−100 m line where oxygen ends, 87% dead water, why (layers) → −324 m Byzantine ship intact (Sinop D) + why no shipworms → Black Sea MAP 60+ wrecks → >2,000 m oldest intact shipwreck (~400 BC) → methane-eating microbial reefs → −2,212 m bottom → oxygen layer thinning 140→90 m → refill; <1% surveyed.
+- Edge vs competitors: no Black Sea drain exists; Hadal angle = the dead deep; honest flood-debate framing (most channels sell "Noah's flood" as fact).
+
+### Fact-check (primary sources)
+| Claim in narration | Source | Status |
+|---|---|---|
+| Volume ~547,000 km³; max depth 2,212 m | Black Sea Commission figures; EEA 2002 | ✔ |
+| Bosphorus shallowest point < 40 m (sill −37 m) | Aksu et al. 2022 (Earth-Sci Rev) | ✔ |
+| ~25% of area shallower than 100 m, mostly NW shelf | Annual Review Earth Planet Sci 2026 | ✔ |
+| Ice-age Black Sea was a lake | Ryan 1997; Yanko-Hombach 2007; Aksu 2022 (all agree lake/brackish lake) | ✔ |
+| Ancient beach 155 m down off Sinop | Ballard et al. 2000, Marine Geology 170 | ✔ |
+| Ryan & Pitman 1997 catastrophic flood, >100,000 km²; linked to flood stories | Ryan et al. 1997 abstract; Ryan & Pitman 1998 book (per Aksu 2022) | ✔ |
+| Others: slower rise / much smaller flood / none; still disputed | Giosan et al. 2009 (WHOI); Yanko-Hombach 2007; Aksu 2022 | ✔ |
+| No oxygen below roughly 100 m; H2S | Black Sea Commission (≤150 m); Capet 2016 via AnnRev (90 m in 2015); Murray 1989 Nature | ✔ ("roughly") |
+| ~87% of volume anoxic; largest anoxic marine basin | EEA 2002 (87%); Sci Adv 2021 ("largest existing anoxic marine basin") | ✔ |
+| Layers: river water on top, Mediterranean water below, barely mix | LiveScience/Black Sea MAP; Sci Adv 2021 (permanent halocline) | ✔ |
+| Intact ship at 324 m off Sinop, ~450 AD, found 2000 by Ballard team | Ballard et al. 2001, AJA 105(4) | ✔ |
+| Wood-borers need oxygen, absent here | Black Sea MAP statements (LiveScience 2018) | ✔ |
+| 2015-2017 survey, 2,000 km², 60+ wrecks incl. Roman amphora traders, 17th-c Cossack fleet | Univ. of Southampton 2018 (65); BBC (67) | ✔ ("more than sixty") |
+| Greek merchant ship ~400 BC, 23 m, >2 km deep, >80 km off Burgas, mast/rudder/benches | Southampton 2018; BBC 2018; Guardian 2018 | ✔ |
+| Oldest intact shipwreck known; type previously only seen on Greek pottery | Southampton 2018 | ✔ |
+| Microbial reefs up to 4 m at methane seeps in anoxic water, NW | Michaelis et al. 2002, Science 297 | ✔ |
+| Oxygen inventory −44% 1955-2015; penetration 140 → 90 m | Capet et al. 2016 (cited in AnnRev 2026) | ✔ |
+| Survey covered < 1% of the sea | 2,000 km² / ~432,000 km² = 0.46% (computed) | ✔ |
