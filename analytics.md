@@ -22,3 +22,29 @@ Notes
 - Shorts are getting a small Shorts-feed trickle (19-84 views each in 1-2 days); the long-form documentary has 7 views. Too early (and too little data) to call any winner.
 - The Ep2 Metricool post 475597963 (Dec 23 12:00) is a draft, so it will not create a duplicate of the YouTube-scheduled UTn71mtnzQc. No change made.
 - Ep5 (fjord) is 53 s long but was published as a regular video; it went public at 07:05 UTC today with 0 views so far.
+
+## 2026-12-22 (pulled ~13:30 UTC, range last 30 days incl. today)
+
+Channel: HadalStories — subscribers 4 (+1 vs Dec 21), lifetime views 313 (+137), public videos 8 (Data - Channel).
+
+| Video | ID | Published (UTC) | Views (Data API) | Likes | Comments | Analytics: views / engaged views / avg view duration / avg % viewed / subs gained / shares |
+|---|---|---|---|---|---|---|
+| A Dinosaur-Age Lineage, Alive 10 km Down #shorts | -CvprxTMfxQ | 2026-12-21 23:05 | 420 | 1 | 0 | not available yet |
+| The Ocean's "Bloop" Mystery, Solved #shorts | tAAzpXzfeL4 | 2026-12-21 17:13 | 121 | 1 | 0 | not available yet |
+| Mount Everest Fits Inside This Trench #shorts | pjJ9E2LjUhg | 2026-12-19 23:04 | 88 | 2 | 0 | 59 / 17 / 17.6 s / 101.5% / 0 / 0 (5 min watched) |
+| We Know Mars Better Than Our Own Seafloor #shorts | SiScW8CJ_8E | 2026-12-20 17:04 | 67 | 2 | 0 | not available yet |
+| 2019 Was 8 Years Ago. Why Does Time Speed Up? #shorts | atAseKIpdSg | 2026-12-20 15:05 | 37 | 1 | 0 | not available yet |
+| No Sunlight. Still Alive. #shorts | -Y3VZSnj8BA | 2026-12-20 23:03 | 27 | 1 | 0 | not available yet |
+| What Lives 11 km Under the Ocean? \| The Deep (Documentary) | vb_S-V32k0o | 2026-12-19 17:00 | 7 | 2 | 0 | 5 / 4 / 0 s / 11.1% / 0 / 0 |
+| How Ice Carved a 1,300-Metre-Deep Valley \| Fjords Explained | slWJfFmmCAQ | 2026-12-21 07:05 | 2 | 0 | 0 | not available yet |
+| The Ocean's Secret Sound Highway (private, YouTube-scheduled Dec 23) | UTn71mtnzQc | — | 1 | 1 | 0 | 1 / 1 / 60 s / 39.7% / 0 / 0 |
+| The Loudest Animal on Earth (private, YouTube-scheduled Dec 30) | E3QOXgBoAlE | — | 0 | 0 | 0 | not available yet |
+
+Traffic source (analytics, all videos, rows returned): SHORTS 50, YT_CHANNEL 9, YT_OTHER_PAGE 3, YT_SEARCH 2, SUBSCRIBER 1, NO_LINK_OTHER 0. Browse features / suggested: not available yet.
+Impressions and click-through rate: not available through this tool.
+Comments: the Comments table returned no rows, so there was nothing to reply to.
+
+Notes
+- Over-performer: "A Dinosaur-Age Lineage, Alive 10 km Down" got 420 views in ~14 h, about 5x the next-best Short over a longer time. Its framing (deep time + "still alive" + a hard number) is the same tension the Baikal film uses.
+- The long-form documentaries are not getting traffic yet: Ep1 has 7 views after 3 days, and the analytics rows say 11% average viewed. Ep5 (fjord) has 2 views. Shorts get the Shorts-feed trickle; long-form has no browse or suggested traffic yet. This is normal for a 4-subscriber channel, but it is the main thing to watch on Ep6 (Black Sea drain), which publishes today at 20:00 UTC.
+- The Metricool schedule was checked: 19 pending posts, nothing failed. Ep6 (478725069) is still pending for 15:00 ET today.

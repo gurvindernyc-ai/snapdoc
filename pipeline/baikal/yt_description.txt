@@ -1,0 +1,41 @@
+Pull the plug on Lake Baikal, the deepest lake on Earth, and go down metre by metre: the Angara runs dry, Proval Bay (the land an earthquake sank in 1862) appears, the lake splits into three deep basins, a see-through fish that is 40% fat, the only seal that lives only in fresh water, methane "ice" in the mud, a neutrino telescope hanging in the dark, and finally the deepest point of any lake: 1,642 m down, 1,186 m below sea level. Unlike the Black Sea, Baikal has oxygen all the way to the bottom. Here's why.
+
+How this was made: the shoreline (including Olkhon island) is real (GSHHS high-resolution data). Lakebed depths are a schematic built from the published basin maxima, not a survey map. Vertical scale is exaggerated 6x. Fish, seal, hydrate and telescope scenes are 3D reconstructions, not expedition footage. Narration is synthetic (Kokoro TTS).
+
+Chapters
+0:00 Pull the plug
+0:14 The biggest lake by volume
+0:36 One river out
+0:46 Proval Bay: the 1862 collapse
+1:05 Three deep basins
+1:17 The see-through fish
+1:40 A seal 3,000 km from the sea
+1:57 Methane ice and oil seeps
+2:22 Why Baikal is not dead
+2:38 Water that plunges to the floor
+3:00 A telescope in the lake
+3:26 -1,642 m
+3:38 The real bottom
+3:57 A world of its own
+4:09 Refilling Baikal
+
+Sources
+- Limnological Institute SB RAS / INTAS bathymetric project: maximum depth 1,642 m (53°14'59"N 108°05'11"E); basin maxima 1,461 / 1,642 / 904 m; volume 23,615.39 km3; surface 455.5 m a.s.l. (lin.irk.ru/intas_eng/morphometry.htm)
+- UNESCO World Heritage Centre, Lake Baikal (whc.unesco.org/en/list/754): oldest (25 million years); ~20% of the world's unfrozen fresh water
+- USGS Fact Sheet "Lake Baikal: A Touchstone for Global Change and Rift Studies" (pubs.usgs.gov/fs/baikal): as much water as the Great Lakes combined; sediments > 7 km; rift floor perhaps 8-9 km; oxygenated throughout
+- IUCN World Heritage Outlook, Lake Baikal: at least 2,640 animal species, ~56% endemic
+- Britannica, Lake Baikal: 330+ inflowing rivers, single outflow (Angara); 1862 earthquake flooded ~200 km2, forming Proval Bay
+- Sedimentation in Proval Bay after catastrophic flooding of the coastal plain in 1862 (2007 study, geologyscience.ru repository): ~200 km2 of the Tsagan steppe flooded
+- Lake Baikal Transboundary Diagnostic Analysis (UNDP/GEF): 336 rivers, river inflow 57.77 km3/yr, residence time > 300 years
+- Sideleva (2002/2003) via IUCN Red List, Comephorus baikalensis: fat up to 40% of wet weight, viviparous; Jakubowski (2003) J. Anatomy: no swim bladder; Starikov (1977) via Limnology & Freshwater Biology (2022): oilfishes ~3/4 of fish biomass
+- Baikal seal genome paper, Genes (2023): the only exclusively freshwater pinniped; how and when it reached Baikal is unresolved
+- Kuzmin et al. (2000), Ann. N.Y. Acad. Sci.: first gas hydrates in Baikal sediments, 1997 borehole at 1,433 m water depth
+- "Gas hydrate of Lake Baikal: Discovery and varieties", J. Asian Earth Sciences (2013): Baikal is the only freshwater lake with gas hydrates in its sediments
+- AGU Fall Meeting 2009 abstract OS31A-1195 (multibeam survey of Lake Baikal): hydrates stable below ~375 m water depth; oil seeps (Gorevoy Utes); rift extension ~4 mm/yr
+- Weiss et al. (1991), Nature 349: deep-water renewal in Lake Baikal
+- Schmid et al. (2008), Geophysical Research Letters: intrusions of 50-100 km3 renew the deep water
+- Tsimitri et al. (2015), J. Geophysical Research Oceans: deep-water renewal events; bottom water ~3.3-3.4 C
+- Baikal-GVD collaboration (JINR, baikalgvd.jinr.ru): site depth 1,366 m, deployed from the ice, 0.8 km3 in 2026
+- Black Sea oxygen figure from our previous film (Black Sea Commission; Capet et al. 2016)
+
+#LakeBaikal #DeepestLake #Documentary #Science #Siberia

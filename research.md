@@ -169,3 +169,89 @@ Highest unproduced 80+ after Black Sea (86, produced as Ep6): sperm whale (83) a
 | 8,719 codas off Dominica (2005–2018); rubato, ornamentation; "Sperm Whale Phonetic Alphabet"; ≥143 frequent rhythm–tempo combinations | Sharma et al. 2024, Nat. Commun. 15:3617 | ✔ |
 | Endangered (ESA) | NOAA Fisheries (description only) | ✔ |
 Deliberately left out: "the click could kill a human" and other unverified viral claims; any comparison to jet engines or rockets in air dB.
+
+## 2026-12-22 — round 3 (25 opportunities)
+
+### New evidence (real numbers from YouTube watch/channel pages via web fetch, and outlierkit.com channel pages, retrieved Dec 22 2026)
+"x subs" = views divided by channel subscribers (used where outlierkit has no page). Videos marked AI = YouTube's own "Made with AI" label on the page.
+- **Drain format still accelerating (Oct-Dec 2026):** Longitude Lab (5.16K subs) "We Drained the Sea Around India. Here's What It Was Hiding" 1,502,207 views, Nov 29 (~291x subs, AI). Contour Atlas (1.6K) "We Drained the Chesapeake Bay..." 245,119, Oct 27 (~153x). Greenstone Europe (7.29K) "We Drained Loch Ness..." 227,873, Nov 10 (~31x, AI) and "...North Sea..." 136,611, Nov 5 (AI). Fifty Below (3.69K) "We Drained San Francisco Bay..." 165,665, Nov 15 (~45x, AI). Map Tally (1.02K) "We Drained the Ocean Until Only 1 Island Was Left" 70,464, Oct 29 (~69x). Geography Code English Channel now 699K. Weak one: Lost With Steve Europe (3.72K) Irish Sea 51,830 (~14x). Pattern of winners: depth countdown chapters ("The first few metres", "Off the edge", "The last thing").
+- **Lake Baikal / "deepest lake" is a breakout lane:** Anton (@AntonVelthouse, 7.79K subs) "Exploring The Deepest Lake On Earth" 2,705,092 views, Oct 28 2026 — his other recent uploads have 1.9K-3.9K views, so this is roughly 700-1,400x his normal. New Nature (236K) "Why the Deepest Lake on Earth Will Cause a Global Crisis" 4,949,090, Sep 4 (~21x subs). SupremeSeas (4.89K) "Why We Can't Truly Explore Lake Baikal" 419,846, Oct 29 (~86x). Wildlife Archive (1.6K) "Nothing About Lake Baikal is Normal" 119,331, Aug 19 (~75x). Weak: Sleepless Documentaries (2.74K, AI) Baikal oil/methane 7,626. **No "drained Lake Baikal" video found** (web + YouTube searches).
+- Seas that drained/refilled: Deep Science with Mark Watts (50.5K) "The Moment the Atlantic Filled a Desert" 4,980,349, Aug 22 (~99x subs) — the refill flood spectacle works, unlike Mr. Science's dry-geology Messinian (0.02x, round 2). Red Sea: no drain video; KAUST Red Sea dried-up story only 572 views on a 2.33K channel; That Is Interesting Red Sea drain plan 97K (2019).
+- Remote/bottomless places: Sleepless Documentaries (2.74K, AI) "America's Most Disturbing Hole Has No Known Bottom" (Devils Hole) 397,278, Oct 14 (~145x); Capital Offense (2.93K) "Bouvet Island" 207,821, Dec 4 (~71x); Sargasso Films (3.67K) Point Nemo 61,384 (~17x); LetsGoSwimmin' "Why We Can't Truly Explore the Blue Hole" 1.5M (2mo); Wildography blue hole 298K; BeyondTheGreen "What They Found in The Deepest Cave on Earth" 383K; Top Fives "10 Places Humans SEALED SHUT" 2.9M.
+- Big doc channels: BeyondTheBlue (now 225K) "Why We Can't Truly Explore the Antarctic Ocean" 946,481 (Aug 17); TheBioGuys Antarctica "nightmare world" now 1.2M; Depth Theory "Why You'd Never Want To Meet A Leopard Seal" 1.8M (2.6x); Scary Interesting "Glaciers Are Terrifying" 1.1M in 12 days (~1.5x of its 719K median); Yesterday "Why the Mariana Trench Still Terrifies Scientists" 4.1M (4mo).
+- Off-brand outliers (pattern only): AfterCore (1.41K) Chernobyl sarcophagus 322,355 in 19 days (~229x); Uncharted Mysteries "Greatest Archaeological Discoveries of 2026" 853K; Prehistoric Cole (6.4K, AI) "The Lost Lands Under The Ocean Nobody Talks About" 167,417 (~26x); BRIGHT SIDE Zealandia 34K on 44.7M subs (flop).
+- Fresh science checked: golden orb identified as the cuticle base of the deep-sea anemone Relicanthus daphneae (NOAA/Smithsonian, Apr 2026, bioRxiv preprint); an animal at up to ~9,100 m in the Ryukyu Trench that experts could not assign to any phylum (Jamieson et al. 2026, Minderoo-UWA). No YouTube outlier numbers found for either.
+- Our own channel (Windsor, Dec 22): best Short so far "A Dinosaur-Age Lineage, Alive 10 km Down" 420 views in ~14 h; "Bloop" 121. Deep-time + "still alive" framing beat pure-depth facts.
+
+### Why "We Drained Lake Baikal" should work (from titles, descriptions, chapters of the winners)
+- Click: the drain spectacle (proven on 1-8K-sub channels) applied to the single most searched "deepest" water body of the autumn ("deepest lake on Earth": 2.7M, 4.9M, 419K). Nobody has drained it yet.
+- Watch: a 1,642 m countdown with a reveal at each depth, plus a built-in puzzle that pays off late (why the deep water is still oxygenated, the opposite of Ep6's Black Sea).
+- Share: oddities people repeat (a seal 3,000 km from the sea, a see-through fish that is 40% fat, a neutrino telescope hanging in the lake, "the real bottom is 7 km of mud lower").
+
+### Scores (D30 C25 T20 V15 O10)
+| # | Topic | D | C | T | V | O | Total | Evidence / notes |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **We Drained Lake Baikal (deepest lake on Earth)** | 29 | 23 | 19 | 11 | 7 | **89** | Two independent proven signals: drain format (291x, 153x, 69x, 45x subs) + Baikal (2.7M at ~700x+ the channel's normal, 4.95M, 419K at 86x). No Baikal drain exists. V capped at 11: real GSHHS shoreline, but depths are schematic from published basin maxima (no bathymetry grid reachable). O 7: Baikal itself is crowded; the drain + Black Sea contrast is the edge. DEVELOPING. |
+| 2 | We Drained the Red Sea (brine pools, dried 6.2 Ma, refilled) | 26 | 22 | 18 | 11 | 7 | **84** | Up from 81: refill spectacle proven (4.98M). Next drain candidate after Ep6/Baikal data. |
+| 3 | What's under Antarctica's ice | 28 | 22 | 18 | 13 | 3 | **84** | Up from 83 (BTB Antarctic Ocean 946K; BioGuys 1.2M). Still on hold until Ep4 (A-84) data after Dec 28. |
+| 4 | Devils Hole: the hole with no known bottom | 24 | 22 | 18 | 12 | 3 | 79 | 397K on 2.74K subs (AI), 112K second video; covered recently. |
+| 5 | Doggerland / lost lands under the sea | 25 | 21 | 18 | 11 | 3 | 78 | Was 80: Prehistoric Cole 167K, Irish Sea drain only 51K, North Sea drain 136K — getting saturated. |
+| 6 | Whale necropolis 7 km down (round 2) | 19 | 23 | 18 | 14 | 6 | 80 | unchanged; still eligible. |
+| 7 | Atlantic refill of the Mediterranean (Zanclean) | 23 | 22 | 18 | 12 | 1 | 76 | Mark Watts 4.98M just did it. |
+| 8 | Blue holes | 24 | 21 | 17 | 12 | 2 | 76 | 1.5M, 298K; many copies (12K, 23K). |
+| 9 | Bouvet Island / most remote places | 22 | 20 | 17 | 11 | 5 | 75 | 207K on 2.93K; Point Nemo 61K. |
+| 10 | Deepest cave on Earth (Veryovkina) | 21 | 21 | 17 | 12 | 4 | 75 | BeyondTheGreen 383K. |
+| 11 | Movile Cave, sealed for millions of years | 15 | 23 | 18 | 12 | 6 | 74 | No numbers found. Short candidate. |
+| 12 | Unidentified animal at ~9 km, Ryukyu Trench (2026) | 14 | 22 | 17 | 12 | 8 | 73 | Fresh, no YouTube demand data. Short candidate. |
+| 13 | We Drained Loch Ness | 25 | 19 | 18 | 10 | 1 | 73 | Already done (227K). |
+| 14 | Glaciers are terrifying | 22 | 19 | 16 | 12 | 3 | 72 | Scary Interesting 1.1M (~1.5x). |
+| 15 | 10 places humans sealed shut (listicle) | 25 | 20 | 17 | 8 | 2 | 72 | 2.9M; listicle, weak brand fit. |
+| 16 | Leopard seal predator | 24 | 18 | 16 | 11 | 2 | 71 | Depth Theory 1.8M (2.6x). |
+| 17 | Lena / least explored rivers | 23 | 17 | 15 | 10 | 5 | 70 | 470K in 3 days (dubbed); Planet Proof 2.28M. |
+| 18 | Golden orb mystery solved (NOAA 2026) | 15 | 20 | 17 | 12 | 4 | 68 | Big news coverage in April; Short candidate only. |
+| 19 | Greatest archaeological discoveries of 2026 | 22 | 18 | 15 | 8 | 3 | 66 | 853K; roundup format, off-brand. |
+| 20 | Crater Lake heated from below | 10 | 18 | 15 | 12 | 7 | 62 | Sleepless 16K. |
+| 21 | Generic Mariana Trench | 22 | 16 | 14 | 10 | 0 | 62 | 4.1M for Yesterday but Depth Theory 0.12x (round 2): saturated. |
+| 22 | Zealandia, the sunken continent | 10 | 18 | 15 | 12 | 4 | 59 | BRIGHT SIDE 34K on 44.7M subs. |
+| 23 | Chernobyl sarcophagus | 24 | 18 | 15 | 6 | 1 | 64 | 229x subs, off-brand. |
+| 24 | Kermadec Trench "why we can't explore" | 12 | 18 | 15 | 12 | 5 | 62 | View count not available. |
+| 25 | "Megalodon sighting" style stories | — | — | — | — | — | rejected | 1.1M (The Deep Record) but the genre relies on invented events; never. |
+
+### Developed concept (89): We Drained Lake Baikal
+- Title: We Drained Lake Baikal, the Deepest Lake on Earth. Here's What's at the Bottom
+- Thumbnail: the drained central basin of Baikal as a deep 3D canyon (real shoreline, labelled visualisation), a last sliver of blue water glowing at the bottom; text "1,642 m DOWN" + "WE DRAINED IT". No creatures or objects that are not in the film.
+- Hook (0-2 s): water already falling on the real shoreline + "Pull the plug on the deepest lake on Earth, and something strange happens..." (payoff: oxygen all the way down, explained at 2:22-3:00).
+- Structure (depth countdown, 4:44): 0 m one river out (Angara) → −10 m Proval Bay (1862 earthquake) → −500 m three basins → golomyanka → Baikal seal → methane hydrate + oil seeps → the puzzle: Black Sea dead below ~100 m vs Baikal oxygenated to the floor → why (plunging cold water, 50–100 km³) → Baikal-GVD neutrino telescope at 1,366 m → −1,642 m → the real bottom (>7 km sediment, rift floor 8–9 km, opening ~4 mm/yr) → endemism → refill ~400 years.
+- Edge vs competitors: first Baikal drain; series link with Ep6 (Black Sea = dead deep, Baikal = living deep); honest labelling of schematic lakebed.
+- Timing: produced now, scheduled Jan 3 2027 so Ep6 (drain format, Dec 22) has ~12 days of data first. If Ep6 clearly fails (retention far below our other long-form), move or rework before Jan 3.
+
+### Fact-check (primary/authoritative sources)
+| Claim in narration | Source | Status |
+|---|---|---|
+| Deepest lake; 1,642 m; 1,186.5 m below sea level; surface 455.5 m | Limnological Institute INTAS morphometry; Guinness (1,642 m) | ✔ |
+| "More than a mile down" | 1,642 m = 1.02 mi (computed) | ✔ |
+| 636 km long | Guinness; UNEP-WCMC datasheet | ✔ |
+| ~23,600 km³; ~a fifth of unfrozen surface fresh water | INTAS (23,615.39 km³); UNESCO; USGS | ✔ |
+| As much water as all five Great Lakes combined | USGS fact sheet | ✔ |
+| 300+ rivers in, only the Angara out | Britannica (330+); UNDP/GEF TDA (336); MDPI Water 2024 | ✔ |
+| Jan 1862 earthquake, ~200 km² of steppe sank → Proval Bay ("collapse") | Britannica; 2007 sedimentation study (200 km²) | ✔ (magnitude not stated) |
+| Three basins: south >1,400 m (1,461), north ~900 (904), central deepest | INTAS morphometry | ✔ |
+| Golomyanka nearly transparent, no swim bladder, up to ~40% fat, live-bearing | IUCN Red List (Sideleva 2002/03); Jakubowski 2003 J Anat; PMC 2017 mitogenome paper | ✔ |
+| With its smaller cousin ~3/4 of fish biomass | Limnology & Freshwater Biology 2022 (Starikov 1977) | ✔ ("of the weight") |
+| Main food of the Baikal seal | PMC 2017 ("primary food item of the Nerpa") | ✔ |
+| Only exclusively freshwater seal; >3,000 km from the Arctic; how it got there unresolved | Genes 2023 Baikal seal genome paper | ✔ |
+| Hydrates stable below ~375 m | AGU 2009 abstract OS31A-1195 | ✔ |
+| 1997 borehole in 1,433 m of water recovered first hydrates | Kuzmin et al. 2000, Ann NY Acad Sci | ✔ |
+| Only freshwater lake known with hydrates in its sediments | J Asian Earth Sci 2013 review | ✔ (as of 2013 review; worded "known") |
+| Natural oil seeps on the floor | AGU 2009 (Gorevoy Utes oil seeps) | ✔ |
+| Black Sea no oxygen below ~100 m | Ep6 fact-check (Black Sea Commission; Capet 2016) | ✔ |
+| Oxygen to the bottom | USGS ("well-oxygenated throughout"); Eawag | ✔ |
+| Cold surface water plunges; 50–100 km³ intrusions | Weiss et al. 1991 Nature; Schmid et al. 2008 GRL; Tsimitri et al. 2015 JGR | ✔ |
+| Bottom water ~3.3 °C | Tsimitri 2015 / Eawag (~3.33–3.38 °C at max depth, South Basin) | ✔ |
+| Neutrino telescope on lakebed 1,366 m deep, lowered from the ice, ~0.8 km³ in 2026 | Baikal-GVD (JINR) project page | ✔ |
+| >7 km sediment; rift floor perhaps 8–9 km; >25 Myr | USGS fact sheet; UNESCO (25 Myr); IUCN (Hutchinson 1992, ~7.5 km) | ✔ |
+| Rift opening ~4 mm/yr | AGU 2009 abstract | ✔ |
+| ≥2,600 animal species, more than half endemic | IUCN World Heritage Outlook (2,640, ~56%) | ✔ |
+| Rivers ~58 km³/yr; ~400 years to refill from rivers alone | TDA (57.77 km³/yr); 23,615/57.77 = 409 (computed) | ✔ |
+| Water stays >300 years on average | TDA (residence time over 300 years) | ✔ |
+Deliberately left out: "Baikal will cause a global crisis" framing, claims that it will become an ocean, unverified earthquake magnitudes, "mother golomyanka dies giving birth".
