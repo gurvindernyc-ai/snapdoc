@@ -71,3 +71,46 @@
 2. Cut 1–2 vertical Shorts from Ep8 (the freshwater seal, the oxygen puzzle) that link to the long-form.
 3. Reassess Antarctica (84) after Ep4 on Dec 28.
 4. Upload the Ep6, Ep7 and Ep8 SRT files in YouTube Studio (manual).
+
+## 2026-12-23
+
+**Research:** I scored 24 opportunities (research.md, round 4), using YouTube watch pages and outlierkit.
+- **The Congo / "deepest river" is the hottest water topic of December.** GOLOVOLOM TV's Congo video has 5,461,387 views (26x its subscribers) since Dec 4. Planet Proof (10.2K subs) has 2.6M in 10 days (255x). Wildography (3.45K) has 142,520 in 10 days.
+- **No "We Drained the Congo" exists.**
+- **The drain format is still breaking out on tiny channels:** Mackinac 396,780 on 5.32K subs; Lake Superior 188,452 on 1.2K; Crater Lake 113,191 on 298. It is now crowded with regional lakes.
+- **Brine pools work when they are framed as "underwater waterfalls":** LetsGoSwimmin' got 1,641,554 views (45x). Standalone "brine lake" titles still get under 1K.
+- Top scores:
+  - **We Drained the Congo 88**
+  - We Drained the Red Sea 86 (up from 84, because of the brine "waterfalls" evidence)
+  - Antarctica under the ice 84 (still on hold until Ep4 data)
+  - Brine "waterfalls" standalone 82 (better used inside the Red Sea drain)
+  - Sperm whales "deadlier deeper" 81 (1.43M in 12 days, which supports Ep7)
+- Rejected as weak: Lake Nyos, sunken cities, 100-million-year-old microbes, the Denmark Strait cataract. Each had 9K–30K views even on big channels.
+
+**Produced:** Ep9, "We Drained the Congo, the Deepest River on Earth. It Doesn't Stop at the Ocean" (5:04).
+- Act 1, the river: the real river course with a schematic bed (labelled). The 32 rapids disappear, ~100 m pools appear, then the >200 m reach that USGS measured from kayaks in 2008. Then the blind fish Lamprologus lethops (3D reconstruction; its habitat is presented as a hypothesis).
+- Act 2, under the sea: the river continues as the Congo Canyon (walls up to 1,100 m). The January 2020 flow broke the SAT-3 and WACS cables, sped up from 5 to 8 m/s and ran more than 1,130 km. It ends at clam beds about 5 km down (3D reconstruction).
+- Sound and checks: bm_george narration and sound design. 20 claims were fact-checked against primary sources (table in research.md), and the description lists 11 sources.
+- Scheduled on Metricool as 482598568 for **Jan 6, 15:00 ET**, with a custom thumbnail. That keeps three days between it and Ep8 (Baikal, Jan 3) and gives the drain format two more data points first.
+- Captions are in media/ep9_congo_captions.srt and need a manual upload in YouTube Studio.
+- No existing scheduled post was changed. All 17 Metricool posts are pending and none failed.
+
+**Performance (Windsor):**
+- Channel: 4 subscribers (no change) and 825 lifetime views.
+- Shorts: "Dinosaur-Age Lineage" 423 views, Bloop 137, Everest 88, "0.001% of the seafloor" 71 (first day), Mars 70, Glowing animals 49.
+- Short analytics: Everest 92% viewed, Mars 82%, the 57-second "time" Short 49%.
+- Long-form: Ep6 (Black Sea drain) has 2 views about 17 h after going public; its retention is not available yet. Ep1 has 7 views (9.9% viewed). Ep5 has 2.
+- Traffic: Shorts feed 173, channel pages 13, search 6, other YouTube pages 4, playlists 2, subscribers 1, suggested videos 1.
+- Not available through this tool: impressions and CTR.
+- Comments: none, so there were no replies.
+
+**Lessons:**
+1. All discovery still comes from the Shorts feed. Long-form gets no browse or suggested traffic yet, so the drain films need Shorts that point to them.
+2. Framing beats topic: the same brine pools get 1.6M views as "underwater waterfalls that kill" and under 1K as "brine lakes".
+3. Short, number-led Shorts keep people to the end (82–92%); the longer 57-second Short drops to 49%.
+
+**Next:**
+1. Pull Ep6 day-3 numbers (Dec 25).
+2. Cut 2 vertical Shorts from Ep9 (the blind fish; the flow that broke the internet) and 1–2 from Ep8. Each should link to its long-form.
+3. Red Sea drain (86) is next if Ep6/Ep8 retention holds.
+4. Upload the Ep6–Ep9 SRT files in YouTube Studio (manual).
