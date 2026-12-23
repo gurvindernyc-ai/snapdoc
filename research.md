@@ -255,3 +255,85 @@ Deliberately left out: "the click could kill a human" and other unverified viral
 | Rivers ~58 km³/yr; ~400 years to refill from rivers alone | TDA (57.77 km³/yr); 23,615/57.77 = 409 (computed) | ✔ |
 | Water stays >300 years on average | TDA (residence time over 300 years) | ✔ |
 Deliberately left out: "Baikal will cause a global crisis" framing, claims that it will become an ocean, unverified earthquake magnitudes, "mother golomyanka dies giving birth".
+
+## 2026-12-23 — round 4 (24 opportunities)
+
+### New evidence (real numbers from YouTube watch pages via web fetch and outlierkit.com channel pages, retrieved Dec 23 2026)
+"x subs" = views divided by channel subscribers (used where outlierkit has no page). AI = YouTube's own "Made with AI" label.
+- **The Congo / "deepest river" is the hottest lane of December.** GOLOVOLOM TV (210K subs, dubbed) "Why Is the CONGO the Deepest and Most Dangerous River in the World?" 5,461,387 views, Dec 4 (~26x subs; its last chapter is the submarine canyon). Planet Proof (10.2K) "Exploring The Deepest River On Earth" 2.6M, Dec 13 (~255x subs in 10 days). Wildography (3.45K) "12 Ways You'd Die Diving the Congo River" 142,520, Dec 12 (~41x). Earth History "Why the Congo River Is So Feared" 537K (1 mo). Round 2: AbyssLab Congo 542K (49.3x). Weak: Atlas Weather Network 10,329; Discovery Shade (14K) 6,971; AI farms 57-874. **No "We Drained the Congo" found.**
+- **Lake/sea drain format: still producing outliers on tiny channels, but now crowded with regional lakes.** Great Lakes Files (5.32K) Mackinac 396,780 (~75x); Northern Grounds (1.2K, AI) Lake Superior 188,452 (~157x); Lost With Steve (5.47K) Lake Cumberland 193,277 (~35x); Lie of the Land (5.92K, AI) Taupo 153,521 (~26x); Drained Atlas (370, AI) all five Great Lakes 134,325 (~363x); Everything Map (801) Okanagan 116,170 (~145x); Signal & Story (298) Crater Lake 113,191 (~380x); Terrain Logbook (1.47K, AI) Lake Tahoe 168,442 (~115x); Redline Geography (7.83K, AI) Pontchartrain 89,040; Hidden Provinces (16.4K) Simcoe 70,026 / Ontario 188K; Deep Earth with Hector (1.29K) all oceans 241,195 and Gulf of Mexico 199K; Odd Earth Atlas Gulf of Mexico now 1.1M. Counter-signal: The Buried Shires (5.49K) Windermere video, now titled "The Bottom of Windermere Is Below Sea Level" (search still lists it as "We Drained Lake Windermere"), 7,177 views.
+- **Brine pools reframed as "underwater waterfalls" broke out:** LetsGoSwimmin' (36.7K) "The Underwater Waterfalls That Kill Everything They Touch" 1,641,554, Oct 1 (~45x subs). The chapters are all brine pools (Red Sea included). Standalone "brine lake" titles stay weak (The Curious Current 993; AI farms 3-806). Framing, not topic, decides.
+- **"Without ice/water" reveal:** The Primal Years (4.63K) "What Antarctica Looks Like Without Ice" 690K (~149x), and "There Were 6 Other Yellowstones" 324,751 (~67x, AI). TheBioGuys Antarctica 1.3M.
+- **Empty/remote ocean:** Geo Because (732 subs) "Why Almost Nothing Crosses the South Pacific" 604,104, Dec 7 (~825x). Capital Offense (2.83K) "Why The Drake Passage Is The Most Feared Water On Earth" 195,520 in 6 days (~69x). SupremeSeas (4.92K) "Why The Sargasso Sea is Still Off Limits to Humans" 111,974 (~23x). Geography by Geoff Sargasso 814K.
+- **Big ocean channels:** Xverse (79.8K) depth-comparison "The Ocean Is Much Deeper Than You Think!" 4,210,525 (~53x). Terra Mira (34.4K, dubbed) "Why Sperm Whales Get Deadlier the Deeper They Go" 1,434,059 in 12 days (~42x); this supports our Ep7 (Dec 30). Astrum Earth (515K) deep-sea weather / brinicles 1,131,514 (~2.2x subs). Uncharted Depths (34.3K) Vescovo 1,702,481 (~50x). BeyondTheBlue (286K) "Why We Can't Truly Explore the Second Deepest Place on Earth" 117,173, below its 131K median: the "Why We Can't Truly Explore" title is wearing out.
+- **Small hadal signals:** Deepwild Atlas (26 subs) "Scientists Pulled Animals From the Deepest Trench on Earth. They Were Poisoned" (PCB amphipods) 8,576 in 6 days (~330x). Deepest-fish (8,336 m snailfish) videos: 3 and 7 views (AI farms). Lake Vostok: Ray's Astrophotography (266K) 16,728; AI farm 80.
+- **Weak lanes:** sunken cities (LifesBiggestQuestions, 1.86M subs, Heracleion 30,731; Pavlopetri small); Lake Nyos (AI farms 9-576; Dr Sermed Mezher 9.3K); 100-million-year-old microbes (SciShow, 8.43M subs, 140K; others 138-561); Denmark Strait cataract (12,833; WION 9,607; 800).
+- **Competitor outlierkit pages** (BeyondTheBlue, Natural World Facts, Stefan Milo, SEA) showed no new breakouts since round 1. Natural World Facts has not uploaded for 335 days.
+
+### Scores (D30 C25 T20 V15 O10)
+| # | Topic | D | C | T | V | O | Total | Evidence / reason |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **We Drained the Congo (deepest river → submarine canyon)** | 29 | 23 | 19 | 11 | 6 | **88** | 5.46M (26x), 2.6M (255x in 10 days), 142K (41x), 537K in the last 3 weeks + drain format. No Congo drain exists. Our edge: the river doesn't stop at the coast (canyon, 2020 cable-breaking flow, 5 km-deep clam beds), which matches the Hadal identity. Risk: lane is hot right now, so it may saturate (O 6). DEVELOPING. |
+| 2 | We Drained the Red Sea (brine "underwater waterfalls") | 27 | 23 | 18 | 11 | 7 | **86** | Up from 84: LetsGoSwimmin' brine "waterfalls" 1.64M (45x) shows the right framing. Next drain candidate. |
+| 3 | What's under Antarctica's ice | 28 | 22 | 18 | 13 | 3 | **84** | 690K (149x) "without ice" + BioGuys 1.3M. Still on hold until Ep4 (A-84, Dec 28) data. |
+| 4 | Brine pools as "underwater waterfalls" (standalone) | 26 | 23 | 18 | 13 | 2 | **82** | 1.64M, but LGS owns it (2 months old); better as the Red Sea drain's centrepiece. |
+| 5 | Sperm whales "deadlier deeper" | 28 | 22 | 17 | 13 | 1 | 81 | 1.43M in 12 days. Already produced (Ep7, Dec 30). Short angle only. |
+| 6 | Whale necropolis 7 km down | 19 | 23 | 18 | 14 | 6 | 80 | Unchanged since round 2. |
+| 7 | The emptiest ocean (South Pacific / Point Nemo / gyre) | 25 | 20 | 17 | 10 | 4 | 76 | 604K on 732 subs; Point Nemo 61K. Mostly a geography/shipping story, a weaker Hadal fit. |
+| 8 | Ocean depth comparison | 27 | 18 | 16 | 13 | 1 | 75 | Xverse 4.2M (53x); our Ep1 already did it. |
+| 9 | Mariana amphipods full of PCBs | 18 | 22 | 18 | 12 | 6 | 76 | 8.5K on 26 subs (330x). Short candidate (pairs with "Deepest Trash" Short). |
+| 10 | We Drained Crater Lake | 25 | 20 | 17 | 12 | 1 | 75 | Done: 113K on 298 subs; Earth Lens 805K. |
+| 11 | Sargasso Sea | 23 | 20 | 17 | 11 | 3 | 74 | 111K (23x), 814K. |
+| 12 | Great Lakes shipwrecks / Mackinac | 25 | 19 | 17 | 11 | 2 | 74 | 396K (75x) but heavily drained already. |
+| 13 | Drake Passage | 24 | 19 | 16 | 11 | 3 | 73 | 195K in 6 days (69x). |
+| 14 | Deep-sea "weather" / brinicles | 22 | 21 | 17 | 12 | 3 | 75 | Astrum Earth 1.13M (2.2x); standalone brinicle videos 131. |
+| 15 | Lake Tahoe without water | 23 | 18 | 16 | 11 | 1 | 69 | Done (168K). |
+| 16 | Yellowstone's lost hotspots | 22 | 19 | 16 | 10 | 3 | 70 | 324K (67x), geology, off-brand. |
+| 17 | Lake Tanganyika drained (meromictic, Baikal's sibling) | 12 | 20 | 17 | 11 | 8 | 68 | No YouTube demand data found. |
+| 18 | Deepest fish ever filmed (8,336 m) | 8 | 22 | 17 | 12 | 5 | 64 | 3 and 7 views on AI farms: no demand signal. |
+| 19 | Lake Vostok | 12 | 22 | 16 | 10 | 3 | 63 | 16.7K on 266K subs; 80 views. |
+| 20 | Caspian Sea drained | 12 | 18 | 16 | 10 | 4 | 60 | Only a fiction-style "black door" drain exists; Caspian drying 554 views. |
+| 21 | Lake Nyos | 10 | 22 | 15 | 9 | 3 | 59 | 9-9.3K. |
+| 22 | Sunken cities (Heracleion, Pavlopetri) | 10 | 19 | 15 | 10 | 3 | 57 | 30.7K on 1.86M subs. |
+| 23 | 100-million-year-old seafloor microbes | 9 | 20 | 14 | 8 | 4 | 55 | SciShow 140K on 8.43M. |
+| 24 | Denmark Strait cataract | 8 | 19 | 15 | 10 | 3 | 55 | 12.8K, 9.6K, 800. |
+
+### Why "We Drained the Congo" should work (from titles, descriptions and chapters of the winners)
+- Click: "deepest river on Earth" is the single most-watched water topic of December (5.46M + 2.6M in under three weeks), plus the drain spectacle that keeps breaking out on 300-5K-sub channels. Nobody has drained it.
+- Watch: a countdown with two acts. The river (rapids vanish → 100 m pools → a >200 m slot) and then a twist: the riverbed keeps going under the Atlantic. Payoff beats: the blind fish found only dead at the surface, the 2020 flow that broke the internet, clams 5 km down fed by the rainforest.
+- Share: "the deepest river doesn't end at the sea", "a fish no one has seen alive in its home", "a mud avalanche that slowed the internet from Nigeria to South Africa".
+
+### Developed concept (88): We Drained the Congo
+- Title: We Drained the Congo, the Deepest River on Earth. It Doesn't Stop at the Ocean
+- Thumbnail: the drained >200 m slot of the Lower Congo (real river course, schematic bed), dark and steep, with a last ribbon of brown water at the bottom; text "WE DRAINED / THE CONGO", "DEEPEST RIVER ON EARTH", "220 m". Nothing that isn't in the film.
+- Hook (0-2 s): water already dropping in the gorge + "The deepest river on Earth does not stop at the coast..."
+- Structure (5:04): the Congo in numbers → Malebo Pool to Matadi (32 rapids, ~260 m) → white water vanishes, 100 m pools → the >200 m reach (USGS 2008) → separate worlds (2% area, 30% of cichlid species) → the blind fish (only found dead or dying; decompression signs) → hypothesis (upwelling jets; habitat unconfirmed) → no delta, canyon head 28 km inland → drain the ocean: canyon 280 km, walls 1,100 m → Jan 2020 flow: SAT-3 and WACS broken, 5→8 m/s, >1,130 km → 2.65 km³ = 19-33% of world river sediment → lobes ~5 km down, ~750 km out: clams and bacterial mats → full-depth profile → refill.
+- Edge vs competitors: the first Congo drain, and the only one that follows the river underwater to the abyss. It is labelled honestly: real river course and coastline, schematic bed and seafloor, approximate channel route through the published cable-break points.
+
+### Fact-check (primary/authoritative sources)
+| Claim in narration | Source | Status |
+|---|---|---|
+| 4,700 km long | Britannica ("Congo River", updated Dec 12 2026); UNESCO 2015 | ✔ |
+| Crosses the equator twice | UNESCO 2015 (citing Runge 2007, Alsdorf 2016) | ✔ |
+| ~41,000 m³/s; only the Amazon carries more | UNESCO 2015; Springer Hydrology of the Congo Basin (Tshimanga 2022); Alsdorf 2016 (40,662) | ✔ |
+| Malebo Pool between Kinshasa and Brazzaville | Britannica | ✔ |
+| 32 rapids and cataracts to Matadi, drop ~260 m | Britannica, Livingstone Falls (32 rapids, ~354 km, ~850 ft) | ✔ |
+| Pools ~100 m deep between cataracts | Alsdorf et al. 2016, Rev. Geophys. | ✔ |
+| 2008 USGS survey from kayaks with sonar (ADCP); >4 m/s; >200 m deep | Oberg et al. 2009 (USGS abstract); Alsdorf 2016 ("kayaks and pirogues ... ADCP, echo sounders") | ✔ |
+| Deep reach 130-200 km below Kinshasa; "often given as ~220 m"; "likely the deepest river in the world" | Alsdorf 2016 (">220 m ... likely making this reach the deepest river in the world") | ✔ (worded "likely") |
+| Lower Congo ~2% of basin area, ~30% of Congo cichlid species, ~25% endemic | Systematic Biology 74(4) 2025 | ✔ |
+| Rapids isolate populations of the same species | BMC Evol Biol 10:149 (2010) | ✔ |
+| Blind fish only ever found at the surface, dead or dying; only blind cichlid | Aardema et al. 2020 GBE; Mitogenome DNA B 2025 ("only known from specimens ... found at the surface dead or moribund") | ✔ |
+| Some with gas bubbles under the skin, most with damaged swim bladders → rapid ascent | Aardema 2020 ("some ... subcutaneous gas bubbles, and most have fenestrated gas bladders, indicating catastrophic decompression") | ✔ |
+| Leading idea: lives deep, launched up by upwelling jets; habitat unconfirmed | AMNH speciation feature (ADCP data: jets could launch the fish); "presumed to inhabit" (2025 paper) | ✔ (framed as hypothesis) |
+| Reaches the ocean through a single channel, no delta | UNESCO 2015 | ✔ |
+| Canyon head 28 km inland (up the estuary), 21 m deep | Britannica, Congo Canyon | ✔ |
+| Canyon 280 km long; walls up to 1,100 m; channel continues hundreds of km | Britannica (280 km; walls 1,100 m; fan valley ≥220 km); Talling 2022 (>1,130 km route) | ✔ |
+| Jan 2020 after a major flood; started near the river mouth | Talling 2022 (Dec 2019 flood; "originated from the Congo River-mouth") | ✔ |
+| SAT-3 broken ~550 km down the channel at 3,573 m; WACS ~770 km at 4,098 m | Talling 2022 Supplementary Table 1 (552 km / 3,573 m; 773 km / 4,098 m) | ✔ |
+| Accelerated ~5 → 8 m/s; >1,130 km; longest sediment flow ever measured | Talling 2022 (5.2 → 8.0 m/s; "longest runout sediment flows ... yet measured") | ✔ |
+| Internet slowed from Nigeria to South Africa | Talling 2022 | ✔ |
+| 2019-2020: ~2.65 km³ eroded ≈ 19-33% of annual global river sediment flux ("a fifth to a third") | Ruffell et al. 2024 Geomorphology 463 | ✔ |
+| Lobes ~750 km off Africa, ~5,000 m deep; clams and bacterial mats like cold seeps; sulphide-rich mud | Sen et al. 2017 DSR II 142; Bessette et al. 2017 Front. Microbiol. (3-5% organic carbon, cold-seep-like) | ✔ |
+| Plant debris from the rainforest in the mud | Bessette 2017 / Congolobe (terrestrial organic carbon); Baker 2024 via Kunath 2026 (43 Mt terrestrial organic carbon moved by the 2020 flows) | ✔ |
+Deliberately left out: "scientists don't know where the bottom is", "no bridge between the capitals" (true but irrelevant and unverified for the present day), the "Mokele-mbembe" dinosaur legend, fish-count claims without sources (700 species), and any statement that the blind fish has been seen alive in its habitat.

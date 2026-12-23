@@ -1,0 +1,35 @@
+Pull the plug on the Congo, the deepest river on Earth, and go down step by step: the white water of the Livingstone Falls disappears, 100-metre pools appear between the rapids, and then a slot more than 200 metres deep (often given as ~220 m), measured by a USGS team in kayaks in 2008. A blind, white fish that is only ever found dead or dying at the surface. And then the strangest part: the Congo doesn't stop at the coast. It keeps going as a submarine canyon with 1,100-metre walls, and a channel that carried the longest sediment flow ever measured, which broke two internet cables in January 2020 and ended about 5 km down, where rainforest debris feeds clam beds in the dark.
+
+How this was made: the river course is real (WDBII river data) and so is the coastline (GSHHS high-resolution data). Riverbed and seafloor depths are a schematic built from the published numbers below, not a survey map; the channel route offshore is approximate (it passes the published cable-break positions). Vertical scale is exaggerated 5x (river) and 20x (sea). The fish and clam-bed scenes are 3D reconstructions, not expedition footage. Narration is synthetic (Kokoro TTS).
+
+Chapters
+0:00 The river that keeps going
+0:13 The Congo
+0:29 Malebo Pool to Matadi
+0:46 The rapids disappear
+0:59 More than 200 m deep
+1:25 Separate worlds
+1:48 The blind fish
+2:10 Where does it live?
+2:24 No delta
+2:41 Draining the ocean: the Congo Canyon
+3:02 January 2020
+3:19 The longest sediment flow ever measured
+3:46 A fifth to a third of the world's river sediment
+4:05 Life at the end of the line, 5 km down
+4:30 The full depth of the Congo
+4:44 Refill
+
+Sources
+- Length, rapids, drop (Livingstone Falls: 32 rapids, ~260 m), canyon dimensions (head 28 km up the estuary at 21 m; 280 km long; walls up to 1,100 m): Encyclopaedia Britannica, "Congo River", "Livingstone Falls", "Congo Canyon"
+- Discharge ~41,000 m³/s; crosses the equator twice; single estuary channel, no delta: UNESCO (2015), "The Congo: the river that makes the heart of Africa beat"; Alsdorf et al. (2016) Reviews of Geophysics 54
+- Depth >200 m, velocity >4 m/s, July 2008 ADCP survey: Oberg, Shelton, Gardiner & Jackson (2009), USGS, "Discharge and other hydraulic measurements for characterizing the hydraulics of Lower Congo River"; Alsdorf et al. (2016) (pools ~100 m; >220 m between 130 and 200 km below Kinshasa)
+- Cichlid richness (~2% of basin area, ~30% of Congo cichlid species, ~25% endemic): Systematic Biology 74(4) (2025), lamprologine cichlids of the Congo River
+- Rapids as barriers to gene flow: "Genetic isolation and morphological divergence mediated by high-energy rapids in two cichlid genera from the lower Congo rapids", BMC Evolutionary Biology 10:149 (2010)
+- Lamprologus lethops (only blind cichlid; found dead or moribund at the surface; gas bubbles, fenestrated gas bladders): Aardema et al. (2020) Genome Biology and Evolution 12(8); AMNH, "Speciation: Why Are Congo's Fishes Evolving So Quickly?"; Stiassny & Alter (2021)
+- January 2020 turbidity current (>1,130 km; 5.2 to 8.0 m/s; SAT-3 and WACS cables broken; internet slowed from Nigeria to South Africa): Talling et al. (2022) Nature Communications, doi:10.1038/s41467-022-31689-3, incl. Supplementary Table 1 (cable-break positions and depths)
+- ~2.65 km³ eroded in 2019-2020, ~19-33% of global annual river sediment flux: Ruffell et al. (2024) Geomorphology 463, 109350
+- Congo fan terminal lobes (~5,000 m, ~750 km offshore; vesicomyid clams, bacterial mats, sulphide-rich sediment): Sen et al. (2017) Deep-Sea Research II 142; Bessette et al. (2017) Frontiers in Microbiology 8:715
+
+Hadal Stories: mysteries of the deep, checked against the science.
+#Congo #deepestriver #ocean #documentary #science
