@@ -337,3 +337,77 @@ Deliberately left out: "Baikal will cause a global crisis" framing, claims that 
 | Lobes ~750 km off Africa, ~5,000 m deep; clams and bacterial mats like cold seeps; sulphide-rich mud | Sen et al. 2017 DSR II 142; Bessette et al. 2017 Front. Microbiol. (3-5% organic carbon, cold-seep-like) | ✔ |
 | Plant debris from the rainforest in the mud | Bessette 2017 / Congolobe (terrestrial organic carbon); Baker 2024 via Kunath 2026 (43 Mt terrestrial organic carbon moved by the 2020 flows) | ✔ |
 Deliberately left out: "scientists don't know where the bottom is", "no bridge between the capitals" (true but irrelevant and unverified for the present day), the "Mokele-mbembe" dinosaur legend, fish-count claims without sources (700 species), and any statement that the blind fish has been seen alive in its habitat.
+
+## 2026-12-24 — round 5 (26 opportunities)
+
+### New evidence (real numbers from YouTube watch pages via web fetch and outlierkit.com channel pages, retrieved Dec 23-24 2026)
+- **"Never seen alive" is breaking out as a format.** ApexMorph (14.8K subs) "Why The Ocean Could Still Be Hiding Giant Predators" 675,838 views in 5 days (Dec 19; description leads with "a species nobody had ever seen alive", giant squid filmed 2004, colossal squid 2025). Earth Unseen (9.09K subs) "A Whale No One Has Ever Seen Alive Was Found Dead" (spade-toothed whale) 446,448 since Dec 5. Harold Black Water (3.34K subs) "A Snake No One Has Ever Seen Alive Was Found Dead" 325,043 since Dec 8. Mr. Science (272K) "Nothing about Oarfish Is Normal" 3,754,406 ("we've only ever met it by accident").
+- **Deep whales are a top lane.** IntoTheBlue (5.61K subs) "Why Whales Get Creepier The Deeper You Go" 2,350,589 since Nov 24 (the same channel's eel video: 21,536). Qxir (1.26M) "52 Hz" whale-sound mystery 453,974. BeyondTheBlue's top outliers per outlierkit (194K-sub snapshot, median 131K): "Why The Entire Ocean Is Terrified of Sperm Whales" 2.5M (19.1x).
+- **The beaked-whale sound story has almost no YouTube coverage.** "Ginkgo-toothed beaked whale seen alive" search: the one surviving video has 463 views (Figure Skating GT, 44 subs); three others are deleted. BRIGHT SIDE's 52 Hz-style "Scientists Have Tracked This Whale for Years (But Never Seen It)" 17,669 on 44.5M subs (BRIGHT SIDE's norm is low).
+- **BeyondTheBlue is running a trench series:** "Why No One Talks About The Second Deepest Trench" 4,405,717 (Oct 13; ~34x its 131K median), "Why Nobody Talks About the Third Deepest Trench" 314,958 in 2 days (Dec 22). AI copies on the Tonga Trench get 73-76 views.
+- **Drain format: the big-ocean versions are saturating.** Odd Earth Atlas (6.5K), whose Gulf of Mexico drain had 1.02M, now gets Caribbean 37,280 in 11 days and Arctic 15,545 in 7 days; The Concourse's Miami drain 269. Countdown drains of famous local places still break out: The Depth Ledger (415 subs) New York Harbor 223,216; Terrain Unseen (1.44K) Hawaii 294,180; Fifty Below (3.75K) Los Angeles 143,573, Seattle 47,957.
+- Other: Sleepless Documentaries (2.78K) Devils Hole 406,296; Rare Discoveries (3.52K) Lake Superior bottom (7,900-year-old drowned trees) 109,065; Secret Vault (5.37K) Great Blue Hole 133,747; Capital Offense (2.83K) Drake Passage 195,520 in 6 days; Auralis (156K) "Why Deep Sea Life Gets Weirder Around Metal" 2,183,354; Astrum Earth (528K) 19 m Cretaceous "Kraken" octopus ~270K in 3 days; List 25 (2.86M) "15 Things Found in the Deep Ocean Nobody Can Explain" 671,234; Uncharted Mysteries (306K) vitrified ruins 435,083; Stefan Milo (654K, median 433K) Sentinelese 2.6M (6x), "strange animals everything descends from" 678K (1.6x); Natural World Facts (1.1M, median 135K) top outlier still Mariana Trench 22M (163x).
+
+### Scores (D30 C25 T20 V15 O10)
+| # | Opportunity | D | C | T | V | O | Total | Evidence / note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **Beaked whales: the whales we could only hear (BW43 → ginkgo-toothed, Cross Seamount still unmatched, spade-toothed never seen at sea)** | 28 | 24 | 18 | 12 | 8 | **90** | "Never seen alive" format: 675,838 in 5 days (ApexMorph, 14.8K subs), 446,448 (Earth Unseen, 9.09K), 325,043 (3.34K). Deep whales: 2,350,589 on 5.61K subs. The BW43 sound-to-species story (Marine Mammal Science 2025) has one live YouTube video with 463 views. Fits Hadal identity (sound, depth, the unknown) and links to Ep2 (SOFAR) and Ep7 (sperm whale sound). V 12: no real footage, so 3D reconstructions + spectrogram motion graphics. DEVELOPING. |
+| 2 | We Drained the Red Sea (brine "waterfalls") | 24 | 23 | 18 | 11 | 7 | 83 | Down from 86: big-ocean drains are saturating (Caribbean 37K, Arctic 15.5K from a channel that had 1.02M). Still 80+, but hold until Ep6 (Dec 22) and Ep8 (Jan 3) retention exists. |
+| 3 | What's under Antarctica's ice | 28 | 22 | 18 | 13 | 3 | 84 | Unchanged; on hold until Ep4 (A-84, Dec 28) data. |
+| 4 | Spade-toothed whale standalone | 27 | 24 | 18 | 11 | 3 | 83 | 446,448 (Earth Unseen, Dec 5) + BRIGHT SIDE 39,765. Just covered twice, so folded into #1 rather than made alone. |
+| 5 | Tonga Trench / "second deepest" | 28 | 21 | 17 | 11 | 2 | 79 | 4.4M (BTB, ~34x median), BTB third-deepest 314K in 2 days. BTB owns the series and is releasing now; no real bathymetry available in our network (V 11). |
+| 6 | Devils Hole | 25 | 23 | 17 | 11 | 3 | 79 | 406,296 on 2.78K (was 397K on Dec 22: slowing). Unchanged. |
+| 7 | Deep-sea life around metal (nodules, dark oxygen) | 25 | 21 | 17 | 12 | 3 | 78 | Auralis 2.18M. Our dark-oxygen Short (S15) covers part; Auralis owns the long-form. |
+| 8 | Oarfish | 26 | 21 | 17 | 11 | 3 | 78 | Mr. Science 3.75M (272K subs). Mesopelagic, weaker Hadal fit; saturated by one big video. |
+| 9 | 19 m Cretaceous octopus ("Kraken") | 22 | 22 | 18 | 12 | 3 | 77 | Astrum Earth ~270K in 3 days on 528K. Extinct animal: mystery fits, "deep" does not. |
+| 10 | Colossal squid (no adult ever seen alive) | 20 | 22 | 17 | 12 | 5 | 76 | Guardian first-footage 504,755 (2025); small-channel attempts 624 and 72 views. |
+| 11 | Lake Superior bottom (7,900-year-old trees) | 22 | 21 | 17 | 11 | 4 | 75 | 109,065 on 3.52K (31x subs) + Explorer Vault 132K. |
+| 12 | Drain a famous harbour (countdown of objects) | 25 | 18 | 17 | 10 | 3 | 73 | NY Harbor 223K on 415 subs, Hawaii 294K, LA 143K. Mostly engineering/wrecks, weaker Hadal fit. |
+| 13 | Drake Passage | 25 | 19 | 16 | 11 | 2 | 73 | 195,520 in 6 days (2.83K subs). |
+| 14 | Magnapinna (bigfin) squid | 18 | 22 | 17 | 12 | 3 | 72 | DeepseaOddities 2.81M (2023); CosmicIn60 25,602 on 14.7K. |
+| 15 | Great Blue Hole bottom | 21 | 20 | 16 | 11 | 3 | 71 | 133,747 on 5.37K; AI Discovery 44,984. |
+| 16 | "X get creepier the deeper you go" (fish, crabs) | 22 | 19 | 17 | 12 | 1 | 71 | Whales 2.35M, squids 661K, but crabs 29K in 2 days and eels 21.5K: the format is saturating except for headline animals. |
+| 17 | Taam Ja' blue hole (no bottom found) | 15 | 22 | 17 | 11 | 5 | 70 | BRIGHT SIDE 84,806; small channels 222. |
+| 18 | 52 Hz whale | 22 | 21 | 16 | 9 | 1 | 69 | Qxir 453,974; heavily covered for a decade. |
+| 19 | Andros blue holes (Bahamas) | 16 | 20 | 16 | 11 | 5 | 68 | 12K in 13 h on 1.8K subs; too early. |
+| 20 | Vitrified "melted" ruins | 19 | 20 | 16 | 9 | 2 | 66 | 435,083 on 306K; fringe-heavy topic, off-brand. |
+| 21 | "15 things in the deep nobody can explain" listicle | 18 | 20 | 15 | 9 | 1 | 63 | List 25 671,234 on 2.86M (0.23x subs); fabrication-prone format. |
+| 22 | Ancient places no human has reached | 18 | 19 | 15 | 8 | 2 | 62 | Ancient Indy 381,415 on 24.3K; land, off-brand. |
+| 23 | We Drained the Arctic / Caribbean | 12 | 18 | 15 | 10 | 3 | 58 | 15.5K and 37K from a channel that had 1.02M: saturation signal. |
+| 24 | "Snake no one has seen alive" | 22 | 20 | 14 | 6 | 3 | 55 | 325K but land/reptile: off-brand. Format evidence only. |
+| 25 | Sentinelese | 20 | 18 | 12 | 3 | 1 | 50 | Stefan Milo 2.6M (6x). Off-brand and ethically sensitive (uncontacted people). |
+| 26 | "Mel's Hole scanned by AI" | — | — | — | — | — | rejected | 136K, but built on an invented story. |
+
+### Why the beaked-whale film should work (from titles, descriptions and chapters of the winners)
+- Click: "no one has ever seen it alive" is the line that sells ApexMorph (675K in 5 days) and Earth Unseen (446K). We add something none of them have: a mystery SOUND recorded for years with no owner, then a 2024 hunt that found the animal behind it.
+- Watch: a detective structure. A signal (BW43) → why these whales are invisible (record 2,992 m, 222-minute dives) → the rarest whale (spade-toothed, 7 ever identified, never seen at sea) → listening networks → a wrong guess in 2014 → five years of searching → a crossbow biopsy and DNA → the twist (the guess was wrong) → an open ending: the Cross Seamount sound still has no confirmed owner.
+- Share: "a whale over a tonne that science could only hear", "they shot it with a crossbow to prove it existed", "something off Hawaii is still clicking every night and no one knows what".
+
+### Developed concept (90): beaked whales
+- Title: A Mystery Sound Led Scientists to a Whale No One Had Ever Seen Alive at Sea
+- Thumbnail: dark water; a pale beaked whale with two small tusks (ginkgo-toothed, 3D reconstruction, labelled in the film) emerging from black; a glowing frequency-sweep trace across the frame labelled "BW43"; text "HEARD. NEVER SEEN." (true of the Cross Seamount signal, the film's ending). Nothing that is not in the film.
+- Hook (0-2 s): black screen, a rapid click train (slowed-down illustration; real pulses are ultrasonic), a single upsweep trace draws across the screen + "For years, scientists recorded this sound. Nobody knew what made it."
+- Structure (~4 min): BW43 in the recordings → the animals: beaked whales, "the largest least-known animals left on the planet" (Pitman) → why we never see them: 2,992 m and 222 minutes (NOAA; Quick 2020) → the rarest whale: spade-toothed, known from bones for 140 years, 2010 Opape Beach mother and calf identified by DNA, 2024 Taiari Mouth male, 9 stomach chambers and vestigial teeth, never seen at sea → listening: 11 years of recordings at 24 sites, pulses named by peak frequency; 43 kHz is above human hearing → 2014 guess: BW43 might be Perrin's beaked whale (6 strandings); the Cross Seamount pulse might be ginkgo-toothed → 2020-2024 search off Baja → June 2024: 5 sightings, 21 detections, crossbow biopsy at 20 m, eDNA → DNA says ginkgo-toothed: first genetically confirmed at sea → the twist: the 2014 guesses were swapped/wrong → the Cross Seamount sound (2005-06 recorder at 395 m, 290 km south of Oahu, 270 of 356 days, almost all at night) still has no confirmed owner → close.
+- Edge vs competitors: the only video built around the sound mystery and the 2024 hunt; ties Hadal Stories' sound thread (Ep2 SOFAR, Ep7 sperm whale) into a series. Honest labelling: whales are 3D reconstructions; the audio is an illustration, slowed into human hearing; the spectrogram is drawn from published pulse parameters, not a recording.
+
+### Fact-check (primary/authoritative sources)
+| Claim in narration | Source | Status |
+|---|---|---|
+| BW43 is a beaked-whale-like FM pulse named for its ~43 kHz peak; known only as sound; found in Southern California (Hoke Seamount, deep sites 1,100-1,300 m) | Baumann-Pickering et al. 2014, PLOS ONE 9(1):e86072 | ✔ |
+| ~11 cumulative years of recordings at 24 North Pacific sites | Baumann-Pickering 2014 | ✔ |
+| 2014 hypothesis: BW43 possibly Perrin's beaked whale; Cross Seamount pulse (BWC) possibly ginkgo-toothed | Baumann-Pickering 2014 ("we hypothesize that BWC signals are produced by ginkgo-toothed beaked whales"; BW43 "may be produced by Perrin's") | ✔ |
+| Perrin's beaked whale known from only six stranded specimens off southern California | R. Pitman to Live Science, Nov 21 2025 | ✔ |
+| "Beaked whales are the largest least-known animals left on the planet" | R. Pitman to Live Science, Nov 21 2025 | ✔ (quoted, attributed) |
+| Deepest known Cuvier's beaked whale dive 9,816 ft (~2,992 m); longest 222 min | NOAA Fisheries species page; Quick et al. 2020 J Exp Biol (222 min, 3,680 dives by 23 whales); Schorr et al. 2014 PLOS ONE (137.5 min, previous record) | ✔ |
+| Spade-toothed whale: known for ~140 years from three partial skulls (NZ and Chile) | Thompson et al. 2012 Current Biology via ScienceDaily Nov 5 2012 | ✔ |
+| Dec 2010 Opape Beach: mother and male calf live-stranded and died, first logged as Gray's beaked whales, DNA showed spade-toothed | ScienceDaily 2012 (Thompson 2012) | ✔ (worded "never seen alive at sea", not "never seen alive", because these two were alive on the beach) |
+| Only seven spade-toothed whales ever identified; never seen at sea | Smithsonian Dec 16 2024; Nautilus Sept 23 2025 ("yet to be spotted live in the wild") | ✔ |
+| July 2024: ~5 m male at Taiari Mouth, Otago; first complete specimen in good condition; dissection found nine stomach chambers and tiny vestigial teeth in the upper jaw | NZ DOC media release Dec 13 2024 | ✔ |
+| Search for the BW43 source off Baja began in 2020 | Live Science 2025 (Henderson) | ✔ |
+| 2024 expedition off NW Baja: 5 Mesoplodon sightings, 21 BW43 detections (towed array + drifting buoys); biopsy + eDNA from one sighting; genetics = ginkgo-toothed; first genetically confirmed at-sea observation, linked to BW43 | Henderson et al. 2025, Marine Mammal Science, doi:10.1111/mms.70052 (NOAA IR abstract) | ✔ |
+| June 2024; whale ~20 m from the stern; crossbow (Pitman) with punch-tip bolt; pencil-eraser-sized skin plug | Live Science 2025; Nautilus 2025 | ✔ |
+| Ginkgo-toothed: previously known only from strandings and bycatch; males' teeth shaped like ginkgo leaves, tips show as small tusks | Live Science 2025 | ✔ |
+| Cross Seamount recorder: ~290 km south of Oahu, 395 m deep, Apr 2005 - May 2006; beaked-whale-like upsweep ~35-100 kHz; on 270 of 356 days; nearly all at night | McDonald et al. 2009, JASA (cetus.ucsd.edu PDF) | ✔ |
+| Cross Seamount signal still has no confirmed species; could be a known species or one not yet described | Nautilus Sept 2025; Hakai Magazine Nov 2023 | ✔ (no newer identification found in a Dec 24 2026 search) |
+| Human hearing tops out around 20 kHz | general physiology | ✔ |
+Deliberately left out: Hubbs' whale/BW37V (only a secondary source found today), a species count for beaked whales (no primary figure found), anything implying the Cross Seamount whale is a new species, any claim that the spade-toothed whale died of a known cause (DOC: "suspect ... some sort of trauma").

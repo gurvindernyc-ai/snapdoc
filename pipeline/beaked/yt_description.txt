@@ -1,0 +1,33 @@
+For years, underwater recorders off southern California kept picking up a sound that no one could match to an animal. Scientists named it BW43. This is the story of how a five-year search off Baja California, a crossbow biopsy and a scoop of seawater finally put a whale to the sound in 2024: the ginkgo-toothed beaked whale, never before confirmed alive at sea. Along the way: the spade-toothed whale, of which only seven have ever been identified and none seen at sea; Cuvier's beaked whales diving to 2,992 m and holding their breath for 222 minutes; and a second mystery pulse near Hawaii that still has no confirmed owner.
+
+How this was made: every whale on screen is a 3D reconstruction built from published descriptions, not footage. The clicks you hear are slowed-down illustrations (the real pulses are ultrasonic); the spectrogram graphics are drawn from published pulse parameters, not recordings. Coastlines are real (GSHHS high-resolution data); the survey area off Baja and the Cross Seamount marker are approximate. Narration is synthetic (Kokoro TTS).
+
+Chapters
+0:00 A sound with no owner
+0:18 Heard, never seen
+0:32 The least-known large animals
+0:46 Almost four hours on one breath
+1:08 The rarest whale
+1:30 Nine stomachs and hidden teeth
+1:56 Listening instead of looking
+2:09 Above human hearing
+2:29 2014: the best guess
+2:46 Five years off Baja
+2:59 June 2024
+3:33 The DNA answer
+3:44 First confirmed alive at sea
+3:59 The sound near Hawaii
+4:30 We can only hear it
+
+Sources
+- BW43, BWC (Cross Seamount) and other beaked-whale FM pulse types; ~11 cumulative years of recordings at 24 North Pacific sites; 2014 hypotheses (BW43 possibly Perrin's beaked whale; BWC possibly ginkgo-toothed): Baumann-Pickering et al. (2014) "Spatio-Temporal Patterns of Beaked Whale Echolocation Signals in the North Pacific", PLOS ONE 9(1): e86072
+- 2024 expedition off northwestern Baja California (5 Mesoplodon sightings, 21 BW43 detections, biopsy and eDNA, genetic identification of Mesoplodon ginkgodens, first genetically confirmed at-sea observations linked to BW43): Henderson, Ballance, Cárdenas-Hinojosa, Barlow et al. (2025) Marine Mammal Science, doi:10.1111/mms.70052
+- Search since 2020; June 2024 encounter; crossbow biopsy at ~20 m; pencil-eraser-sized sample; Perrin's beaked whale known from six strandings; "Beaked whales are the largest least-known animals left on the planet" (Robert Pitman): Live Science, "Scientists find rare tusked whale alive at sea for the first time" (Nov 21 2025); Nautilus, "Hunting the Most Elusive Whale" (Sept 23 2025)
+- Cuvier's beaked whale deepest known dive 9,816 ft (~2,992 m) and longest 222 min: NOAA Fisheries species page; Schorr et al. (2014) PLOS ONE (137.5 min, previous record); Quick et al. (2020) Journal of Experimental Biology, doi:10.1242/jeb.222109
+- Spade-toothed whale known from three partial skulls over ~140 years; 2010 Opape Beach mother and calf identified by DNA: Thompson et al. (2012) Current Biology (via ScienceDaily, Nov 5 2012)
+- July 2024 Taiari Mouth male, first complete specimen in good condition, nine stomach chambers, vestigial teeth in the upper jaw: New Zealand Department of Conservation media release (Dec 13 2024); Smithsonian Magazine (Dec 16 2024: seven ever identified, never seen alive)
+- Cross Seamount recordings (~290 km south of Oahu, recorder at 395 m, April 2005 to May 2006, pulses on 270 of 356 days, nearly all at night): McDonald et al. (2009) Journal of the Acoustical Society of America
+- Cross Seamount signal still without a confirmed species: Nautilus (2025); Hakai Magazine, "The Whale That's Known Only by the Sound of Its Voice" (2023)
+
+Hadal Stories: mysteries of the deep, checked against the science.
+#whales #deepsea #ocean #documentary #science

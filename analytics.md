@@ -78,3 +78,34 @@ Notes
 - On the Shorts with analytics, the short pure-fact ones keep people to the end: Everest 92% and Mars 82% viewed, both 15 s. The 57-second "time" Short holds 49%, and "No Sunlight" 37%.
 - Ep6 (Black Sea drain) has 2 views about 17 h after going public; retention is not available yet. Long-form still gets almost no browse or suggested traffic (RELATED_VIDEO 1). The first real read on the drain format comes from Ep6's day-3 numbers on Dec 25.
 - The Metricool schedule was checked: 17 posts, all pending, none failed. 475597963 (Ep2, today) is a draft, so it will not duplicate the YouTube-scheduled UTn71mtnzQc.
+
+## 2026-12-24 (pulled ~13:30 UTC, range last 30 days incl. today)
+
+Channel: HadalStories — subscribers 4 (no change vs Dec 23), lifetime views 949 (Data - Channel; was 825 on Dec 23), video count 13.
+
+| Video | ID | Published (UTC) | Views (Data API) | Likes | Comments | Analytics: views / engaged views / avg view duration / avg % viewed / subs gained / shares |
+|---|---|---|---|---|---|---|
+| A Dinosaur-Age Lineage, Alive 10 km Down #shorts | -CvprxTMfxQ | 2026-12-21 23:05 | 430 | 2 | 0 | 412 / 169 / 14.6 s / 55.3% / 1 / 0 (41 min watched) |
+| The Ocean's "Bloop" Mystery, Solved #shorts | tAAzpXzfeL4 | 2026-12-21 17:13 | 142 | 1 | 0 | 118 / 37 / 24.3 s / 98.4% / 0 / 0 (15 min watched) |
+| Mount Everest Fits Inside This Trench #shorts | pjJ9E2LjUhg | 2026-12-19 23:04 | 88 | 2 | 0 | 90 / 24 / 15 s / 91.0% / 0 / 0 |
+| We've Seen Under 0.001% of the Deep Seafloor #shorts | dQybxwQAQ0k | 2026-12-22 23:05 | 87 | 1 | 0 | not available yet |
+| We Know Mars Better Than Our Own Seafloor #shorts | SiScW8CJ_8E | 2026-12-20 17:04 | 70 | 2 | 0 | 67 / 23 / 13 s / 77.8% / 0 / 0 |
+| 3 in 4 of These Animals Make Their Own Light #shorts | LxAf1zZ3Qkk | 2026-12-22 17:10 | 51 | 0 | 0 | not available yet |
+| 2019 Was 8 Years Ago. Why Does Time Speed Up? #shorts | atAseKIpdSg | 2026-12-20 15:05 | 37 | 1 | 0 | 38 / 16 / 22.5 s / 44.6% / 0 / 0 |
+| No Sunlight. Still Alive. #shorts | -Y3VZSnj8BA | 2026-12-20 23:03 | 31 | 2 | 0 | 28 / 9 / 0 s / 42.1% / 0 / 0 |
+| This Sound Was Heard 12,000 km Away #shorts (S3) | ZhIqYYMrODE | 2026-12-23 23:05 | 0 | 0 | 0 | not available yet |
+| We Drained the Black Sea (Ep6, 4:31) | QbtWl-ecH8c | 2026-12-22 20:05 | 8 | 0 | 0 | not available yet |
+| What Lives 11 km Under the Ocean? \| The Deep (Documentary) | vb_S-V32k0o | 2026-12-19 17:00 | 7 | 2 | 0 | 7 / 6 / 0 s / 9.9% / 0 / 0 |
+| How Ice Carved a 1,300-Metre-Deep Valley \| Fjords Explained | slWJfFmmCAQ | 2026-12-21 07:05 | 2 | 0 | 0 | 1 / 1 / 60 s / 135.6% / 0 / 0 |
+| The Ocean's Secret Sound Highway (Ep2, now public) | UTn71mtnzQc | 2026-12-23 17:00 | 1 | 1 | 0 | 1 / 1 / 60 s / 39.7% / 0 / 0 (pre-publish row) |
+| The Loudest Animal on Earth (private, scheduled Dec 30) | E3QOXgBoAlE | — | 0 | 0 | 0 | not available yet |
+
+Traffic source (analytics, all videos, rows returned): SHORTS 703, YT_SEARCH 24, YT_CHANNEL 13, YT_OTHER_PAGE 13, PLAYLIST 2, SUBSCRIBER 1, RELATED_VIDEO 1, NO_LINK_OTHER 0.
+Impressions and click-through rate: not available through this tool.
+Comments: the Comments table returned no rows, so there was nothing to reply to.
+Metricool schedule: 16 posts from today on, all PENDING, none failed, none drafts.
+
+Notes
+- SHORTS traffic jumped from 173 to 703 analytics views (these figures lag the Data API, so most of the jump is earlier days being filled in). Search views went from 6 to 24, the first meaningful search traffic.
+- First subscriber attributed to a video: the "Dinosaur-Age Lineage" Short (+1). It is still the top video (430 views), but its retention is middling (55%). The 25-second Bloop Short holds 98%, Everest 91%, Mars 78%; the 57-second Time Short 45%. Retention favours tight 13-25 s Shorts.
+- Ep6 (Black Sea drain) has 8 views about 41 h after going public; its retention row is not available yet. Ep2 (public since yesterday 17:00 UTC) has 1 view. The long-form films still get no browse or suggested traffic (RELATED_VIDEO 1).
