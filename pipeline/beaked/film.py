@@ -27,7 +27,7 @@ def text(c, s, x, y, size, col=WHITE, a=1.0, bold=True, center=True, box=False, 
     wdt = c.text_extents(s)[4]; xx = x - wdt / 2 if center else x
     if box:
         c.set_source_rgba(0.0, 0.02, 0.05, 0.62 * a); c.rectangle(xx - 20, y - size * 1.0, wdt + 40, size * 1.42); c.fill()
-    c.move_to(xx, y); c.text_path(s); c.set_source_rgba(0, 0, 0, 0.55 * a); c.set_line_width(max(2, size / 9)); c.stroke_preserve()
+    c.set_line_join(cairo.LINE_JOIN_ROUND); c.move_to(xx, y); c.text_path(s); c.set_source_rgba(0, 0, 0, 0.55 * a); c.set_line_width(max(2, size / 9)); c.stroke_preserve()
     c.set_source_rgba(*col, a); c.fill()
     return wdt
 
@@ -67,8 +67,8 @@ MAPS = {}
 def map_layer(key):
     if key in MAPS: return MAPS[key]
     from mpl_toolkits.basemap import Basemap
-    if key == 'socal': box = (-124.5, 26.0, -110.0, 36.2)
-    else: box = (-161.2, 17.6, -154.3, 22.6)
+    if key == 'socal': box = (-127.5, 26.0, -105.5, 36.2)
+    else: box = (-162.6, 17.6, -152.9, 22.6)
     m = Basemap(projection='merc', llcrnrlon=box[0], llcrnrlat=box[1], urcrnrlon=box[2], urcrnrlat=box[3], resolution='h')
     sx = W / (m.urcrnrx - m.llcrnrx); sy = H / (m.urcrnry - m.llcrnry); s_ = min(sx, sy)
     ox = (W - (m.urcrnrx - m.llcrnrx) * s_) / 2; oy = (H - (m.urcrnry - m.llcrnry) * s_) / 2
@@ -136,6 +136,11 @@ for sid, txt in SCENES:
         cur.append(w_)
         if len(' '.join(cur)) > 44 or w_.endswith(('.', '?', ':')): chunks.append(cur); cur = []
     if cur: chunks.append(cur)
+    m_ = []
+    for c_ in chunks:
+        if m_ and len(' '.join(c_)) < 14 and len(' '.join(m_[-1] + c_)) < 58: m_[-1] = m_[-1] + c_
+        else: m_.append(c_)
+    chunks = m_
     tot = sum(len(' '.join(c_)) + 4 for c_ in chunks); tt = T0[sid]
     for c_ in chunks:
         dd = dur[sid] * (len(' '.join(c_)) + 4) / tot; CAPS.append((tt, tt + dd - 0.04, ' '.join(c_))); tt += dd
@@ -185,8 +190,8 @@ def render(t):
     elif sid == 's10': use('spade', clip_len('spade') - 1.0, bright=0.55); recon = 1
     elif sid == 's11': use('seamount', r * 0.62)
     elif sid in ('s12', 's13', 's14'): pass
-    elif sid == 's15': use('surface', r * 0.62); recon = 1
-    elif sid == 's16': use('surface', (T0['s16'] - T0['s15']) * 0.62 + r * 0.32); recon = 1
+    elif sid == 's15': use('surface', r * 0.62, bright=0.72); recon = 1
+    elif sid == 's16': use('surface', (T0['s16'] - T0['s15']) * 0.62 + r * 0.32, bright=0.72); recon = 1
     elif sid == 's17': pass
     elif sid == 's18': use('ginkgo', r * 1.0); recon = 1
     elif sid == 's19':
@@ -283,7 +288,7 @@ def render(t):
         c.save(); c.translate(W / 2, 500); c.set_line_width(4); c.set_source_rgba(*CYAN, 0.8 * a)
         c.move_to(-760, 0); c.curve_to(-600, -40, -300, -150, 100, -140); c.curve_to(400, -130, 560, -90, 640, -40); c.curve_to(700, -30, 760, -10, 800, 0)
         c.curve_to(740, 20, 640, 40, 560, 70); c.curve_to(300, 140, -300, 120, -600, 30); c.close_path(); c.stroke()
-        c.move_to(-760, 0); c.line_to(-860, -70); c.move_to(-760, 0); c.line_to(-860, 70); c.stroke()
+        c.move_to(-760, 0); c.line_to(-900, -6); c.move_to(-760, 0); c.line_to(-900, 6); c.stroke()
         c.restore()
         n9 = int(9 * ss(T0['s09'] + 8.0, T0['s09'] + 11.0, t) + 0.001)
         for k in range(n9):
@@ -323,8 +328,8 @@ def render(t):
                                                      ('Cross Seamount pulse', 'Ginkgo-toothed beaked whale?', 'a pulse recorded near Hawaii', 10.0))):
             ka = a * ss(T0['s13'] + t_in, T0['s13'] + t_in + 1.0, t); y = 380 + k * 300
             c.set_source_rgba(0.05, 0.12, 0.18, 0.8 * ka); c.rectangle(260, y - 90, 1400, 220); c.fill()
-            text(c, sig, 560, y + 10, 54, CYAN, ka); text(c, '→', 900, y + 10, 70, WHITE, ka)
-            text(c, sp, 1270, y - 5, 48, WHITE, ka); text(c, note, 1270, y + 50, 28, DIM, ka, bold=False)
+            text(c, sig, 560, y + 10, 54 if k == 0 else 40, CYAN, ka); text(c, '→', 920, y + 10, 70, WHITE, ka)
+            text(c, sp, 1300, y - 5, 46, WHITE, ka); text(c, note, 1300, y + 50, 28, DIM, ka, bold=False)
         src(c, 'Baumann-Pickering et al. 2014; Pitman via Live Science 2025', a)
     if sid == 's14':
         a = fade(t, T0['s14'], T1['s14'], 0.6)
@@ -348,6 +353,7 @@ def render(t):
         src(c, 'Henderson et al., Marine Mammal Science (2025)', a)
     if sid == 's15':
         a = fade(t, T0['s15'] + 3.0, T1['s15'], 0.6)
+        c.set_source_rgba(0, 0.02, 0.05, 0.6 * a); c.rectangle(200, 720, 900, 230); c.fill()
         text(c, '5', 300, 860, 120, WHITE, a); text(c, 'beaked whale sightings', 300, 910, 30, DIM, a, bold=False)
         b = a * ss(T0['s15'] + 5.5, T0['s15'] + 6.5, t)
         text(c, '21', 760, 860, 120, CYAN, b); text(c, 'BW43 detections', 760, 910, 30, DIM, b, bold=False)
@@ -412,9 +418,9 @@ def render(t):
             text(c, 'Cross Seamount (approximate)', cx_, cy_ + 70, 32, CYAN, a * b)
             src(c, 'McDonald et al., JASA (2009)', a)
         a2 = fade(t, T0['s19'] + 9.6, T1['s19'] + 0.2, 0.6)
-        text(c, 'Recorder at 395 m · April 2005 – May 2006', 120, 790, 36, WHITE, a2, center=False, box=True)
+        text(c, 'Recorder at 395 m · April 2005 – May 2006', 120, 180, 36, WHITE, a2, center=False, box=True)
         b2 = a2 * ss(T0['s19'] + 12.0, T0['s19'] + 13.0, t)
-        text(c, 'beaked-whale pulses on 270 of 356 days · almost all at night', 120, 860, 32, CYAN, b2, center=False, box=True)
+        text(c, 'beaked-whale pulses on 270 of 356 days · almost all at night', 120, 250, 32, CYAN, b2, center=False, box=True)
         tag(c, 'Recorder: generic 3D illustration', t, a2)
     if sid == 's20':
         a = fade(t, T0['s20'], T1['s20'], 0.6)
@@ -432,6 +438,8 @@ def render(t):
         text(c, 'Sources in the description', W / 2, 575, 30, DIM, e, bold=False)
         text(c, 'Watch next: The Loudest Animal on Earth Hunts in Total Darkness', W / 2, 700, 36, CYAN, ss(T1['s21'] + 1.5, T1['s21'] + 2.5, t))
     # reconstruction tag on all 3D whale shots
+    if sid in ('s15', 's16'):
+        g = cairo.LinearGradient(0, 0, 0, 110); g.add_color_stop_rgba(0, 0, 0.02, 0.04, 0.55); g.add_color_stop_rgba(1, 0, 0.02, 0.04, 0); c.set_source(g); c.rectangle(0, 0, W, 110); c.fill()
     if recon and not (sid == 's10'):
         tag(c, '3D reconstruction', t, 1.0)
     if sid in ('s01', 's02') and t < T0['s02'] + 2.5:
