@@ -114,3 +114,53 @@
 2. Cut 2 vertical Shorts from Ep9 (the blind fish; the flow that broke the internet) and 1–2 from Ep8. Each should link to its long-form.
 3. Red Sea drain (86) is next if Ep6/Ep8 retention holds.
 4. Upload the Ep6–Ep9 SRT files in YouTube Studio (manual).
+
+## 2026-12-24
+
+**Research:** I scored 26 opportunities (research.md, round 5), using YouTube watch pages and outlierkit.
+- **"Never seen alive" is the breakout format this month.** ApexMorph (14.8K subs) got 675,838 views in 5 days with "species nobody had ever seen alive". Earth Unseen (9.09K) has 446,448 on the spade-toothed whale. A 3.34K-sub channel has 325,043 on a snake "no one has seen alive".
+- **Deep whales are a top lane.** IntoTheBlue (5.61K subs) "Why Whales Get Creepier The Deeper You Go" has 2,350,589.
+- **The beaked-whale sound story is almost uncovered.** The one live YouTube video on the 2024 ginkgo-toothed discovery has 463 views.
+- **Drain format warning.** Big-ocean drains are saturating: Odd Earth Atlas, which had 1.02M on the Gulf of Mexico, got 37,280 on the Caribbean and 15,545 on the Arctic. Harbour drains still break out (New York Harbor 223K on 415 subs).
+- Top scores:
+  - **Beaked whales, "the whales we could only hear" 90**
+  - Antarctica under the ice 84 (still on hold until Ep4, Dec 28)
+  - Red Sea drain 83 (down from 86 on the saturation signal; hold until Ep6/Ep8 retention)
+  - Spade-toothed whale alone 83 (folded into the beaked-whale film)
+  - Tonga Trench 79 (BeyondTheBlue owns it: 4.4M, and its third-deepest-trench video got 314K in 2 days)
+  - Devils Hole 79
+
+**Produced:**
+- **Ep10, "A Mystery Sound Led Scientists to a Whale Never Confirmed Alive at Sea" (4:44).**
+  - Story: the BW43 pulse heard for years off southern California. Then the 2014 best guesses, the 2020–2024 search off Baja, and the crossbow biopsy plus eDNA, which showed it is the ginkgo-toothed beaked whale. That was the first time the species was genetically confirmed alive at sea. The film ends on the Cross Seamount pulse near Hawaii, which still has no confirmed owner.
+  - Also in it: the spade-toothed whale (7 identified, none seen at sea) and Cuvier's 2,992 m / 222-minute dives.
+  - Visuals and sound: Blender 3D whales labelled as reconstructions, motion graphics (illustrative spectrograms, real GSHHS coastlines), bm_george narration, and slowed-down illustrative clicks.
+  - Checks: 17 claims fact-checked against primary sources; 8-source description.
+  - I changed the title from "never seen alive" to "never confirmed alive" because the paper says "first genetically confirmed".
+  - Captions are burned in this time, because the SRT uploads for Ep6–Ep9 are still waiting on a manual step.
+  - Scheduled on Metricool as 484338490 for **Jan 9, 15:00 ET** (3 days after Ep9), with a custom thumbnail ("HEARD. NEVER SEEN.").
+- **3 Shorts that point to the long-form films** (all the channel's discovery comes from the Shorts feed). Each is 21–30 s, since tight Shorts hold best.
+  - S22 "A Blind Fish Only Ever Found Dead or Dying": Jan 6, 18:00
+  - S23 "An Underwater Avalanche Snapped 2 Internet Cables": Jan 7, 12:00. I changed the hook from "broke the internet" to the accurate "snapped 2 internet cables".
+  - S24 "A Crossbow Solved a Whale Sound Mystery": Jan 9, 18:00
+- No existing scheduled post was changed. All 16 earlier Metricool posts are pending and none failed.
+
+**Performance (Windsor):**
+- Channel: 4 subscribers (no change) and 949 lifetime views (+124).
+- Shorts: "Dinosaur-Age Lineage" 430 views. It brought the first subscriber attributed to a video (+1), with 55% average viewed. Bloop 142 (98% viewed), Everest 88 (91%), "0.001%" 87, Mars 70 (78%), the 57-second Time Short 37 (45%).
+- Long-form: Ep6 (Black Sea drain) has 8 views about 41 h after going public; its retention is not available yet. Ep2 has 1 view since going public yesterday. Ep1 has 7 (9.9% viewed).
+- Traffic: Shorts feed 703, search 24 (up from 6), channel pages 13, other YouTube pages 13, playlists 2, subscribers 1, suggested videos 1.
+- Not available through this tool: impressions and CTR.
+- Comments: none, so there were no replies.
+
+**Lessons:**
+1. Retention favours tight 13–25 s Shorts with one hard fact (Bloop 98%, Everest 91%). The longer Time Short drops to 45%.
+2. Long-form still gets no browse or suggested traffic, so every new film now ships with Shorts that point to it.
+3. Search traffic is starting (24 views), which suits specific, searchable topics like BW43 or the spade-toothed whale.
+4. In the drain format, the place matters more than the format: famous harbours and rivers still work, while generic oceans are saturated.
+
+**Next:**
+1. Pull Ep6 day-3 retention (Dec 25). If it holds, cut 1–2 Shorts from Ep8 (Baikal seal, the oxygen puzzle) for Jan 3–4.
+2. Reassess Antarctica (84) after Ep4 on Dec 28.
+3. Keep the Red Sea drain on hold until real drain-format retention exists.
+4. Manual: upload the Ep6–Ep9 SRT files in YouTube Studio (Ep10 has burned-in captions).
