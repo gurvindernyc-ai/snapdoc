@@ -164,3 +164,48 @@
 2. Reassess Antarctica (84) after Ep4 on Dec 28.
 3. Keep the Red Sea drain on hold until real drain-format retention exists.
 4. Manual: upload the Ep6–Ep9 SRT files in YouTube Studio (Ep10 has burned-in captions).
+
+## 2026-12-25
+
+**Research:** I scored 26 opportunities (research.md, round 6) from YouTube watch pages, vidIQ, prepublish.ai and outlierkit.
+- **"Food fall" is one of the biggest ocean lanes right now.** BlackWater (60.9K subs) "Scientists Dropped Alligators Into the Deep Sea" has 7,474,501 views. SHARK BYTES' cow-carcass video has 4,056,886, and ApexMorph's version has 1,047,418 in 17 days (6.17x its normal).
+- **The 7 km whale graveyard (Nature, June 2026) has proven demand but no documentary.** Nature Video's 3-minute news clip has 1.6M views and 7 Days of Science has 263K. None of the documentary channels has covered it.
+- **"Why We Can't Truly Explore X" only works for named places.** BeyondTheBlue's Mariana Trench version has 1,763,403, but its generic "Deep Ocean" version has 71,325 (about half its normal).
+- Top scores:
+  - **The whale graveyard 7 km down: 90**
+  - Antarctica under the ice: 82 (still on hold until Ep4 has data)
+  - Challenger Deep "can't explore" with the Dec 9 deepest-eruption paper: 78 (BeyondTheBlue owns the title, so this is better as a Short)
+  - Alligator food fall: 78 (one channel owns it with its own footage)
+  - Giant squid: 78
+
+**Produced:**
+- **Ep11, "Scientists Found a Whale Graveyard 7 km Under the Sea. Some Bones Are 5 Million Years Old" (4:39).**
+  - Story: Fendouzhe's first bone at 7,002 m, 485 sites, five whale falls still being eaten (the deepest living one ever recorded, at 6,789 m), a minke whale skeleton, fossil beaked-whale beaks, a new extinct species, strontium dates up to 5.3 million years, why the bones pile up there, and how little has been seen (0.64 km² of a 1,200 km zone).
+  - Visuals and sound: Blender 3D, labelled as reconstructions, plus motion graphics with real coastlines; bm_george narration and sound design.
+  - Checks: 16 claims checked against the Nature paper, NOAA and Smith & Baco; 7 sources in the description; captions burned in, plus an SRT file.
+  - It links to two of our films: Ep10 (the fossils are mostly beaked whales) and Ep3 (the same submersible).
+  - Scheduled on Metricool as 485625577 for **Jan 12, 15:00 ET**, with a custom thumbnail.
+- **Short S25, "A Whale Graveyard 7 km Down" (22 s):** Metricool 485625601, Jan 12, 18:00 ET.
+- No existing scheduled post was changed. All 18 earlier Metricool posts are pending and none failed.
+
+**Performance (Windsor):**
+- Channel: 6 subscribers (+2) and 1,302 lifetime views (+353).
+- Best first day ever: S6 "The Navy Heard a 'Sea Monster'" got 434 views in about 20 hours.
+- First 3D Short (S14): 175 views in about 14 hours.
+- "Dinosaur-Age Lineage": 432 views, 62% viewed. Bloop: 85% viewed.
+- Ep6 (Black Sea drain): 8 views; its first retention row shows 2 views and 9.4% viewed, too few to judge.
+- Traffic: Shorts feed 845, search 32, other YouTube pages 17, suggested videos 1.
+- Not available through this tool: impressions and CTR.
+- Comments: none, so there were no replies.
+
+**Lessons:**
+1. Titles that name an authority and a mystery win the first day: "The Navy heard a sea monster".
+2. 3D Shorts start faster than motion-graphics Shorts.
+3. Long-form still gets almost no browse or suggested traffic, so the Shorts that point to each film matter most.
+4. Among competitors, named places and specific events beat generic topics, both in the "can't explore" format and in food falls.
+
+**Next:**
+1. Pull Ep3 (Dec 26) and Ep4 (Dec 28) first-day numbers.
+2. Cut a second Ep11 Short ("bones uncovered for 5 million years").
+3. Consider a Short on the Dec 9 Mariana deepest-eruption paper.
+4. Manual: upload the Ep6–Ep9 SRT files in YouTube Studio.
