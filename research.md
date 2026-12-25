@@ -411,3 +411,77 @@ Deliberately left out: "scientists don't know where the bottom is", "no bridge b
 | Cross Seamount signal still has no confirmed species; could be a known species or one not yet described | Nautilus Sept 2025; Hakai Magazine Nov 2023 | ✔ (no newer identification found in a Dec 24 2026 search) |
 | Human hearing tops out around 20 kHz | general physiology | ✔ |
 Deliberately left out: Hubbs' whale/BW37V (only a secondary source found today), a species count for beaked whales (no primary figure found), anything implying the Cross Seamount whale is a new species, any claim that the spade-toothed whale died of a known cause (DOC: "suspect ... some sort of trauma").
+
+## 2026-12-25 — round 6 (26 opportunities)
+
+### New evidence (real numbers from YouTube watch pages via web fetch, vidiq.com/youtube-stats, prepublish.ai and outlierkit.com channel pages, retrieved Dec 24-25 2026)
+- **"Food fall" is one of the biggest ocean lanes of the autumn.** BlackWater (60.9K subs) "Scientists Dropped Alligators Into the Deep Sea. Here's What Ate Them" 7,474,501 (Oct 16; ~123x subs). SHARK BYTES "Scientists Sunk a Cow To Find This Rare Deep-Sea Predator" 4,056,886 (Sep 20). ApexMorph (7.3K-14.8K subs) "Scientists Dropped A Cow 1629 Meters Down" 1,047,418 since Dec 8 (vidiq outlier 6.17x). Thatz It (Tamil) cow 1,265,860. Natural World Facts "The Stages of Whale Decomposition" 2,982,670 (2022).
+- **The 7 km whale graveyard (Nature, June 2026) has demand but no documentary.** Nature Video "Whale graveyard discovered 7km under the sea" 1.6M views (897K subs, 3-min news piece, Jun 10). 7 Days of Science (66.6K) 263K (4x subs). ABC News Australia 42K, WION 42K, BRIGHT SIDE 9.3K (Jul 4). No long-form from the documentary channels (BeyondTheBlue, Natural World Facts, LetsGoSwimmin', ApexMorph) found.
+- **"Why We Can't Truly Explore X" is the breakout title format, but only for named places.** BeyondTheBlue: Mariana Trench 1,763,403 (Sep 19), Antarctic Ocean 946K, generic "Deep Ocean" only 71,325 (Sep 24; ~0.5x its 131K median). LetsGoSwimmin' (37.1K): Blue Hole 1.5M (Oct 13), Bermuda Triangle 171.7K-185K. Snoozy Science (18.8K) "Deep Antarctica" 239K. AbyssLab (5.3K): Deep Amazon 695K (63.2x), Deep Congo 542K (49.3x), but Skeleton Coast 907 and Greenland 826. An Arabic channel (12.1K) "Why Is It Impossible to Explore the Mariana Trench?" 516,430 (Nov 3).
+- **"New evidence" titles are working for LetsGoSwimmin':** sea reptile bigger than a blue whale 313.2K (Dec 7), colossal squid 206.9K (Dec 4), giant squid "we've been searching wrong" 305K-346K (Nov 25), false killer whales 1,652,921 (Nov 9). Its hadal-fish-limit video "The Invisible Line No Fish Can Survive Below" has only 21K in 5 days (Dec 19).
+- **Fresh news, no YouTube coverage yet:** deepest explosive volcanic eruption ever documented, pyroclastic rocks at 6,148 m in the Mariana forearc (Stern et al., Frontiers in Earth Science, Dec 9 2026). Only Shorts so far, 3-4.7K views at most. The team's ROV (Jason) stops at 6,500 m: "We were unable to study the seafloor between 6,500 and 11,000 m".
+- Competitors: Depth Theory (47.9K) "Why You'd Never Want To Meet A Sperm Whale" 10.0M (14.7x); Stefan Milo "Why did it take us 300,000 years to get going?" 3,472,085 (7.77x, Nov 26); Natural World Facts "The Abyss | Deep Sea Documentary for Sleep" 10,292,592 (no new upload in 28 days); SEA latest 244,896 (below its norm). ApexMorph "Why Haven't Whales Evolved Gills" 364,716 (7.12x).
+
+### Scores (D30 C25 T20 V15 O10)
+| # | Opportunity | D | C | T | V | O | Total | Evidence / note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **The whale graveyard 7 km down (Diamantina Zone necropolis, Nature 2026)** | 28 | 24 | 18 | 13 | 7 | **90** | Food-fall lane: 7,474,501 (BlackWater, 60.9K subs), 4,056,886 (SHARK BYTES), 1,047,418 in 17 days (ApexMorph, 6.17x). The exact topic: Nature Video 1.6M, 7 Days of Science 263K (4x subs). Only news clips so far; no documentary. It ties our beaked-whale film (Ep10: the fossils are mostly beaked whales) to our Fendouzhe film (Ep3: same submersible). V 13: no licensable footage, so Blender reconstructions of bones, whale falls and the sub + motion graphics. DEVELOPING. |
+| 2 | What's under Antarctica's ice / "Why we can't truly explore Antarctica" | 28 | 22 | 17 | 12 | 3 | 82 | BTB Antarctic Ocean 946K, Snoozy Science 239K on 18.8K. Still on hold until Ep4 (A-84, same region) has data after Dec 28. |
+| 3 | Why we can't explore the bottom of the Challenger Deep (with the Dec 9 2026 deepest-eruption paper) | 26 | 20 | 17 | 11 | 4 | 78 | BTB Mariana "can't explore" 1,763,403; Arabic version 516,430; World Untangled (5.43K) Mariana 2,356,706. The eruption news is fresh (Shorts ≤4.7K), but BTB owns the title. Candidate for a Short instead. |
+| 4 | Alligators dropped into the deep sea | 29 | 22 | 17 | 9 | 1 | 78 | 7,474,501 (BlackWater, which has its own footage). Saturated by one owner. |
+| 5 | Giant squid: "millions of them, we've been searching wrong" | 24 | 22 | 17 | 12 | 3 | 78 | LetsGoSwimmin' 305K-346K (Nov 25); ApexMorph "giant predators" 337K (vidiq, 11.49x). |
+| 6 | "Sea monsters the ocean has shown us only once" | 24 | 22 | 18 | 10 | 3 | 77 | Soren Vance (649 subs) 92K (Aug 12). List format, fabrication-prone. |
+| 7 | Cow + Pacific sleeper sharks, South China Sea | 28 | 21 | 17 | 9 | 1 | 76 | 4,056,886 + 1,265,860 + 1,047,418: three versions already. |
+| 8 | Why we can't truly explore the Blue Hole | 26 | 20 | 17 | 10 | 2 | 75 | LetsGoSwimmin' 1.5M (Oct 13); our earlier Great Blue Hole score 71. Taken. |
+| 9 | Colossal squid, new evidence | 22 | 21 | 17 | 11 | 3 | 74 | LetsGoSwimmin' 206.9K (Dec 4). |
+| 10 | Deep-sea sleep documentary (long compilation) | 28 | 15 | 14 | 12 | 4 | 73 | NWF "The Abyss" 10.29M, "Into the Abyss" 12.1M. A format for later, once we have 10+ films to compile. |
+| 11 | False killer whales | 27 | 18 | 16 | 10 | 2 | 73 | 1,652,921 (LetsGoSwimmin'). Predator-fear lane, weak mystery fit. |
+| 12 | Deepest explosive eruption, Mariana (as a Short) | 16 | 21 | 16 | 11 | 8 | 72 | Fresh (Dec 9); news Shorts 91-4.7K views. Good Short, not a long-form. |
+| 13 | Greenland shark | 24 | 20 | 16 | 10 | 2 | 72 | Depth Theory 866K (1.3x), Real Wild 361K. Heavily covered. |
+| 14 | Kikai caldera magma refilling (underwater supervolcano) | 18 | 21 | 17 | 11 | 3 | 70 | Several videos found; their view counts were not available in search results. |
+| 15 | Sperm whale, "never want to meet" | 27 | 18 | 15 | 9 | 1 | 70 | Depth Theory 10.0M; we already made Ep7 (Dec 30). |
+| 16 | Whales never evolved gills | 23 | 19 | 16 | 9 | 3 | 70 | ApexMorph 364,716 (7.12x). Evolution explainer, weak "deep" fit. |
+| 17 | Magnapinna (bigfin) squid | 18 | 22 | 17 | 11 | 2 | 70 | CosmicIn60 25K on 14.7K (unchanged). |
+| 18 | The hadal fish limit (~8,200 m) | 15 | 21 | 16 | 12 | 5 | 69 | LetsGoSwimmin' 21K in 5 days (0.6x subs): under-performing on a big channel. |
+| 19 | Sea reptile as big as a blue whale | 22 | 19 | 16 | 9 | 2 | 68 | 313.2K (LetsGoSwimmin'). Extinct, not deep. |
+| 20 | Clam that lives in a sea urchin's throat (ZooKeys 2026) | 10 | 20 | 16 | 11 | 9 | 66 | No YouTube coverage found. Short candidate. |
+| 21 | Argentina's deep coral reef (Bathelia, ~1,000 m, 40 suspected new species) | 12 | 18 | 15 | 13 | 8 | 66 | Ocean Conservancy 2026 review; no YouTube numbers found. |
+| 22 | Stefan Milo-style deep-time human prehistory | 24 | 18 | 14 | 4 | 2 | 62 | 3,472,085 (7.77x). Off-brand for a sea channel. |
+| 23 | Why we can't truly explore the Bermuda Triangle | 22 | 18 | 15 | 4 | 1 | 60 | 171.7K-185K. Fringe-heavy topic. |
+| 24 | Why we can't explore the deep Amazon / Congo jungle | 22 | 17 | 14 | 4 | 1 | 58 | AbyssLab 695K / 542K. Land, off-brand. |
+| 25 | "Why We Can't Truly Explore the Deep Ocean" (generic) | 8 | 15 | 12 | 10 | 1 | 46 | BTB 71,325, about 0.5x its median: generic places don't break out. |
+| 26 | "A deep-sea camera filmed something uncoil beside a whale fall" | — | — | — | — | — | rejected | 129,604 (The Sealed Record), built on an invented event. |
+
+### Why the whale-graveyard film should work (from titles, descriptions and chapters of the winners)
+- Click: the food-fall winners all promise "what happened to a body on the seafloor". The graveyard multiplies that by nearly 500, adds "7 km down", and adds deep time ("5 million years").
+- Watch: a dive structure. The first bone at 7,002 m → what a whale fall is (the stages) → the record before this (4,204 m) → 32 dives → the living falls (the deepest ever, at 6,789 m; animals new to science) → the minke whale that fed at the surface → the fossils (the densest bones of any living animal) → a new extinct species → dating with strontium → why here (beaked-whale hunting grounds, almost no sediment) → how little has been seen (0.64 km² out of 1,200 km).
+- Share: "a graveyard with up to 760 whales per square kilometre", "bones that have lain uncovered on the seafloor for 5 million years", "a krill eater from the top 150 m ended up 7 km down".
+
+### Developed concept (90): the whale graveyard
+- Title: Scientists Found a Whale Graveyard 7 km Under the Sea. Some Bones Are 5 Million Years Old
+- Thumbnail: black seafloor lit by one cone of submersible light; pale beaked-whale skulls and long snouts scattered across it, some crusted black; one whale skeleton (vertebrae + ribs) with white bacterial mat in the light. Text "7 KM DOWN" and "5 MILLION YEARS". Small "3D reconstruction" label. Everything shown is in the film.
+- Hook (0-2 s): darkness; a light cone sweeps over silt and stops on a pale bone; depth readout "7,002 m". VO: "Seven kilometres down, a submersible's lights found a bone."
+- Structure (~4.5 min): first find → whale falls explained → the old depth record → the Diamantina Zone (map with real coastlines) → 485 sites, up to 759.5 per km² → five still being eaten, the deepest living whale fall → the minke whale → fossils, beaked-whale beaks, Fe-Mn crust, densest bones → 43 fossils, 6 species, a new one (Pterocetus diamantinae) → strontium dating, 0.12 to 5.26 Ma → why here → we've seen 0.64 km² → close.
+- Edge: the only documentary-length version; links Ep3 (Fendouzhe) and Ep10 (beaked whales). Honest labels: all seafloor scenes are 3D reconstructions; map coastlines are real; counts and depths come from the paper.
+
+### Fact-check (primary/authoritative sources)
+| Claim in narration | Source | Status |
+|---|---|---|
+| Fendouzhe (HOV, rated to 11,000 m) from R/V Tansuoyihao, 8 Feb - 17 Mar 2023; first whale fossils on dive FDZ159 at 7,002 m near the deepest point of the Dordrecht Deep | Peng et al. 2026, Nature, doi:10.1038/s41586-026-10546-z | ✔ |
+| Dordrecht Deep max 7,079 m (Fendouzhe CTD, 2023) | Peng 2026 | ✔ (narration says "one of the deepest places in the Indian Ocean", no ranking) |
+| 32 dives; 485 whale-fossil sites and active whale falls; 476 fossil cetaceans + 5 modern whale falls; finds between 4,616 and 7,001 m; zone ~1,200 km long | Peng 2026 (abstract + results); CAS release Jun 10 2026 | ✔ ("nearly five hundred") |
+| "The most extensive accumulation of whale carcasses and fossils ever found" | Live Science Jun 10 2026, reporting the researchers; Nature Asia press release | ✔ (narration: "the biggest whale graveyard ever found") |
+| Whale-fall stages: scavengers remove soft tissue in months; enrichment stage; sulfophilic stage lasting decades as bacteria break down bone lipids | NOAA National Ocean Service; NOAA ONMS poster (sulphophilic up to 50 years); Smith & Baco 2003 | ✔ |
+| Most whale falls found above ~4,000 m; deepest previously known 4,204 m, SW Atlantic | Peng 2026 (Main, ref 14) | ✔ |
+| Five active falls, all in the sulfophilic stage; bones with white microbial mats and Osedax bone-boring worms | Peng 2026 | ✔ |
+| WF1, a beaked-whale carcass of three vertebrae at 6,789 m, is the deepest active whale-fall community | Peng 2026 | ✔ |
+| Megafauna (Osedax, snails, vesicomyid clams, brittle stars) up to 2,840 individuals per m²; most taxa may be new to science (21 species sequenced, 1 matched to a known species) | Peng 2026 | ✔ |
+| Clams are chemosynthesis-based | Peng 2026 abstract ("chemosynthesis-based bivalves") | ✔ |
+| Largest carcass WF3: 5-m skeleton, Antarctic minke whale by earbone + mitogenome; feeds on krill mostly above 150 m | Peng 2026 | ✔ (depth of WF3 not stated, so narration says "far below", not a number) |
+| Fossils almost exclusively beaked-whale rostra; some of the highest bone density and mineral content among living vertebrates; Fe-Mn oxide coating | Peng 2026 (Genesis section, ref 41) | ✔ |
+| 43 fossils studied → five beaked-whale species + one baleen whale; living Andrews' beaked whale (M. bowdoini) and strap-toothed whale (M. layardii); extinct Pterocetus benguelae and Izikoziphius rossi; new species Pterocetus diamantinae | Peng 2026; CAS release | ✔ |
+| Sr-isotope dating of 33 bones; 25 gave ages 0.12-5.26 Ma; oldest Pterocetus 5.26 Ma (Early Pliocene) | Peng 2026 | ✔ |
+| Up to 759.5 whale remains per km² | Peng 2026; Nature Asia release | ✔ ("more than seven hundred") |
+| Why here: deep V-shaped topography rich in squid and fish = beaked-whale foraging ground; topographic focusing; sedimentation 0.05-0.55 cm per thousand years, so bones stay exposed for hundreds of thousands of years, here up to 5.3 Ma | Peng 2026 (Genesis section) | ✔ (narration says "the scientists think", since the paper says "may explain") |
+| Total area surveyed on 32 dives: 0.64 km² | Peng 2026 (Implications) | ✔ |
+Deliberately left out: the CAS release's extrapolation to "more than 10 million" whale remains (an extrapolation, not in the paper's text we could read), any cause of death for the whales, any claim that the whales came here to die.

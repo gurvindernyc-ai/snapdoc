@@ -109,3 +109,37 @@ Notes
 - SHORTS traffic jumped from 173 to 703 analytics views (these figures lag the Data API, so most of the jump is earlier days being filled in). Search views went from 6 to 24, the first meaningful search traffic.
 - First subscriber attributed to a video: the "Dinosaur-Age Lineage" Short (+1). It is still the top video (430 views), but its retention is middling (55%). The 25-second Bloop Short holds 98%, Everest 91%, Mars 78%; the 57-second Time Short 45%. Retention favours tight 13-25 s Shorts.
 - Ep6 (Black Sea drain) has 8 views about 41 h after going public; its retention row is not available yet. Ep2 (public since yesterday 17:00 UTC) has 1 view. The long-form films still get no browse or suggested traffic (RELATED_VIDEO 1).
+
+## 2026-12-25 (pulled ~13:45 UTC, range last 30 days incl. today)
+
+Channel: HadalStories — subscribers 6 (+2 vs Dec 24), lifetime views 1,302 (+353), video count 15 (Data - Channel).
+
+| Video | ID | Published (UTC) | Views (Data API) | Likes | Comments | Analytics: views / engaged views / avg view duration / avg % viewed / subs gained / shares |
+|---|---|---|---|---|---|---|
+| The Navy Heard a "Sea Monster" #shorts (S6) | cXAMyV156V8 | 2026-12-24 17:07 | 434 | 4 | 0 | not available yet |
+| A Dinosaur-Age Lineage, Alive 10 km Down #shorts | -CvprxTMfxQ | 2026-12-21 23:05 | 432 | 2 | 0 | 430 / 179 / 15.8 s / 61.7% / 1 / 0 (47 min watched) |
+| Life Found 9.5 km Down (3D Reconstruction) #shorts (S14) | TnushJVC31k | 2026-12-24 23:04 | 175 | 1 | 0 | not available yet |
+| The Ocean's "Bloop" Mystery, Solved #shorts | tAAzpXzfeL4 | 2026-12-21 17:13 | 142 | 1 | 0 | 137 / 46 / 20.9 s / 85.2% / 0 / 0 (16 min watched) |
+| We've Seen Under 0.001% of the Deep Seafloor #shorts | dQybxwQAQ0k | 2026-12-22 23:05 | 96 | 1 | 0 | 64 / 19 / 12.6 s / 60.7% / 0 / 0 |
+| Mount Everest Fits Inside This Trench #shorts | pjJ9E2LjUhg | 2026-12-19 23:04 | 88 | 2 | 0 | 90 / 24 / 15 s / 91.0% / 0 / 0 |
+| We Know Mars Better Than Our Own Seafloor #shorts | SiScW8CJ_8E | 2026-12-20 17:04 | 70 | 2 | 0 | 70 / 24 / 12.5 s / 76.5% / 0 / 0 |
+| 3 in 4 of These Animals Make Their Own Light #shorts | LxAf1zZ3Qkk | 2026-12-22 17:10 | 51 | 0 | 0 | 48 / 9 / 13.3 s / 45.0% / 0 / 0 |
+| 2019 Was 8 Years Ago. Why Does Time Speed Up? #shorts | atAseKIpdSg | 2026-12-20 15:05 | 37 | 1 | 0 | 38 / 16 / 22.5 s / 44.6% / 0 / 0 |
+| No Sunlight. Still Alive. #shorts | -Y3VZSnj8BA | 2026-12-20 23:03 | 31 | 2 | 0 | 33 / 12 / 0 s / 40.8% / 0 / 0 |
+| This Sound Was Heard 12,000 km Away #shorts (S3) | ZhIqYYMrODE | 2026-12-23 23:05 | 1 | 0 | 0 | not available yet |
+| We Drained the Black Sea (Ep6, 4:31) | QbtWl-ecH8c | 2026-12-22 20:05 | 8 | 0 | 0 | 2 / 1 / 0 s / 9.4% / 0 / 0 |
+| What Lives 11 km Under the Ocean? \| The Deep (Documentary) | vb_S-V32k0o | 2026-12-19 17:00 | 7 | 2 | 0 | 7 / 6 / 0 s / 9.9% / 0 / 0 |
+| How Ice Carved a 1,300-Metre-Deep Valley \| Fjords Explained | slWJfFmmCAQ | 2026-12-21 07:05 | 4 | 0 | 0 | 2 / 2 / 60 s / 137.1% / 0 / 0 |
+| The Ocean's Secret Sound Highway (Ep2) | UTn71mtnzQc | 2026-12-23 17:00 | 1 | 1 | 0 | 1 / 1 / 60 s / 39.7% / 0 / 0 |
+| The Loudest Animal on Earth (private, scheduled Dec 30) | E3QOXgBoAlE | — | 0 | 0 | 0 | not available yet |
+
+Traffic source (analytics, all videos): SHORTS 845, YT_SEARCH 32, YT_OTHER_PAGE 17, YT_CHANNEL 13, PLAYLIST 2, SUBSCRIBER 1, RELATED_VIDEO 1, EXT_URL 1 (first external-link view), NO_LINK_OTHER 0.
+Impressions and click-through rate: not available through this tool.
+Comments: the Comments table returned no rows, so there was nothing to reply to.
+Metricool schedule: 18 posts from today to Jan 9, all PENDING, none failed, none drafts.
+
+Notes
+- Best first day yet: "The Navy Heard a 'Sea Monster'" (S6, 23 s) reached 434 views in about 20 hours, level with the 4-day-old "Dinosaur-Age Lineage" Short. A named authority (the Navy) plus a mystery sound in the title. Its retention row is not available yet.
+- The first 3D Short (S14, 44 s) has 175 views in about 14 hours, a faster start than the motion-graphics Shorts at the same age (49-71).
+- Ep6 (Black Sea drain) is the first long-form with a retention row: 2 analytics views, 9.4% viewed. That's far too few views to judge the drain format; long-form still gets almost no browse or suggested traffic (RELATED_VIDEO 1).
+- Search keeps growing slowly (24 → 32).
