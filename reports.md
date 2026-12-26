@@ -209,3 +209,48 @@
 2. Cut a second Ep11 Short ("bones uncovered for 5 million years").
 3. Consider a Short on the Dec 9 Mariana deepest-eruption paper.
 4. Manual: upload the Ep6–Ep9 SRT files in YouTube Studio.
+
+## 2026-12-26
+
+**Research:** I scored 24 opportunities (research.md, round 7). YouTube watch pages couldn't be read today (the fetch service's rate limit), so the view counts come from outlierkit channel snapshots (dates noted in research.md) and the science comes from primary papers.
+- **"X get creepier the deeper you go" is still the strongest documentary format in our lane.** Mr. Science has 16.0M on its deep-sea version (17x its median), BeyondTheBlue 2.7M on squids (20.6x), Axen 161K (12.4x). The generic version is everywhere; single-animal versions are still open.
+- **Predator-fear titles are the autumn's biggest outliers, but they are off-brand.** OctoLab's orca video has 8.0M (320x), its polar bears 2.8M (112x).
+- **"Deepest hole / what lies beneath" travels.** Kola Superdeep has 4.9M (ReYOUniverse, 40.2x) and 1.4M (GoDocs, 10.1x), but 8+ versions exist.
+- **Fresh December science with no YouTube coverage:** an unidentified fish choir off California (UF440, Global Change Biology, Dec 21) and a 2,000 m "chimney" of Antarctic water in the Atlantic (Nature, Dec 16). Both are better as Shorts.
+- Top scores:
+  - Red Sea drain 83 (still on hold: no drain-format retention yet)
+  - **Octopuses get stranger the deeper you go 82 (developed)**
+  - Antarctica under the ice 82 (on hold until Ep4, Dec 28)
+  - Kola Superdeep 78
+  - Fin whale songs that image the Earth's crust 76
+
+**Produced:**
+- **Ep12, "Octopuses Get Stranger the Deeper You Go (Down to 7 km)" (4:19).**
+  - Story, one rung per depth: a mother at 1,397 m who guarded her eggs for 53 months, the longest brooding ever recorded → Stauroteuthis, whose suckers make light → the Octopus Garden at ~3,200 m (5,718 counted, the largest known gathering of octopuses) → "Casper" at 4,290 m, whose relatives lay eggs on sponges that grow only on the manganese nodules mining would collect → finned, ink-less dumbo octopuses → the 6,957 m Java Trench record, and nothing confirmed below it.
+  - Visuals and sound: Blender 3D octopuses (labelled reconstructions), a to-scale depth bar through the whole film, bm_george narration and sound design.
+  - Checks: 14 claims checked against the papers (Robison 2014, Johnsen 1999, Barry 2023, Purser 2016, Jamieson & Vecchione 2020); 9 sources in the description; captions burned in, plus an SRT file.
+  - The end card points to Ep1 ("What Lives 11 km Under the Ocean?"), which is already public.
+  - Scheduled on Metricool as 486877586 for **Jan 15, 15:00 ET** (3 days after Ep11), with a custom thumbnail.
+- **Short S26, "This Octopus Guarded Her Eggs for 53 Months" (21 s):** Metricool 486877609, Jan 15, 18:00 ET.
+- No existing scheduled post was changed. All 18 earlier Metricool posts are pending and none failed.
+
+**Performance (Windsor):**
+- Channel: 6 subscribers (no change) and 1,757 lifetime views (+455).
+- Top videos: S6 "The Navy Heard a 'Sea Monster'" has 497 views. S7 "Life That Doesn't Need Sunlight" has 307 in about 15 hours, our second-best first day.
+- Others: "Dinosaur-Age Lineage" has 432 views (62% viewed). S14 (3D) has 183. S15 (3D, dark oxygen) has 56 in about 9 hours.
+- Ep6 (Black Sea drain) has 10 views, with 8 analytics views at 23.6% average viewed. That is still too few to judge.
+- Traffic: Shorts feed 877, search 35, other YouTube pages 18, channel pages 13, subscribers 4, suggested videos 1.
+- Not available through this tool: impressions and CTR. Retention for the Dec 24-25 Shorts is not available yet.
+- Comments: none, so there were no replies.
+
+**Lessons:**
+1. Our two best first days both came from narrated Shorts with one idea and a mystery in the title ("The Navy heard a sea monster", "Life that doesn't need sunlight").
+2. Long-form still gets almost no suggested traffic, so every film needs a Short that points to it.
+3. Big outliers in this niche come from proven formats applied to one specific animal or place, not from generic topics.
+
+**Next:**
+1. Pull Ep3 (out today, 15:00 ET) and Ep4 (Dec 28) first-day numbers, plus retention for S6/S7.
+2. Reassess Antarctica (82) after Ep4, and the Red Sea drain once Ep6 or Ep8 has real retention.
+3. Possible Shorts: UF440 (the fish choir no one can identify) and the Dec 9 deepest-eruption paper.
+4. Pace: long-form is now scheduled through Jan 15 with almost no long-form data yet. I suggest new long-form only for scores of 85+ until Ep6-Ep8 have retention data.
+5. Manual: upload the Ep6-Ep9 SRT files in YouTube Studio.
