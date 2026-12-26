@@ -485,3 +485,73 @@ Deliberately left out: Hubbs' whale/BW37V (only a secondary source found today),
 | Why here: deep V-shaped topography rich in squid and fish = beaked-whale foraging ground; topographic focusing; sedimentation 0.05-0.55 cm per thousand years, so bones stay exposed for hundreds of thousands of years, here up to 5.3 Ma | Peng 2026 (Genesis section) | ✔ (narration says "the scientists think", since the paper says "may explain") |
 | Total area surveyed on 32 dives: 0.64 km² | Peng 2026 (Implications) | ✔ |
 Deliberately left out: the CAS release's extrapolation to "more than 10 million" whale remains (an extrapolation, not in the paper's text we could read), any cause of death for the whales, any claim that the whales came here to die.
+
+## 2026-12-26 — round 7 (24 opportunities)
+
+### New evidence (real numbers from outlierkit.com channel pages (snapshot dates noted), EurekAlert/ScienceDaily releases and primary papers, retrieved Dec 26 2026)
+- **YouTube watch pages could not be read today** (the fetch service's rate limit for youtube.com, twice). View counts below come from outlierkit snapshots, which lag by days to months; their snapshot dates are given. Where no number was found, it says so.
+- **"X get creepier/stranger the deeper you go" is still the strongest documentary format in our lane.** Mr. Science (224K subs, snapshot Aug 14) "Why Deep Sea Creatures Get Creepier the Deeper You Go" 16.0M (17x its median). BeyondTheBlue (194K, snapshot Aug 15) "Why Squids get Creepier the Deeper you Go" 2.7M (20.6x). Axen (66K, snapshot Dec 10) "Why Does the OCEAN Get Creepier the Deeper You Go?" 161K (12.4x). Natural World Facts "Why Sharks get Creepier the Deeper you Go" 12.0M (88.9x, 5 years old). Round 5: IntoTheBlue (5.61K) whales version 2,350,589. Octopus as a subject: Mr. Science "Nothing About Octopus Is Normal" 940K (1x, its median). Two octopus-specific "deeper" videos exist ("The Deeper Octopuses Live, the Less They Look Like Octopuses"; "Why Deep-Sea Octopuses Get Smarter the Deeper You Go"); their view counts: not available (YouTube pages blocked today).
+- **Predator-fear titles dominate this autumn, but they are off-brand.** OctoLab (77.4K, snapshot Oct 13) "Why The Ocean's Deadliest Predator Refuses To Kill Us" 8.0M (320x), polar bears 2.8M (112x), walruses 2.5M (100x), "Why Nobody Talks About The Second Biggest Animal on Earth" 802K (32.1x), "Why We Can't Find Any Colossal Squid Alive" 294K (11.8x). BeyondTheBlue's copy of the orca title: 1.2M (9.2x). Depth Theory (47.9K, snapshot Dec 20): sperm whale 10.0M (14.7x), colossal squid 976K (1.4x), Greenland shark 866K (1.3x).
+- **"Deepest hole / what lies beneath" works across channels.** ReYOUniverse (795K, snapshot Aug 15): Kola Superdeep 4.9M (40.2x), "Who is under the Amazon River?" 3.3M (27x), "Most horrifying places in the ocean 11,034 m below" 8.6M (70.5x). GoDocs (80.5K, snapshot Dec 2): "The Deepest Hole on Earth (And Why It Was Sealed)" 1.4M (10.1x). A YouTube search shows 8+ Kola videos.
+- **AbyssLab (5.3K, snapshot Oct 11)** keeps proving small channels can break out with "Why We Can't Truly Explore X": Deep Amazon 695K (63.2x), Deep Congo 542K (49.3x), NE Greenland 216K (19.6x).
+- **Fresh science (Dec 2026), no YouTube coverage found:** an unidentified midwater fish chorus (UF440, 440 Hz, ~400 m) off California, tracked 2008-2025, spread north during the 2014-16 heatwave (Kim et al., Global Change Biology, Dec 21; Scripps); a 2,000 m "chimney" of Antarctic bottom water rising through the Rio de Janeiro Fracture Zone, traced with a tracer released in 1996 (Messias et al., Nature, Dec 16, doi:10.1038/s41586-026-11426-2); "peat reefs", drowned 300-5,000-year-old forests now hosting reef fish, Mozambique (Lebrato et al., Scientific Reports, Dec 22); first footage of an anglerfish eating (Marine Biodiversity 2026, filmed off Namibia in 2021).
+- Competitors: Stefan Milo (654K, snapshot Oct 23) "Who are the Sentinelese really?" 2.6M (6x). Scary Interesting (2.0M, snapshot Oct 16) "The Most Dangerous Ocean Crossing on Earth" 3.3M (4.6x).
+
+### Scores (D30 C25 T20 V15 O10)
+| # | Opportunity | D | C | T | V | O | Total | Evidence / note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **Octopuses get stranger the deeper you go (a depth ladder: 53-month mother at 1,397 m → glowing suckers → the Octopus Garden at 3,200 m → Casper at 4,290 m → dumbo at 6,957 m, the deepest ever seen)** | 26 | 22 | 18 | 13 | 3 | **82** | Format proof: 16.0M (Mr. Science, 17x), 2.7M (BTB squid, 20.6x), 161K (Axen, 12.4x), 2.35M on a 5.61K channel (round 5). Subject: octopus 940K at Mr. Science's median. O only 3: two octopus "deeper" videos already exist (views not available today). Our edge: every rung is a named record from a paper (Robison 2014, Johnsen 1999, Barry 2023, Purser 2016, Jamieson & Vecchione 2020), and it links to Ep1/Ep3/Ep11 (hadal). V 13: no licensable footage, so Blender reconstructions. DEVELOPING. |
+| 2 | Red Sea drain | 27 | 21 | 17 | 13 | 5 | 83 | Unchanged from round 5. Still on hold: Ep6 (Black Sea drain) has 10 views and no usable retention yet. |
+| 3 | What's under Antarctica's ice | 28 | 22 | 17 | 12 | 3 | 82 | Unchanged; on hold until Ep4 (A-84, Dec 28) has data. |
+| 4 | Kola Superdeep Borehole, the truth vs the "hell sounds" myth | 27 | 21 | 17 | 12 | 1 | 78 | 4.9M (ReYOUniverse, 40.2x), 1.4M (GoDocs, 10.1x); 8+ versions found in one search. Saturated. |
+| 5 | Fin whales: the song so loud it images the Earth's crust (Kuna & Nábělek, Science 2021) | 20 | 21 | 17 | 11 | 7 | 76 | "Second biggest animal" lane: 802K (OctoLab, 32.1x), 65K (AbyssLab, 5.9x), 6+ copies. The seismic angle has only a technical talk. Hold: two of our sound films (Ep7, Ep10) are not out yet. |
+| 6 | Why we can't find colossal squid alive | 23 | 22 | 17 | 11 | 2 | 75 | 294K (OctoLab, 11.8x), 976K (Depth Theory, 1.4x), 206.9K (LetsGoSwimmin', round 6). Covered. |
+| 7 | "Why the ocean gets creepier the deeper you go" (generic) | 28 | 18 | 17 | 12 | 0 | 75 | 16.0M, 12.0M, 161K. Every channel has one; the specific-animal version (#1) is the open lane. |
+| 8 | What's under the Amazon (the "Hamza river" 4 km down) | 24 | 20 | 16 | 10 | 4 | 74 | ReYOUniverse 3.3M (27x, 3 years old). Fact-sensitive: Hamza is slow groundwater flow, not a river. |
+| 9 | Oarfish, the "doomsday fish" | 23 | 20 | 16 | 11 | 2 | 72 | Mr. Science 1.9M (2x). Earthquake myth needs careful framing. |
+| 10 | Orcas "refuse to kill us" | 30 | 18 | 16 | 8 | 0 | 72 | 8.0M (OctoLab, 320x), 1.2M (BTB copy). Off-brand (no depth or mystery) and already copied. |
+| 11 | UF440, the unidentified fish choir off California (Global Change Biology, Dec 21 2026) | 14 | 22 | 17 | 9 | 9 | 71 | Sound lane: our Navy "sea monster" Short is our best (497 views); Qxir 52 Hz 453,974 (round 5). No YouTube coverage found. Better as a Short now; long-form would repeat Ep10's mystery-sound structure before Ep10 has data. |
+| 12 | Most dangerous ocean crossing (Drake Passage etc.) | 25 | 17 | 16 | 9 | 2 | 69 | 3.3M (Scary Interesting, 4.6x); Capital Offense Drake Passage 195,520 (round 5). Adventure, weak mystery fit. |
+| 13 | Deep-time human prehistory | 27 | 17 | 15 | 4 | 2 | 65 | Axen 3.4M (261.5x), Stefan Milo Sentinelese 2.6M (6x). Off-brand. |
+| 14 | First footage of an anglerfish eating (Marine Biodiversity 2026) | 12 | 20 | 16 | 10 | 7 | 65 | YouTube numbers not available. Short candidate. |
+| 15 | Polar bears, "weirdest apex predator" | 28 | 14 | 14 | 6 | 1 | 63 | 2.8M (OctoLab, 112x). Off-brand. |
+| 16 | Seabed 2030: 28.7% of the seafloor mapped (Short) | 16 | 18 | 16 | 8 | 5 | 63 | Our "0.001%" Short 96 views, Mars Short 70. A follow-up Short. |
+| 17 | Flatworm cocoons from >6,000 m (Biology Letters 2024, recirculating) | 10 | 19 | 16 | 9 | 7 | 61 | 2024 study; Daily Galaxy recap Dec 2026. Short at most. |
+| 18 | Walruses | 27 | 13 | 13 | 6 | 1 | 60 | 2.5M (OctoLab, 100x). Off-brand. |
+| 19 | Ocean Census: 1,121 new species | 15 | 16 | 13 | 10 | 5 | 59 | Ocean Conservancy 2026 recap; no YouTube numbers found. |
+| 20 | Atlantic overturning "shortcut" (Nature, Dec 16 2026) | 8 | 17 | 13 | 10 | 9 | 57 | Fresh and original but abstract; no demand signal. |
+| 21 | Peat reefs: drowned forests turned reefs (Sci Rep, Dec 22 2026) | 6 | 15 | 13 | 10 | 9 | 53 | Shallow (2-4 m), off-brand. |
+| 22 | Sperm whale (any angle) | 28 | 18 | 15 | 9 | 0 | 70 | Depth Theory 10.0M; we already have Ep7 (Dec 30). |
+| 23 | Deepest explosive eruption, Mariana (Short) | 16 | 21 | 16 | 11 | 8 | 72 | Unchanged from round 6; still a Short candidate. |
+| 24 | "Nothing about X is normal" format (Titanoboa 3.6M, sperm whales 3.2M) | 25 | 17 | 16 | 9 | 1 | 68 | Mr. Science. Format note; BTB already did "Nothing About The Mariana Trench Is Normal" (2.4M, 18.3x). |
+
+### Why the octopus film should work (from titles, descriptions and chapters of the winners)
+- Click: the "deeper you go" format promises a journey down with a payoff at the bottom. Ours ends on a world record (6,957 m, the deepest octopus ever seen) and an open question (nothing confirmed below it).
+- Watch: one rung per depth, each with a strange fact that tops the last: a mother that starves herself for 53 months → suckers that became lights → 20,000 octopuses on one warm hill → a ghost octopus whose nursery depends on rocks mining would remove → a finned, ink-less dumbo at almost 7 km.
+- Share: "she guarded her eggs for four and a half years and never ate", "the largest gathering of octopuses on Earth", "octopuses with no ink".
+
+### Developed concept (82): Octopuses Get Stranger the Deeper You Go
+- Title: Octopuses Get Stranger the Deeper You Go (Down to 7 km)
+- Thumbnail: dark seafloor, the pale dumbo octopus (3D render, fins spread) lit by a lander lamp; left: a thin depth bar from 0 to 7,000 m with a gold marker at 6,957 m. Text "THE DEEPER, THE STRANGER" and "6,957 m". Small "3D reconstruction" label. Everything shown is in the film.
+- Hook (0-2 s): black; a lamp comes on over grey silt; depth readout counts to 6,957 m; a pale finned octopus drifts into the light. VO: "Seven kilometres down, in a trench in the Indian Ocean, a camera filmed an octopus."
+- Structure (~4.5 min): deepest sighting (hook) → the rule: deeper = stranger → shallow octopus (ink, colour, grip) → 1,397 m: the 53-month mother → Stauroteuthis' glowing suckers → 3,200 m: the Octopus Garden (5,718 counted, >20,000 possible, warm springs, <2 years vs 5-8) → 4,290 m: Casper, eggs on sponge stalks on manganese nodules, the mining experiment → cirrates: fins, cirri, no ink → 6,957 m, Java Trench, 2019; old record 5,145 m (1971); +1,812 m → is that the limit? unconfirmed reports ~8 km; trenches go to 11 → close.
+- A depth bar on the left of the frame tracks every rung, so viewers always know how deep they are.
+- Honest labels: all animals and scenes are 3D reconstructions; the depth bar is to scale; the brooding-time and temperature numbers come from the papers.
+
+### Fact-check (primary/authoritative sources)
+| Claim in narration | Source | Status |
+|---|---|---|
+| Deepest octopus ever seen: Grimpoteuthis (dumbo), 6,957 m, Java Trench (11.12'S 114.93'E), April 2019, baited lander cameras, Five Deeps Expedition; second sighting 5,760 m | Jamieson & Vecchione 2020, Marine Biology 167:82, doi:10.1007/s00227-020-03701-1; Guinness World Records "Deepest octopus" | ✔ |
+| Previous reliable record 5,145 m (Jahn 1971, off Barbados); new record extends it by 1,812 m ("almost two kilometres") | Jamieson & Vecchione 2020 | ✔ |
+| Unverified Soviet trawl reports of cephalopods to ~8,100 m, considered uncertain | Jamieson & Vecchione 2020 | ✔ (narration: "hint at... never been confirmed") |
+| Deepest trenches ~11 km | Challenger Deep ~10,935 m (Bongiovanni et al. 2022, cited in Ep1/Ep11) | ✔ ("go down to eleven") |
+| Shallow octopuses change colour, grip with suckers, release ink | General cephalopod biology | ✔ (generic) |
+| Graneledone boreopacifica: Monterey Canyon, 1,397 m; first seen April 2007, brooding from May 2007; 18 visits; last seen Sept 2011; 53 months; 155-165 eggs; never seen feeding (ignored offered crab); "by far the longest egg-brooding period ever reported for any animal species" | Robison et al. 2014, PLOS ONE 9(7):e103437 | ✔ ("about a hundred and sixty", "never once saw her eat") |
+| Stauroteuthis syrtensis: many suckers no longer grip; muscles replaced by light-producing cells; blue-green light; may lure prey (hypothesis) | Johnsen et al. 1999, Nature 398(6723), doi:10.1038/18131, and Biol Bull 197:26-39; HBOI release Mar 1999; Wikipedia (blue-green, modified suckers) | ✔ ("may use them") |
+| Octopus Garden: discovered Oct 2018 (E/V Nautilus, NOAA MBNMS + OET); ~3,200 m, hillock by Davidson Seamount off central California; 5,718 counted in 2.5 ha (< 4 football pitches); whole hill could exceed 20,000; 82% brooding females; "largest known aggregation of octopus on Earth"; Muusoctopus robustus | Barry et al. 2023, Science Advances (PMC10446498); MBARI/EurekAlert release Aug 2023 | ✔ |
+| Spring water near 10.8-11°C vs ambient 1.6°C; brood ~1.8 years ("less than two years"); 5-8 years estimated at ambient temperature | Barry et al. 2023; MBARI release | ✔ |
+| "Casper": Feb 2016, NOAA Okeanos Explorer, ROV Deep Discovery, 4,290 m off Necker Island (NW Hawaiian Islands), ~10 cm, previously unrecognized species; such finless octopods thought to occur only to ~2,600 m | Purser et al. 2016, Current Biology (AWI ePIC 43129); Univ. Hawaii/SOEST release Dec 2016; GEOMAR/AWI release | ✔ |
+| Relatives in the Peru Basin (~4,120-4,197 m) guarding eggs laid on stalks of dead sponges that grow only on manganese nodules | Purser 2016; Univ. Hawaii release ("sponges that grow only on manganese nodules") | ✔ |
+| DISCOL mining-disturbance experiment, Peru Basin: many animal populations not recovered 26 years later | GEOMAR/AWI release (Purser 2016 context) | ✔ ("an experiment that simulated mining") |
+| Cirrates: two fins on the mantle, cirri on the arms, webbing, no ink sac | Wikipedia "Cirrina" ("Cirrate octopuses are noteworthy for lacking ink sacs", cited statement) | ✔ |
+Deliberately left out: a nodule growth rate (no primary source read today), any claim that the dumbo octopus lives deeper than the sighting, a reason why deep octopuses lost their ink (only speculation found), claims about octopus intelligence at depth.

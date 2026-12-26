@@ -1,0 +1,21 @@
+# Hadal Stories Ep12 narration (bm_george). Every claim is in research.md (2026-12-26 fact-check table).
+SCENES = [
+ ('s01', "Seven kilometres down, in a trench in the Indian Ocean, a camera filmed an octopus. No octopus has ever been seen deeper."),
+ ('s02', "Octopuses live in every ocean, from rock pools to the abyss. And the deeper they live, the stranger they get."),
+ ('s03', "Near the surface, an octopus is a master of escape. It changes colour in a blink, grips with its suckers, and vanishes behind a cloud of ink."),
+ ('s04', "Now go down. In 2007, in Monterey Canyon off California, a robot found a female octopus on a rock, one thousand three hundred and ninety-seven metres deep."),
+ ('s05', "She laid about a hundred and sixty eggs, and wrapped herself over them. The scientists came back eighteen times. She was always there. They never once saw her eat."),
+ ('s06', "She guarded those eggs for fifty-three months. Four and a half years. It is the longest brooding period ever recorded for any animal."),
+ ('s07', "Deeper, in open water, lives an octopus whose arms glow. In Stauroteuthis, many of the suckers no longer grip. Their muscles have been replaced by cells that make blue-green light. It may use them to lure its prey."),
+ ('s08', "At three thousand two hundred metres, off central California, explorers in 2018 found something nobody expected. Thousands of octopuses, packed together on one small hill."),
+ ('s09', "In an area smaller than four football pitches, scientists counted five thousand seven hundred and eighteen. The whole hill may hold more than twenty thousand. Most of them were mothers, guarding eggs. It is the largest gathering of octopuses known on Earth."),
+ ('s10', "The secret is heat. Warm water seeps out of the seafloor here, up to nearly eleven degrees. The sea around it is just one point six. In the warmth, the eggs hatch in less than two years. In the cold, scientists estimate it would take five to eight."),
+ ('s11', "At four thousand two hundred and ninety metres, near Hawaii, a robot filmed a small, ghost-white octopus in 2016. People called it Casper. It belongs to a species no one had recognised before."),
+ ('s12', "Octopuses like it were thought to live no deeper than about two thousand six hundred metres. Off Peru, its relatives were found guarding eggs laid on the stalks of dead sponges. And those sponges grow only on manganese nodules, the metal-rich rocks that deep-sea mining would collect."),
+ ('s13', "In an experiment that simulated mining on that seafloor, many animal populations had still not recovered twenty-six years later."),
+ ('s14', "Deeper still, octopuses stop looking like octopuses. Dumbo octopuses swim with two fins, like ears. Their arms are joined by webbing and lined with fine strands called cirri. And they have no ink sac at all."),
+ ('s15', "In April 2019, a camera lander dropped into the Java Trench, south of Indonesia. At six thousand nine hundred and fifty-seven metres, a dumbo octopus drifted into view. Before that, the deepest reliable sighting of any octopus was at five thousand one hundred and forty-five metres, from 1971."),
+ ('s16', "With a single camera drop, the known range of octopuses moved down by almost two kilometres."),
+ ('s17', "So is that the limit? Old Soviet trawl reports hint at octopuses around eight kilometres down, but they have never been confirmed. And the deepest trenches go down to eleven."),
+ ('s18', "Those last few kilometres of ocean have barely been looked at. And every time we look deeper, the octopuses get stranger."),
+]
