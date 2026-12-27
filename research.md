@@ -555,3 +555,67 @@ Deliberately left out: the CAS release's extrapolation to "more than 10 million"
 | DISCOL mining-disturbance experiment, Peru Basin: many animal populations not recovered 26 years later | GEOMAR/AWI release (Purser 2016 context) | ✔ ("an experiment that simulated mining") |
 | Cirrates: two fins on the mantle, cirri on the arms, webbing, no ink sac | Wikipedia "Cirrina" ("Cirrate octopuses are noteworthy for lacking ink sacs", cited statement) | ✔ |
 Deliberately left out: a nodule growth rate (no primary source read today), any claim that the dumbo octopus lives deeper than the sighting, a reason why deep octopuses lost their ink (only speculation found), claims about octopus intelligence at depth.
+
+## 2026-12-27 — round 8 (25 opportunities)
+
+### New evidence (real numbers from YouTube watch pages read through a second fetch service, outlierkit.com channel pages (snapshot dates noted), NOAA/NASA/ESA/BBC pages and primary papers, retrieved Dec 27 2026)
+- **Point Nemo / "the emptiest ocean" is breaking out right now.** Geo Because (2.3K subs) "Why Almost Nothing Crosses the South Pacific" 1,691,660 views since Dec 7 (about 735x its subscriber count; chapters end on Point Nemo and the spacecraft cemetery). Older proof: Chris Brown Explores (30.2K) "Visiting Point Nemo" 1,567,405 (Jun 2024); SciShow "This Is Where We're Gonna Bury The ISS" 242,633 (Oct 2025). Competition: Sargasso Films (3.67K) "The Terrifying Truth About The Most Remote Water on Earth", a ~1 h 55 min film, 61,384 (Nov 14), already uses the same sources we would (Lukatela, Morel 2007, D'Hondt 2009, the URI 100-million-year microbes, the Bloop, Mir, the ISS). Shorts: Atlas Notes "Point Nemo: The Nearest Humans Are in Space" 5.9K (Nov 20); Mapside Stories long-form 9K.
+- **The Mediterranean that dried up is the biggest science story of the autumn, and now saturated.** Deep Science with Mark Watts (50.8K) "The Moment the Atlantic Filled a Desert" 5,029,019 (Aug 22, ~99x subs); Documentary film factory (173K) 1,151,812 (Sep 12); Spinosnack (597K) 691,439 (Sep 14); Terra em Sigilo (2.67K) 20,286 (Sep 5). Late entry: Mr. Science (271K) "When an Entire Sea Dried Up" 23,113 in 9 days (Dec 6), against the ~940K median recorded in round 7: a clear saturation signal. Old: PBS Eons 5,726,138; RealLifeLore drain 6,888,398.
+- **The drain format is alive on small channels.** Deep Earth with Hector (1.66K, AI-labelled) "If You Drained the Oceans, This Is What You'd See" 352,467 (Dec 6), chapters by depth (100 m land bridges → 11,000 m Challenger Deep).
+- **Antarctica-without-ice keeps proving demand.** The Primal Years (4.89K) "What Antarctica Looks Like Without Ice" 728K (Oct 27, ~149x subs); Stephanie Harlowe "The Dark Side of Antarctica" 1.1M in 3 weeks.
+- **Golden orb (solved Apr 2026, bioRxiv preprint, NOAA/Smithsonian):** 観測の向こう (295 subs) 191K in 6 days (Dec 18, real NOAA footage); NOAA Ocean Exploration "Mysterious Golden Orb Identified!" ~260K; an English Short 39K in 8 days; at least 15 other Shorts at 0.1K–1.9K. Crowded in Shorts.
+- **Long "for sleep" compilations:** Natural World Facts (1.1M, snapshot Aug 17) "The Abyss | Deep Sea Documentary for Sleep (4K)" 8.4M (62.2x), "Into the Abyss: Creatures of the Midwater (Full Movie)" 10.0M (74.1x).
+- Others: LetsGoSwimmin' (37.6K) Kola "Why No One Talks about the Deepest Hole on Earth" 105K in 2 days, "Why Sperm Whales Get Deadlier the Deeper You Go" 112,490 (Nov 22). Origin Decoder (47.5K) Göbekli Tepe 829,482 (Oct 24). The Hidden Provinces (16.5K) Canadian Shield 311,651 (its first video). Xcipher (153, snapshot Oct 16) cave-diving tragedy 55.0K (107.6x). Painted Borders Bronze Age collapse 122K in 9 days.
+- **No demand signal:** Lake Nyos videos posted Oct-Nov 2026 on small/AI channels got 9, 32 and 68 views; Doggerland videos (Dec 2026, AI channels) 1-48 views.
+- Fresh news without YouTube numbers: 10 unknown wrecks in the Juminda minefield, Gulf of Finland (Dec 21); intact 1880 schooner Tom Boy, Lake Superior (Dec 17); Bronze Age amphorae off Kekova (Dec 24); sunken medieval settlement in Lake Issyk-Kul (Dec 22); Gribshunden chain mail (Nov 24).
+
+### Scores (D30 C25 T20 V15 O10)
+| # | Opportunity | D | C | T | V | O | Total | Evidence / note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **Point Nemo: where space stations go to die, over a seafloor nobody has measured** | 27 | 23 | 18 | 13 | 3 | **84** | 1,691,660 on a 2.3K channel (Dec 7), 1,567,405 (Chris Brown), 242,633 (SciShow), Short 5.9K. O only 3: Sargasso Films' 2-hour film (61K) covers the same ground. Edge: a tight vertical piece with a to-scale ISS-vs-land graphic, a 3D re-entry and the "depth is only an estimate" ending (Wessel 2010). **Developed as Short S27.** Long-form held: under the 85+ pace rule while Ep6-Ep8 have no retention data. |
+| 2 | What's under Antarctica's ice | 29 | 22 | 17 | 12 | 3 | 83 | D up 1: 728K (Primal Years, 4.89K), 1.1M (Harlowe). Still on hold until Ep4 (A-84) has data (out Dec 28). |
+| 3 | Red Sea drain | 27 | 21 | 17 | 13 | 5 | 83 | Unchanged; on hold until a drain film has retention data. |
+| 4 | The Mediterranean that dried up (Messinian / Zanclean megaflood) | 23 | 23 | 18 | 14 | 1 | 79 | 5.0M, 1.15M, 691K (Aug-Sep), but Mr. Science's Dec version 23K in 9 days (~0.02x its median). Saturated. |
+| 5 | Kola Superdeep | 27 | 21 | 17 | 12 | 1 | 78 | LetsGoSwimmin' 105K in 2 days adds another version. |
+| 6 | "If you drained all the oceans" (generic) | 26 | 20 | 17 | 14 | 1 | 78 | 352,467 (AI channel, Dec 6), RealLifeLore-era versions. Generic beats nothing we have; our drains are named places. |
+| 7 | Golden orb, solved | 25 | 22 | 17 | 10 | 2 | 76 | 191K (295-sub channel, real NOAA footage), 260K NOAA, 39K Short; 15+ Shorts. Without the real footage, V is low. |
+| 8 | Deep-sea "documentary for sleep" compilation | 28 | 14 | 15 | 12 | 4 | 73 | 8.4M (62.2x), 10.0M (74.1x). Hold until our films are public (after Jan 15). |
+| 9 | Why nothing crosses the South Pacific (shipping angle) | 27 | 18 | 17 | 10 | 1 | 73 | Geo Because owns it (1.69M); weak depth fit. |
+| 10 | Lake Nyos, the lake that killed 1,746 | 18 | 23 | 18 | 12 | 2 | 73 | Strong story, but 2026 uploads get 9-68 views. |
+| 11 | Cave-diving tragedies | 22 | 20 | 16 | 8 | 4 | 70 | 55.0K on 153 subs (107.6x). Real deaths: tone risk. |
+| 12 | Lovecraft's R'lyeh sits ~310 km from Point Nemo (Short angle) | 15 | 22 | 18 | 8 | 6 | 69 | No direct numbers; a hook inside #1. |
+| 13 | Göbekli Tepe "what it actually is" | 26 | 18 | 16 | 8 | 1 | 69 | 829,482 (Origin Decoder). Off-brand (land). |
+| 14 | Sperm whales "deadlier the deeper" | 26 | 18 | 15 | 9 | 0 | 68 | 112,490; we already have Ep7 (Dec 30). |
+| 15 | Sunken settlement in Lake Issyk-Kul (Dec 22) | 14 | 20 | 16 | 10 | 7 | 67 | Archaeologists avoid "city"; no YouTube numbers. |
+| 16 | 100-million-year-old microbes under the South Pacific Gyre | 12 | 22 | 17 | 9 | 6 | 66 | Japanese long-form 1,551 (Nov 3); Sargasso covers it. Better as a chapter of #1. |
+| 17 | "X is hiding something nobody talks about" format | 24 | 16 | 15 | 8 | 2 | 65 | Canadian Shield 311,651 (first video). Format note. |
+| 18 | Intact 1880 schooner Tom Boy, Lake Superior (Dec 17) | 14 | 18 | 16 | 11 | 6 | 65 | No YouTube numbers found. |
+| 19 | Doggerland / the 8,200-year-old Storegga tsunami | 12 | 20 | 16 | 12 | 3 | 63 | Dec 2026 uploads 1-48 views. |
+| 20 | Underwater "UFO files" | 20 | 18 | 15 | 6 | 2 | 61 | Off-brand and fabrication-prone. Not pursuing. |
+| 21 | Antarctic "bio-duck" sound (solved 2014: minke whale) | 10 | 20 | 16 | 8 | 6 | 60 | 13 views on a tiny channel. Short at most. |
+| 22 | 10 unknown wrecks in the Juminda minefield (Dec 21) | 10 | 18 | 14 | 9 | 8 | 59 | WWII tragedy; no YouTube numbers. |
+| 23 | Bronze Age collapse | 22 | 16 | 14 | 6 | 1 | 59 | 122K in 9 days; off-brand. |
+| 24 | Bronze Age wreck off Kekova (Dec 24) | 10 | 16 | 13 | 9 | 7 | 55 | No numbers. |
+| 25 | New seaweed species in Cornwall's maerl beds | 9 | 12 | 10 | 8 | 5 | 44 | BBC News 19,087. |
+
+### Developed concept (84): S27 "Where Space Stations Go to Die" (vertical Short, ~41 s)
+- Why a Short and not a film: the channel's views are 93% Shorts feed (1,450 of 1,549 in the last 30 days); long-form is booked through Jan 15 and still has no retention data; the score is under the 85 bar set on Dec 26 for new long-form.
+- Title: Where Space Stations Go to Die #shorts. Hook (0-2 s): gold dot pulsing in an empty dark-blue map, text "WHERE SPACE STATIONS GO TO DIE"; VO "This is Point Nemo, the place in the ocean farthest from land".
+- Structure: real-coastline map (Point Nemo + lines to Ducie, Motu Nui, Maher Island, "2,688 km") → to-scale graphic: space station ~400 km up vs nearest land 2,688 km → 3D re-entry, "263+ spacecraft, 1971-2018, incl. Mir" → map: ISS planned re-entry after 2030 into the ocean around Point Nemo → 3D descent to the abyssal plain, depth counter ending "≈ 3,650 m, estimated".
+- Why people would click / watch / share (from the winners): "the nearest humans are in space" and "spacecraft cemetery" are the two facts every Point Nemo winner leads with; the ending opens a question (we drop space stations into a spot whose seafloor depth is still an estimate).
+- Honesty: 3D shots labelled "3D reconstruction · not real footage"; the deorbit area is marked approximate; the depth is called an estimate.
+
+### Fact-check S27 (primary/authoritative sources)
+| Claim | Source | Status |
+|---|---|---|
+| Point Nemo, 48°52.6′S 123°23.6′W, the ocean point farthest from land, ~2,688 km from Ducie Island, Motu Nui and Maher Island | NOAA National Ocean Service "Where is Point Nemo?"; our great-circle check: 2,695 / 2,692 / 2,683 km | ✔ |
+| The closest people are often astronauts, ~400 km up | ISS orbit ~400 km (NASA); 400 < 2,688 km | ✔ ("often") |
+| More than 263 space objects brought down in the uninhabited ocean around Point Nemo, 1971-2018 | BBC Future, 9 Oct 2023 (citing a law-journal count); 2025 heritage study cited by SpaceDaily (Aug 2026) | ✔ (narration "more than two hundred and sixty"; card "263+ ... 1971–2018") |
+| Mir brought down in a controlled re-entry over the South Pacific, 23 March 2001 | NASA history (Uri, 2021); ESA Mir FAQ (target ~47°S 140°W, the area used for Progress re-entries) | ✔ |
+| ISS planned to re-enter over the South Pacific Oceanic Uninhabited Area, "the area around Point Nemo", after 2030 | NASA ISS Transition Report, Jan 2022; NASA OIG IG-24-020 (deorbit 2031) | ✔ ("after 2030") |
+| Seafloor depth at Point Nemo is an estimate (~3,651 m); nearest sounding ~90 km away (1972) | Wessel, Oceanography 23(3), 2010; Sargasso Films description (Nov 2026: "still not known") | ✔ ("almost four kilometres", "only an estimate") |
+| Seafloor appearance (reddish clay, scattered nodules) | Generic South Pacific red-clay plain (Fischer et al. 2009, Biogeosciences: "oceanic red-clays with manganese nodules") | shown as reconstruction, not claimed for the exact point |
+Left out: that debris lies "at" Point Nemo (it falls along long corridors, SpaceDaily 2026); the Bloop (located ~1,690 km away, an icequake: NOAA); the 100-million-year microbes (drilled 2,500+ km from Point Nemo).
+
+### S28 (Short from Ep8): "Nobody Knows How This Seal Got Here"
+- Cut from Ep8 (already fact-checked, round 3 table): the Baikal seal is the only seal species living only in fresh water, >3,000 km from the Arctic Ocean; how it got there is still an open question. Points to the Baikal film on its release day (Jan 3), which had no Short.

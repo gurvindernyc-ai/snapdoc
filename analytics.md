@@ -180,3 +180,41 @@ Notes
 - The analytics rows for Dec 24-25 Shorts have not filled in yet, so retention for S6, S7, S14 and S15 is not available yet.
 - Ep6 (Black Sea drain) now has 8 analytics views at 23.6% average viewed (about 64 s of 4:31). Still far too few views to judge the drain format. Long-form still gets almost no suggested traffic (RELATED_VIDEO 1).
 - Subscribers flat at 6. SUBSCRIBER traffic rose from 1 to 4.
+
+## 2026-12-27 (pulled ~08:30 UTC, range last 30 days incl. today)
+
+Channel: HadalStories — subscribers 6 (no change vs Dec 26), lifetime views 2,073 (+316), video count 19 (Data - Channel).
+
+| Video | ID | Published (UTC) | Views (Data API) | Likes | Comments | Analytics: views / engaged views / avg view duration / avg % viewed / subs gained / shares |
+|---|---|---|---|---|---|---|
+| The Navy Heard a "Sea Monster" #shorts (S6) | cXAMyV156V8 | 2026-12-24 17:07 | 497 | 6 | 0 | 416 / 177 / 18.0 s / 71.9% / 3 / 0 (53 min watched) |
+| A Dinosaur-Age Lineage, Alive 10 km Down #shorts | -CvprxTMfxQ | 2026-12-21 23:05 | 432 | 2 | 0 | 437 / 180 / 15.7 s / 62.3% / 1 / 0 |
+| Life That Doesn't Need Sunlight #shorts (S7) | -JtSsrKlK5M | 2026-12-25 17:08 | 349 | 1 | 0 | not available yet |
+| Life Found 9.5 km Down (3D Reconstruction) #shorts (S14, 0:44) | TnushJVC31k | 2026-12-24 23:04 | 187 | 2 | 0 | 166 / 74 / 171.9 s / 387.5% (replays) / 0 / 0 (212 min watched) |
+| The Ocean's "Bloop" Mystery, Solved #shorts | tAAzpXzfeL4 | 2026-12-21 17:13 | 142 | 1 | 0 | 142 / 48 / 20 s / 82.9% / 0 / 0 |
+| We've Seen Under 0.001% of the Deep Seafloor #shorts | dQybxwQAQ0k | 2026-12-22 23:05 | 96 | 1 | 0 | 100 / 26 / 25.4 s / 141.7% / 0 / 0 |
+| Mount Everest Fits Inside This Trench #shorts | pjJ9E2LjUhg | 2026-12-19 23:04 | 88 | 2 | 0 | 90 / 24 / 15 s / 91.0% / 0 / 0 |
+| We Know Mars Better Than Our Own Seafloor #shorts | SiScW8CJ_8E | 2026-12-20 17:04 | 70 | 2 | 0 | 70 / 24 / 12.5 s / 76.5% / 0 / 0 |
+| Oxygen Made in Total Darkness? #shorts (S15, 3D) | v_rdCpgqAao | 2026-12-25 23:04 | 64 | 0 | 0 | not available yet |
+| 3 in 4 of These Animals Make Their Own Light #shorts | LxAf1zZ3Qkk | 2026-12-22 17:10 | 51 | 0 | 0 | 52 / 10 / 12 s / 51.6% / 0 / 0 |
+| 2019 Was 8 Years Ago. Why Does Time Speed Up? #shorts | atAseKIpdSg | 2026-12-20 15:05 | 39 | 1 | 0 | 38 / 16 / 22.5 s / 44.6% / 0 / 0 |
+| No Sunlight. Still Alive. #shorts | -Y3VZSnj8BA | 2026-12-20 23:03 | 31 | 2 | 0 | 33 / 12 / 0 s / 40.8% / 0 / 0 |
+| Saved by an Underwater Sound #shorts (S8) | JCevIeoZPMg | 2026-12-26 17:08 | 28 | 0 | 0 | not available yet |
+| This Sound Was Heard 12,000 km Away #shorts (S3) | ZhIqYYMrODE | 2026-12-23 23:05 | 1 | 0 | 0 | 1 / 0 / not available / not available / 0 / 0 |
+| We Drained the Black Sea (Ep6, 4:31) | QbtWl-ecH8c | 2026-12-22 20:05 | 10 | 0 | 0 | 8 / 3 / 60 s / 23.6% / 0 / 0 |
+| What Lives 11 km Under the Ocean? \| The Deep (Documentary) | vb_S-V32k0o | 2026-12-19 17:00 | 7 | 2 | 0 | 7 / 6 / 0 s / 9.9% / 0 / 0 |
+| How Ice Carved a 1,300-Metre-Deep Valley \| Fjords Explained | slWJfFmmCAQ | 2026-12-21 07:05 | 4 | 0 | 0 | 3 / 3 / 40 s / 124.5% / 0 / 0 |
+| The Ocean's Secret Sound Highway (Ep2) | UTn71mtnzQc | 2026-12-23 17:00 | 1 | 1 | 0 | 1 / 1 / 60 s / 39.7% / 0 / 0 |
+| We Found Life at the Bottom of the World (Ep3, 3:08) | SxADFeGHuvI | 2026-12-26 20:02 | 0 | 0 | 0 | not available yet |
+| The Loudest Animal on Earth (private, scheduled Dec 30) | E3QOXgBoAlE | — | 0 | 0 | 0 | not available yet |
+
+Traffic source (analytics, all videos): SHORTS 1,450, YT_SEARCH 50, YT_OTHER_PAGE 27, YT_CHANNEL 13, SUBSCRIBER 4, PLAYLIST 2, EXT_URL 2, RELATED_VIDEO 1, NO_LINK_OTHER 0 (total 1,549; Shorts feed 93.6%).
+Impressions and click-through rate: not available through this tool.
+Comments: the Comments table returned no rows, so there was nothing to reply to.
+Metricool schedule (before today's additions): 18 posts from Dec 27 to Jan 15, all PENDING, none failed, none drafts (6 long-form, 12 Shorts).
+
+Notes
+- S6 "The Navy Heard a 'Sea Monster'" is our best Short on every measure we have: 416 analytics views, 71.9% average viewed and 3 subscribers gained (half the channel's 6). Authority + mystery in the title, 23 s.
+- S14 (first 3D Short, 44 s) has 387.5% average viewed: people replay it (212 minutes watched from 166 views, more than any other video). 3D Shorts hold attention even at 44 s.
+- Ep3 (long-form, 3:08) has 0 views about 12 hours after going public. Long-form still gets no suggested traffic (RELATED_VIDEO 1 in 30 days) and the channel has only 4 subscriber-feed views.
+- Search traffic keeps growing: 50 (from 35 yesterday, 24 on Dec 24).
