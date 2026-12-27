@@ -254,3 +254,49 @@
 3. Possible Shorts: UF440 (the fish choir no one can identify) and the Dec 9 deepest-eruption paper.
 4. Pace: long-form is now scheduled through Jan 15 with almost no long-form data yet. I suggest new long-form only for scores of 85+ until Ep6-Ep8 have retention data.
 5. Manual: upload the Ep6-Ep9 SRT files in YouTube Studio.
+
+## 2026-12-27
+
+**Research:** I scored 25 opportunities (research.md, round 8). YouTube pages could be read again today through a second fetch service, so most numbers below are exact view counts from the watch pages.
+- **Point Nemo is breaking out right now.** Geo Because (2.3K subs) "Why Almost Nothing Crosses the South Pacific" has 1,691,660 views since Dec 7, about 735x its subscriber count; it ends on Point Nemo and the spacecraft cemetery. Chris Brown's "Visiting Point Nemo" has 1,567,405 and SciShow's ISS-burial video 242,633. Sargasso Films' 2-hour film (61,384) already covers the seafloor and microbe angle, which keeps originality low.
+- **The dried-up Mediterranean is the autumn's biggest science story, and it is now saturated.** Mark Watts has 5,029,019, Documentary film factory 1,151,812 and Spinosnack 691,439. But Mr. Science's December version has only 23,113 in 9 days, against a median of about 940K.
+- **The drain format works on small channels:** an AI channel with 1.66K subscribers has 352,467 on "If You Drained the Oceans" (Dec 6).
+- **Antarctica-without-ice keeps growing:** 728K on a 4.89K channel, and 1.1M for Stephanie Harlowe.
+- Top scores:
+  - **Point Nemo: 84 (developed as a Short)**
+  - Antarctica under the ice: 83 (on hold until Ep4, out tomorrow)
+  - Red Sea drain: 83 (on hold)
+  - Mediterranean drained: 79 (saturated)
+  - Kola Superdeep: 78
+  - Golden orb, solved: 76
+
+**Produced (2 Shorts, no new long-form):**
+- **S27 "Where Space Stations Go to Die" (41 s), Metricool 488211159, Jan 1 12:00 ET.**
+  - Visuals: a real-coastline map (Point Nemo and the three nearest islands, 2,688 km), a to-scale graphic (the space station about 400 km up versus land 2,688 km away), a Blender 3D re-entry, the ISS deorbit area, and a 3D descent ending on "≈ 3,650 m, estimated".
+  - Checks: 7 claims checked against NOAA, NASA, ESA, BBC and Wessel 2010. 3D scenes are labelled as reconstructions, and the deorbit area is marked approximate.
+- **S28 "Nobody Knows How This Seal Got Here" (20 s), Metricool 488211189, Jan 3 18:00 ET.** It is cut from Ep8, so the Baikal film no longer launches without a Short.
+- Why no new film: 93.6% of our views come from the Shorts feed. Long-form is booked through Jan 15 and none of it has retention data yet. Point Nemo scored 84, below the 85 bar for new long-form, so the long version is held.
+- No existing scheduled post was changed. All 18 earlier Metricool posts are pending, none failed.
+
+**Performance (Windsor):**
+- Channel: 6 subscribers (no change), 2,073 lifetime views (+316).
+- S6 "The Navy Heard a 'Sea Monster'": 497 views, 71.9% average viewed, and 3 of our 6 subscribers came from it.
+- S7 "Life That Doesn't Need Sunlight": 349 views.
+- S14 (3D, 44 s): 187 views, 387.5% average viewed. People replay it: 212 minutes watched, the most of any video.
+- S8: 28 views in about 15 hours.
+- Ep3 (out yesterday, 15:00 ET): 0 views about 12 hours after release. Ep6: 10 views, 23.6% viewed.
+- Traffic (30 days): Shorts feed 1,450, search 50 (up from 35), other YouTube pages 27, channel pages 13, subscribers 4, suggested videos 1.
+- Not available through this tool: impressions and CTR. Retention for S7, S8 and S15 is not available yet.
+- Comments: none, so there were no replies.
+
+**Lessons:**
+1. An authority plus a mystery in the title still converts best: the Navy Short brought half our subscribers.
+2. 3D Shorts get replayed, so a 40-second 3D Short can work.
+3. Long-form gets no suggested traffic yet, so the Shorts that point to each film carry it.
+4. A big competitor outlier marks a lane that is open for weeks, not months: the Mediterranean lane closed within about 3 months.
+
+**Next:**
+1. Pull Ep3's first full day and Ep4's (Dec 28) numbers, then decide on Antarctica (83).
+2. If S27 does well, build Point Nemo long-form (seafloor plus the 100-million-year microbes) once Ep6–Ep8 have retention data.
+3. Possible next Shorts: the Dec 9 deepest-eruption paper, and a second Ep11 Short.
+4. Manual: upload the Ep6–Ep9 SRT files in YouTube Studio.
