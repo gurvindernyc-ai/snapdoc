@@ -619,3 +619,69 @@ Left out: that debris lies "at" Point Nemo (it falls along long corridors, Space
 
 ### S28 (Short from Ep8): "Nobody Knows How This Seal Got Here"
 - Cut from Ep8 (already fact-checked, round 3 table): the Baikal seal is the only seal species living only in fresh water, >3,000 km from the Arctic Ocean; how it got there is still an open question. Points to the Baikal film on its release day (Jan 3), which had no Short.
+
+## 2026-12-28 — round 9 (26 opportunities)
+
+### New evidence (real numbers from YouTube watch/search pages read through a fetch service, vidiq.com/youtube-stats and outlierkit.com channel pages (snapshot dates noted), our own Windsor data, and primary sources, retrieved Dec 28 2026)
+- **Our own breakout signal.** S16 "The Deepest Trash on Earth" (3D, plastic bag at 10,898 m) has 1,014 views about 14 hours after publishing (Windsor, Data API). That is the best first day the channel has had, about twice S6 ("The Navy Heard a 'Sea Monster'", 494 lifetime). Retention for it is not available yet. A generic plastic long-form on another small channel (Human Planet Files, "99% of Ocean Plastic Went Missing", Nov 12) has 51 views, so the pull is the "deepest X on Earth" superlative plus a human object in the deep, not plastic as a topic.
+- **Deepest shipwreck demand.** Caladan Oceanic (58-59K subs) "The Deepest Wreck Ever Located: The Destroyer Escort Samuel B Roberts" ~7M views (2022, ~118x subs). THE AFTERMATH "Shipwreck Depth Comparison: Every Famous Wreck Explained" 66,218 in 6 days (Nov 15, ends on the Sammy B). Drowned Iron (2.28K) "Why the Deepest Shipwreck Ever Found Isn't the Titanic" 9,996 (Oct 2). A Short "The deepest shipwreck ever found lies 3 km deeper than Titanic" exists (view count not shown). Top Fives (3.18M) "Ships Found PERFECTLY PRESERVED on the Ocean Floor" 766,805 (May). Danny Jones podcast with Victor Vescovo 609K in 4 days (Dec 21).
+- **The named-place drain format exploded on small channels in Oct-Nov 2026**: Odd Earth Atlas (6.46K) "We Drained the Gulf of Mexico" 1,156,906 (Nov 27, ~179x subs); Geography Code (4.85K) English Channel 737,815 (Nov 20, ~152x); Great Lakes Files (5.32K) Mackinac 396,780 (Nov 23); Terrain Unseen (1.46K, AI-labelled) Hawaii 298,470 (Nov 13, ~204x); Greenstone Europe (7.35K, AI-labelled) Loch Ness 231,325 (Nov 10); Tibra Ocean (6.24K) Puget Sound 230K (Nov 11); The Depth Ledger (415) New York Harbor 223,216 (Nov 27, ~538x); Contour Atlas (1.59K) Great Lakes 180,781 and Lake Tahoe 136,275; Terrain Logbook (380) Tahoe 157,372; Drained Atlas (370, AI) Great Lakes 134K; Signal & Story (300) Crater Lake 113,807; Map Tally (1.04K) 70,486. **Saturation signal:** The Concourse (1.33K, AI) Miami, Dec 4: 273 views; Phantom Expedition (52.1K) Great Lakes 8,251. Our three drains (Black Sea out, Baikal Jan 3, Congo Jan 6) are deep, non-US places none of these cover.
+- **BlackWater (65.2K, vidIQ Dec 17)**: "Scientists Dropped Alligators Into the Deep Sea. Here's What Ate Them" 7,989,954 (Oct 16, 8.38x); "Colossal Squid Are Everywhere" 4,631,971 (9.44x); "If the Ocean Is Still Hiding a Giant Predator, It's Here" 1,534,648 (Dec 8, 5.2x). Schmidt Ocean "Colossal Squid, 1st Live Observation" 3,056,371 (>100x).
+- **Antarctica keeps pulling:** TheBioGuys "Ice is Melting in Antarctica. But It's Revealing A Nightmare World" 1.4M (~1 month); Yesterday (231K) "Why Antarctica Still Terrifies Scientists" 369K in 7 days; Romancho Pedia 371,693 in 5 days; Auralis (153K) "Life in Cold Water Shouldn't Be Possible" 92,070 in 2 days (ends on the brinicle).
+- **Brinicle Shorts:** one at 935K (rCuP9xM6RoM); others 20K, 18K, 13K, 12K, 9.9K and many under 3K. Crowded.
+- **Blue Planet III (Dec 2026):** BBC Earth "Rare Sea Creature Leads Filmmakers to an Extraordinary Secret" 411,497 in 1 day: ~2 million skate egg cases on the volcanic summits of Ts'íidaa and Endeavour seamounts (Du Preez et al., Research Square preprint, Nov 2026).
+- Others: Squidium and Wildisme "Every Creature We've Found at the Bottom of the Mariana Trench" 415,461 in 3 weeks; 地球の観測所 Mariana "8 things" 85,823 (Oct 16, ends on the 10,898 m bag); List 25 (2.86M) "15 Things Found in the Deep Ocean Nobody Can Explain" 660,802; "10 Things Found at the BOTTOM OF THE OCEAN" 113,396; Sargasso Films "The Terrifying Reality Of America's Deadliest Lake" 326K; The Geologist's Atlas "The Pacific Ocean Has No Continent. Why?" 201K in 11 days; Secret Vault "After 75 Years, a Drone Finally Went Inside the USS Arizona" 1.1M (unverified framing).
+- Fresh science without YouTube numbers: nautilus pearl proven by DNA (Univ. Zurich, Dec 21); a 2,000 m "chimney" of Antarctic water rising in the Atlantic (Nature, Dec 16); 4,139 tiny animals living inside cracks of 244 manganese nodules (Dec 27); sunken sargassum carpets the seafloor >4 km down, ~17 t/km² (PNAS, Dec); unknown Nankai earthquakes found in "normal" seafloor mud by radiocarbon (Dec 27); a clam that lives in a sea urchin's throat (CSIRO, Dec 7); the UF440 fish chorus moving north (Global Change Biology, Dec 21).
+
+### Scores (D30 C25 T20 V15 O10)
+| # | Opportunity | D | C | T | V | O | Total | Evidence / note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **The deepest shipwreck on Earth (USS Samuel B. Roberts, 6,865 m) — 3D Short** | 28 | 23 | 19 | 13 | 4 | **87** | Our S16 "Deepest Trash on Earth" 1,014 in ~14 h (channel record); Caladan 7M (~118x); depth comparison 66,218 in 6 days; Drowned Iron 9,996 (4.4x subs). O 4: covered since 2022, at least one Short exists. Edge: direct sequel to our best Short (same "deepest X on Earth" title and 3D look), to-scale depth graphic vs the Titanic. **Developed as S29.** |
+| 2 | "The deepest things humans have ever left in the ocean" (depth ladder: wrecks, bombs, the 10,898 m bag) — long-form | 27 | 22 | 18 | 13 | 5 | 85 | Shipwreck depth comparison 66K/6 d, Top Fives 766,805, List 25 660,802, Mariana "8 things" 85,823. Held: Ep3 (long-form, Dec 26) has 1 view after ~41 h; long-form is booked to Jan 15. Revisit when long-form gets any distribution. |
+| 3 | Alligators dropped into the deep sea (food falls) — Short | 28 | 24 | 19 | 12 | 1 | 84 | BlackWater 7,989,954 (8.38x). O 1: BlackWater owns it; Shorts coverage not checked yet. Next Short candidate after a coverage check and primary-paper fact check. |
+| 4 | What's under Antarctica's ice | 29 | 22 | 17 | 12 | 3 | 83 | 1.4M (TheBioGuys), 369K/7 d (Yesterday), 371K/5 d. Still on hold until Ep4 (A-84, out today 15:00 ET) has data. |
+| 5 | Red Sea drain | 27 | 21 | 17 | 13 | 4 | 82 | O down 1: the drain format is now flooded with small/AI channels and a Dec 4 entry got 273 views. On hold until Ep6/Ep8 have retention. |
+| 6 | Named-place drain (format) | 28 | 19 | 18 | 12 | 2 | 79 | 1.16M, 738K, 397K, 298K, 231K... but Miami 273 views (Dec 4). Our three drains already booked. |
+| 7 | Brinicle, the "ice finger of death" — 3D Short | 24 | 22 | 18 | 13 | 2 | 79 | One Short 935K, many 1-20K; Auralis 92K/2 d. Crowded. |
+| 8 | Bermuda Triangle drain / myth-busting | 25 | 22 | 18 | 12 | 2 | 79 | NatGeo "Drain the Bermuda Triangle" (2014), BRIGHT SIDE 2.3M, Geopop 759,901, many AI versions. |
+| 9 | Colossal squid | 27 | 22 | 17 | 10 | 2 | 78 | 3,056,371 (Schmidt), 4,631,971 (BlackWater). No footage rights. |
+| 10 | If the ocean still hides a giant predator | 27 | 22 | 17 | 9 | 3 | 78 | BlackWater 1,534,648 in 9 days (5.2x). Speculative by nature. |
+| 11 | Two million skate eggs on an underwater volcano | 20 | 22 | 17 | 11 | 6 | 76 | BBC Earth 411,497/1 d (below its own norm); preprint, BBC owns the footage. |
+| 12 | Loch Ness drained | 24 | 21 | 17 | 11 | 1 | 74 | Greenstone 231K (Nov 10), NatGeo 1.44M. Taken. |
+| 13 | Every creature at the bottom of the Mariana Trench | 26 | 19 | 16 | 11 | 2 | 74 | 415,461/3 weeks. Our Ep1 covers it. |
+| 14 | Vescovo: "what I found should not exist" | 25 | 20 | 16 | 6 | 3 | 70 | Podcast 609K/4 d; personality-driven. |
+| 15 | The Pacific has no continent | 22 | 18 | 15 | 11 | 3 | 69 | 201K/11 d. Geology, weak mystery. |
+| 16 | America's deadliest lake (Lake Michigan) | 23 | 18 | 16 | 9 | 2 | 68 | Sargasso 326K. |
+| 17 | "Things in the deep nobody can explain" listicle | 23 | 18 | 15 | 8 | 2 | 66 | List 25 660,802. Fabrication-prone format. |
+| 18 | USS Arizona interior drone | 24 | 18 | 15 | 7 | 2 | 66 | 1.1M; framing unverified; shallow wreck. |
+| 19 | Nautilus pearl proven by DNA (Dec 21) | 8 | 18 | 15 | 9 | 9 | 59 | No YouTube numbers. |
+| 20 | 2,000 m "chimney" of Antarctic water (Nature, Dec 16) | 8 | 17 | 14 | 11 | 9 | 59 | No numbers. |
+| 21 | Animals living inside manganese nodules (Dec 27) | 8 | 17 | 14 | 11 | 9 | 59 | Mining angle; no numbers. |
+| 22 | UF440 mystery fish chorus moves north (Dec 21) | 6 | 20 | 16 | 8 | 8 | 58 | No numbers. |
+| 23 | Clam living in a sea urchin's throat (CSIRO) | 6 | 18 | 15 | 10 | 8 | 57 | No numbers. |
+| 24 | Sunken sargassum carpets the abyss (PNAS) | 6 | 15 | 13 | 11 | 9 | 54 | No numbers. |
+| 25 | Seafloor mud reveals unknown earthquakes (Dec 27) | 7 | 16 | 13 | 8 | 9 | 53 | No numbers. |
+| 26 | Where 99% of ocean plastic went | 6 | 17 | 15 | 9 | 4 | 51 | 51 views (Human Planet Files). |
+
+### Developed concept (87): S29 "The Deepest Shipwreck on Earth" (vertical 3D Short, ~47 s)
+- Why a Short: 93.6%+ of our views come from the Shorts feed, our best first day is a 3D "deepest X" Short, and long-form is booked to Jan 15 with ~0 distribution. It is a direct sequel to S16 (same title shape, same 3D look).
+- Title: The Deepest Shipwreck on Earth #shorts. Thumbnail/first frame: the broken hull lit by a single lamp in the dark, text "THE DEEPEST SHIPWRECK / ON EARTH" (true: Guinness "deepest shipwreck").
+- Hook (0-2 s): descending camera onto a wreck in black water, on-screen "THE DEEPEST SHIPWRECK ON EARTH"; VO "This is the deepest shipwreck ever found."
+- Structure: 3D descent onto the bow + "6,865 m" → to-scale depth graphic: Titanic 3,800 m vs Sammy B 6,865 m ("+3 km") → close on the triple torpedo tubes, "USS Samuel B. Roberts (DE-413)" → shell holes in the hull, "Battle off Samar, 25 Oct 1944", the captain's "survival cannot be expected" → crew graphic: 224 dots, 89 dimmed, "~50 hours on life rafts" → wide 3D: two pieces ~10 m apart, submersible lights, "Found 2022 by a crewed submersible" → ending "98% of the ocean floor is shallower than this".
+- Why people click / watch / share: the superlative plus "deeper than the Titanic" (the comparison every winner leads with); a human story (a tiny ship charging a fleet) keeps people past the depth fact; the final line gives a number to repeat.
+- Honesty: every 3D shot is labelled "3D reconstruction · not real footage · simplified ship model"; it is a war grave, so no sensational wording; numbers rounded as in the sources.
+
+### Fact-check S29 (primary/authoritative sources)
+| Claim | Source | Status |
+|---|---|---|
+| Deepest shipwreck found to date: USS Samuel B. Roberts (DE-413), 6,865 m (22,523 ft), off Samar, Philippine Sea | Guinness World Records "Deepest shipwreck" (2022; initial reports of 6,895 m were recalibrated by ~30 m) | ✔ (6,865 m used) |
+| Found 22 June 2022 by Victor Vescovo and Jeremie Morizet in the crewed submersible DSV Limiting Factor; US Navy confirmed the wreck on 25 June 2022 | Guinness; EYOS Expeditions release (24 Jun 2022); U.S. Navy press release (27 Jun 2022) | ✔ ("in 2022, a crewed submersible") |
+| More than 3 km deeper than the Titanic | Titanic at ~3,800 m (NOAA; WHOI). 6,865 − 3,800 = 3,065 m | ✔ |
+| Small destroyer escort; sunk in the Battle off Samar, 25 October 1944, attacking a far stronger Japanese force (battleships incl. Yamato, cruisers, destroyers) | NHHC "The Battle off Samar: The Sacrifice of Taffy 3"; NHHC museum page | ✔ ("in October 1944, off the Philippines, it attacked a far bigger Japanese fleet") |
+| Captain told the crew survival could not be expected | NHHC H-Gram 084: LCDR Copeland told his crew they were "going into battle against overwhelming odds, from which survival cannot be expected" | ✔ |
+| 224 crew, 89 killed; survivors ~50 hours on life rafts | BBC News (24 Jun 2022); EYOS (89 killed; "most sources say 90, but one man on the roster was not present") | ✔ |
+| Wreck in two pieces about 10 m apart | EYOS release | ✔ |
+| Shell holes in the hull; torpedo tubes visible ("a trio of torpedo tubes") | BBC News (2022) from the expedition imagery | ✔ |
+| 98% of the ocean floor is less than 6,000 m deep | BBC News (2022), quoting the expedition | ✔ ("ninety-eight percent of the ocean floor is shallower than this") |
+| Ship shape in 3D | Simplified model, not a measured reconstruction of DE-413 | labelled "simplified ship model" |
+Left out: the Johnston (6,469 m) details, the Gambier Bay search (the release is unclear), the claim that the Sammy B damaged specific cruisers (sources differ).
