@@ -300,3 +300,60 @@
 2. If S27 does well, build Point Nemo long-form (seafloor plus the 100-million-year microbes) once Ep6–Ep8 have retention data.
 3. Possible next Shorts: the Dec 9 deepest-eruption paper, and a second Ep11 Short.
 4. Manual: upload the Ep6–Ep9 SRT files in YouTube Studio.
+
+## 2026-12-28
+
+**Research:** I scored 26 opportunities (research.md, round 9), using exact view counts from YouTube pages, vidIQ and outlierkit channel pages, and our own Windsor data.
+- **Our own channel has its first breakout-shaped result.** S16 "The Deepest Trash on Earth" (3D) has 1,014 views about 14 hours after posting, about twice S6's lifetime total and our best first day. Retention is not available yet.
+  - What made the difference: a "deepest X on Earth" superlative, a human object in the deep, and 3D.
+  - Not the topic itself: a generic ocean-plastic long-form on another channel has only 51 views.
+- **Deepest-shipwreck demand is proven.**
+  - Caladan Oceanic's Sammy B video: ~7M views (~118x its subscribers).
+  - A shipwreck depth comparison: 66,218 views in 6 days.
+- **The "We drained X" format exploded on small channels in Oct-Nov:**
+  - Gulf of Mexico: 1,156,906 (6.46K subscribers)
+  - English Channel: 737,815 (4.85K)
+  - Mackinac: 396,780
+  - New York Harbor: 223,216 (415 subscribers)
+  - The first saturation sign has appeared: a Dec 4 version got 273 views.
+- Top scores:
+  - **Deepest shipwreck on Earth: 87 (developed as Short S29)**
+  - "Deepest things humans have left in the ocean" (long-form): 85, held
+  - Alligators dropped into the deep sea: 84 (BlackWater 7,989,954), next Short candidate
+  - Antarctica under the ice: 83
+  - Red Sea drain: 82
+
+**Produced:**
+- **S29 "The Deepest Shipwreck on Earth" (48 s): Metricool 490095680, Dec 29 18:00 ET** (same slot S16 broke out in).
+  - Story: the USS Samuel B. Roberts at 6,865 m, more than 3 km deeper than the Titanic. In 1944 the small ship attacked a far bigger fleet, and its captain told the crew survival could not be expected. 89 of its 224 men were killed. Found in 2022, broken in two. It ends on "98% of the ocean floor is shallower than this."
+  - Visuals and sound: Blender 3D wreck, two pieces, shell holes, torpedo tubes and a submersible, all labelled as reconstructions with a simplified ship model. Also a to-scale depth graphic against the Titanic, a crew graphic, bm_george narration, sound design and burned captions.
+  - Checks: 9 claims checked against Guinness, the US Navy, NHHC, EYOS, BBC and NOAA; 6 sources in the description.
+- Why no new long-form: Ep3 (long-form) has 1 view about 41 hours after release. Long-form gets almost no suggested traffic (1 view in 30 days) and is already booked to Jan 15.
+- No existing scheduled post was changed. S9 and S16 published, the other 18 posts are pending, none failed.
+
+**Performance (Windsor):**
+- Channel: 6 subscribers (no change), 2,290 lifetime views (+217). The per-video counts add up to 3,333, so the channel total lags.
+- S16 (3D): 1,014 views.
+- S6 "The Navy Heard a 'Sea Monster'": 494 views, 73.3% average viewed, 3 subscribers gained.
+- S7: 361 views, 60.5% viewed.
+- S9: 203 views in about 20 hours.
+- S14 (3D): 374.6% average viewed (replays).
+- S15 (3D): 83.6% viewed at 35 s.
+- Ep3: 1 view. Ep6: 13 views, 23.6% viewed.
+- Traffic (30 days): Shorts feed 1,853 (93.7%), search 60 (up from 50), other YouTube pages 42, channel pages 13, subscribers 4, suggested videos 1.
+- Not available through this tool: impressions and CTR. Retention for S8, S9 and S16 is not available yet.
+- Comments: none, so there were no replies.
+
+**Lessons:**
+1. "Deepest X on Earth" plus a human object plus 3D is our strongest formula so far. I'll build a series on it rather than one-offs.
+2. 3D Shorts lead on every measure we have: first-day views (S16), replays (S14) and % viewed (S15).
+3. Long-form still gets no distribution. Shorts are the only working entry point, so every film needs a Short pointing to it.
+
+**Next:**
+1. Pull S16's retention and S29's first day (Dec 29). Pull Ep4's first numbers (out today, 15:00 ET) and decide on Antarctica (83).
+2. Next "deepest" Short candidates:
+   - alligator food falls (after a Shorts coverage check and a primary-paper fact check)
+   - the deepest wreck ever salvaged
+   - deepest things humans have left in the ocean, as a Short series
+3. If S29 also breaks out, build the 85-scored "deepest things humans left in the ocean" long-form for after Jan 15.
+4. Manual: upload the Ep6–Ep9 SRT files in YouTube Studio.
