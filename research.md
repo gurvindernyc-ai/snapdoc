@@ -685,3 +685,38 @@ Left out: that debris lies "at" Point Nemo (it falls along long corridors, Space
 | 98% of the ocean floor is less than 6,000 m deep | BBC News (2022), quoting the expedition | ✔ ("ninety-eight percent of the ocean floor is shallower than this") |
 | Ship shape in 3D | Simplified model, not a measured reconstruction of DE-413 | labelled "simplified ship model" |
 Left out: the Johnston (6,469 m) details, the Gambier Bay search (the release is unclear), the claim that the Sammy B damaged specific cruisers (sources differ).
+
+## 2026-12-28 — weekly production pick (afternoon run)
+
+**Rule applied (Gavy, Dec 20):** produce the highest-scoring concept that scored 80+ and has not been produced. Candidates still open after round 9: "The deepest things humans have ever left in the ocean" (long-form) **85**, alligator food falls (Short) 84, Antarctica under the ice 83, Red Sea drain 82, brine pools 81/82. The 85 was the highest, so it was produced (the daily runs' own "85+ only for new long-form" pacing note is met at exactly 85).
+
+### Developed concept (85): Ep13 "The Deepest Things Humans Have Left in the Ocean (Down to 11 km)"
+- Title: The Deepest Things Humans Have Left in the Ocean (Down to 11 km). Same shape as Ep12 ("... (Down to 7 km)") and the "deepest X" family that gave the channel its best first day (S16) and S29.
+- Thumbnail: 3D illustration of a lost bomb casing in dark sediment (labelled "illustration"), to-scale depth bar 0-11 km with a gold marker at ~4,900 m and the bar continuing far below it; text "A LOST H-BOMB / ISN'T EVEN THE DEEPEST". True: the B43 (~4,900 m) is less than halfway down the ladder (bag at 10,898 m).
+- Hook (0-2 s): bomb casing in the lamp light, on-screen "1965: THE US NAVY / LOST AN H-BOMB"; VO "In 1965, the United States Navy lost a hydrogen bomb, in water almost five kilometres deep. It has never been found."
+- Structure (depth ladder, to-scale bar on screen throughout): hook (bomb) → title → Thresher ~2,560 m (reactor still there, no fuel release found) → Scorpion >3,000 m (reportedly nuclear torpedoes, details classified) → to-scale ladder: Titanic 3,800 m "not even halfway", AF447 3,900 m → F-1 engines ~4,300 m (Apollo 11 serial) → back to the bomb ~4,900 m (5 Dec 1965, Ticonderoga, made public 1989, "500 miles" vs ~80 miles) → Apollo 13 plutonium cask, Tonga Trench ~6,000 m → Johnston 6,456 m / Samuel B. Roberts 6,865 m ("98% of the seafloor is shallower") → Nereus 9,990 m (implosion) → plastic bag 10,898 m (37 m short of the deepest known point) → the deepest thing isn't an object: PCBs 50x Liao River crabs (2017), plastic fibres in 100% of Mariana amphipods (2019) → full ladder recap → "something of ours got there first".
+- Why people would click / watch / share: the winners in this lane (shipwreck depth comparison 66K in 6 days, Top Fives 766,805, List 25 660,802, our S16 1,014 in ~14 h) all sell a superlative plus a human object in the deep; a lost H-bomb is the strongest single object, and the ladder keeps a "what's deeper?" question open to the end.
+- Shorts: S30 "The US Navy Lost a Hydrogen Bomb. It's Still Down There" (s01 + s09-s10) and S31 "We Polluted the Deepest Place on Earth" (s15-s17), both pointing to the film.
+
+### Fact-check Ep13 (primary/authoritative sources; checked Dec 28 2026)
+| Claim (as narrated) | Source | Status |
+|---|---|---|
+| Thresher began deep-diving tests 10 Apr 1963, ~220 miles (~350 km) east of Cape Cod; 129 lost; remains ~8,400 ft (~2,560 m) | NHHC museum page (USS Thresher SSN-593) | ✔ |
+| Thresher reactor still there; Navy sampling (1963-1998) found no evidence of release from the fuel | NNPP report NT-26-1; Navy press release 23 Sep 2020 | ✔ ("no evidence of radioactivity escaping from its fuel"; low Co-60 in sediment not claimed away) |
+| Scorpion lost May 1968 with 99 men; >10,000 ft (>3,000 m), ~400 miles SW of the Azores | NHHC; NNPP NT-26-1; FAS | ✔ (9,800 ft rejected) |
+| Scorpion reportedly carried two nuclear torpedoes; details classified | FAS ("It is thought that two nuclear ASTOR torpedoes were on board… continues to classify") | ✔ as "widely reported … officially, the details are still classified" |
+| Titanic ~3,800 m | NOAA (12,467 ft / 3,800 m) | ✔ |
+| AF447 wreck found 2011 at 3,900 m, almost 2 years after the 1 Jun 2009 loss; recorders found and raised (May 2011) | BEA; WHOI | ✔ |
+| F-1 engine parts raised 2013 from ~14,000 ft (~4,300 m); serial 2044 = Apollo 11 F-1 engine #5 | Space.com 19 Jul 2013 (Bezos Expeditions, Kansas Cosmosphere) | ✔ (not claimed as the centre engine) |
+| 5 Dec 1965: A-4E with a B43 rolled off an elevator of USS Ticonderoga; pilot Lt (jg) Douglas Webster, plane and bomb lost, never recovered; ~16,000 ft (~4,900 m); B43 up to 1 Mt | USNI Naval History Dec 2019; FAS (2,700 fathoms / 4,940 m) | ✔ ("almost five kilometres") |
+| Made public 1989; DoD summary said ">500 miles from land"; Navy documents later showed ~80 miles from the Ryukyu Islands | DoD Narrative Summaries (1981, via USC Broken Arrow Project transcription); FAS; Deseret News/AP 8 May 1989 | ✔ (no specific island named) |
+| Apollo 13 LM re-entered over the South Pacific (Apr 1970); SNAP-27 plutonium generator for lunar experiments; cask believed in the Tonga Trench, ~20,000 ft (~6,000 m); no release detected; NASA no plans to recover | NASA RPS safety page; INL/AEC history; UN A/AC.105/L.102 | ✔ ("about six thousand metres"; the 9 km figure and the 3.9 kg mass not used) |
+| Johnston and Samuel B. Roberts sunk in the same battle (Battle off Samar, 25 Oct 1944); Johnston 6,456 m (21,180 ft); Roberts 6,865 m, deepest shipwreck | NHHC 2021; Vescovo/CBS 2021; Guinness | ✔ (6,469 m rejected) |
+| 98% of the ocean floor shallower than ~6,000 m | BBC 2022 quoting the expedition (round 9 table) | ✔ |
+| Nereus lost 10 May 2014, 9,990 m, Kermadec Trench NE of New Zealand; part likely imploded at up to 16,000 psi; debris floating at the surface | WHOI release | ✔ (9,900 m rejected) |
+| Plastic bag at 10,898 m, Mariana Trench, deepest plastic debris recorded | Chiba et al. 2018 Marine Policy; Guinness | ✔ |
+| Deepest known point ~10,935 m (so the bag is ~37 m shallower) | Guinness / Vescovo 2020 survey (10,935 m ±6) | ✔ ("about thirty-seven metres") |
+| 2017: amphipods from Mariana and Kermadec trenches (sampled 7,000-10,500 m) held PCBs; highest Mariana levels 50x crabs from paddy fields fed by the Liao River | Jamieson et al. 2017 Nat Ecol Evol; Newcastle Univ. release; UNEP quoting the authors | ✔ (50x is the authors' quote, not in the abstract) |
+| 2019: same team, six trenches; 72% contained particles; Mariana 100% | Jamieson et al. 2019 R Soc Open Sci | ✔ |
+| "We have seen only a tiny fraction of the deep seafloor" | Bell et al. 2025 (used in S13: <0.001%) | ✔ (no number narrated) |
+Left out: the 3.9 kg plutonium figure (no official source), the "Kikai Island" location, the claim that Scorpion's torpedoes are officially acknowledged, Trieste's depth comparison.
