@@ -357,3 +357,20 @@
    - deepest things humans have left in the ocean, as a Short series
 3. If S29 also breaks out, build the 85-scored "deepest things humans left in the ocean" long-form for after Jan 15.
 4. Manual: upload the Ep6–Ep9 SRT files in YouTube Studio.
+
+## 2026-12-28 (weekly production run, afternoon)
+
+**Pick:** the weekly rule is to make the highest-scoring unproduced concept at 80+. That was "The deepest things humans have ever left in the ocean" at **85** (round 9), held this morning only by our own pacing note. Next in line: alligator food falls (84), Antarctica under the ice (83), Red Sea drain (82).
+
+**Produced:**
+- **Ep13 "The Deepest Things Humans Have Left in the Ocean (Down to 11 km)", 5:53. Metricool 490758838, Jan 4 15:00 ET, thumbnail set.**
+  - Hook (0-2 s): a lost bomb in the lamp light, "1965: THE US NAVY LOST AN H-BOMB".
+  - Story: a to-scale depth ladder from Thresher (~2,560 m) down to a plastic bag at 10,898 m. It ends on PCBs and plastic fibres inside trench animals: "something of ours got there first".
+  - Visuals and sound: Blender 3D (bomb, submarine debris, F-1 nozzle, Sammy B wreck, Nereus debris, bag, amphipods), every shot labelled as a reconstruction or illustration. Also motion graphics, bm_george narration, sound design and burned captions.
+  - Checks: 17 claims checked against primary sources (NHHC, NNPP, NOAA, BEA, WHOI, NASA, the UN filing, Guinness, the journals). The check corrected four numbers before narration: Johnston 6,456 m, Nereus 9,990 m, Scorpion ">3,000 m", Apollo 13 cask ~6 km (not 9).
+  - Thumbnail: "A LOST H-BOMB / ISN'T EVEN THE DEEPEST" on a 3D illustration, with a to-scale depth bar.
+- **S30 "The US Navy Lost a Hydrogen Bomb. It's Still Down There" (61 s): Metricool 490791289, Jan 4 18:00 ET.**
+- **S31 "We Polluted the Deepest Place on Earth" (56 s): Metricool 490791343, Jan 5 12:00 ET.**
+- Both Shorts point to the film. No existing scheduled post was changed.
+
+**Manual:** upload media/ep13_deepest_things_captions.srt in YouTube Studio after Jan 4 (along with the Ep6–Ep9 SRTs).
