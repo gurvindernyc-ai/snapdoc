@@ -720,3 +720,73 @@ Left out: the Johnston (6,469 m) details, the Gambier Bay search (the release is
 | 2019: same team, six trenches; 72% contained particles; Mariana 100% | Jamieson et al. 2019 R Soc Open Sci | ✔ |
 | "We have seen only a tiny fraction of the deep seafloor" | Bell et al. 2025 (used in S13: <0.001%) | ✔ (no number narrated) |
 Left out: the 3.9 kg plutonium figure (no official source), the "Kikai Island" location, the claim that Scorpion's torpedoes are officially acknowledged, Trieste's depth comparison.
+
+## 2026-12-29 — round 10 (26 opportunities)
+
+### New evidence (real numbers from YouTube watch, Shorts and channel pages read through a fetch service, outlierkit.com/channel/depththeoryofficial (updated 12/20/2026), NOAA/NHHC/NAVSEA/BOEM pages, and our own Windsor data, retrieved Dec 29 2026)
+- **The day's clearest breakout: NOAA deep-wreck footage on a tiny channel.** Under the Water (5.5K subs; its previous five uploads had 291-748 views) posted two NOAA-footage films in two days: "NOAA Sent a Robot Into the Deep. Then Something Swam Past the Camera" **440,879 views in ~18 h** (Dec 28; the copper-sheathed 19th-century wreck in the Gulf of Mexico) and "NOAA Went Looking for Shipwrecks. This Is What They Found Instead" / A/B title "There's a Car Three Miles Under the Pacific. Nobody Knows Why" **159,003 in ~1 day** (Dec 27; opens on the Ford car inside USS Yorktown). Both credit NOAA Ocean Exploration, whose website states its images and video are public domain (credit requested).
+- **Yorktown car demand:** History X (193K) "Submersibles Sent Inside USS Yorktown Shipwreck After 83 Years" 2,328,015 (May 21, ~12x subs). NOAA's own "Exploring the Wreck of USS Yorktown" 30,239. Ambrose Discovery 3.6K. **One Short exists:** Seafloor Files (2.79K) "NOAA's Robot Found a Car Inside USS Yorktown, 3 Miles Down" ~2K (Nov 1), in line with its other Shorts (1.7K-2.1K), so the Short angle is open but unproven.
+- **Copper ghost ship demand:** NOAA's 2012 "Gulf of Mexico 2012: Spectacular New Shipwreck Discovery" (Site 15577, the "Monterrey Wreck", 1,330 m) has 1,694,290 views; Under the Water 440,879 in 18 h.
+- **Alligator food falls: the Shorts lane filled this week.** Baushnikov "What Dragged Away an Entire Alligator on the Ocean Floor?" ~1.3M (Dec 22); SpacePlunger ~64K (Dec 27); Fray ~50K (Dec 20); Below The Light ~25K (Dec 26, cites McClain 2019); Depth Theory long-form 143,311 (Dec 14). Originality now ~0.
+- **Validation for films already booked:** Depth Theory (47.9K): "Why You'd Never Want To Meet A Sperm Whale" 10.0M (14.7x its 682K median, outlierkit) and "Why Sperm Whales Get Deadlier The Deeper You Dive" 2.1M (3.1x) → our sperm-whale film (Ep7, Dec 30). IntoTheBlue (7.75K) "These Whales Exist... But Almost Nobody Has Seen One Alive" 294,145 in ~1 day (Dec 27, ~38x subs) and Hadal Void (27 subs) "It Called Out 40,000 Times. No Human Has Ever Seen It" 14,799 in ~1 day → our beaked-whale film (Ep10, Jan 9).
+- **Other outliers:** Sleepless Documentaries (2.89K, AI-labelled) "America's Most Disturbing Hole Has No Known Bottom" (Devils Hole) 426,086 (~147x); The Silent Ruins Devils Hole 117K; Huella Borrada (118 subs) Nevado de Toluca crater-lake underwater archaeology 81,193 in 23 h; Secret Vault (4.6K) Teotihuacan sealed tunnel 381,348; Saberes Inusitados (7.9K) "We Drained the Amazon River" 211,601; Deep Earth with Hector (1.73K, AI) Cuba-Florida drain 13,716 in 17 h; Sunken Aussie (1.53K) Batavia 104K; Scary Interesting Auckland Island castaways 524,170 in 19 h; Sailing Supernova ghost boat 2,428,354; WildnessTheory (5.92K) Subnautica leviathan simulations 58,662/1 d, 525K, 529K, 423K; Mr. Science "When Antarctica Was a Jungle" 6,388,513; Depth Theory Greenland shark 866K (1.3x median); Reef Discovery Yucatán 153,529; NatGeo lost Maya city 357,773; Origins Explained older-than-Sumer 215,972; Penumbra Archive Arctic ice 97K/6 d; Deep Earth with Hector Dead Sea sinkholes 10K/13 d.
+- Fresh science without YouTube numbers: an unknown bacterium dominating the body wall of sea pigs (Scotoplanes; Univ. Tokyo, ISME Host Microbe, Dec 24); new finds at the Vasa wreck site (Vrak, Dec 8); a near-complete Lucayan bowl in a flooded Caribbean cave (Dec 18); priapulid genomes little changed over ~450 million years (QMUL, Dec 17).
+
+### Scores (D30 C25 T20 V15 O10)
+| # | Opportunity | D | C | T | V | O | Total | Evidence / note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **A car inside USS Yorktown, ~5 km down — 3D Short** | 27 | 24 | 19 | 13 | 5 | **88** | Under the Water 159,003 in ~1 day (~29x subs, >200x its previous uploads); History X 2,328,015 (~12x); NOAA 30,239. Only one Short, ~2K. Fits our best formula (human object in the deep + 3D: S16 1,036, S29 sequel). Open question NOAA itself asks ("why wasn't this car jettisoned?"). **Developed as S32.** |
+| 2 | The copper ghost ship (Monterrey Wreck, Site 15577, 1,330 m) — 3D Short | 28 | 22 | 18 | 14 | 5 | 87 | 440,879 in 18 h (~80x subs); NOAA 2012 video 1,694,290. The wood is gone and the copper sheathing still holds the ship's shape: a strong 3D visual. Next Short. |
+| 3 | Alligators dropped into the deep sea — Short | 29 | 24 | 19 | 12 | 0 | 84 | 1.3M Short (Dec 22) plus at least 3 more Shorts this week. O 0. Dropped from the queue. |
+| 4 | Sperm whale "never want to meet" angle | 29 | 21 | 18 | 12 | 2 | 82 | Depth Theory 10.0M (14.7x), 2.1M. Already covered by Ep7 + S20/S21 (Dec 30-31); nothing new to make. |
+| 5 | Devils Hole, the hole with no known bottom | 26 | 23 | 18 | 11 | 3 | 81 | 426,086 (AI channel, ~147x), 117K. Needs an NPS/USGS fact-check of "no known bottom" before any build. Held. |
+| 6 | Nevado de Toluca: underwater archaeology in a crater lake at 4,200 m | 23 | 21 | 17 | 12 | 7 | 80 | 81,193 in 23 h on 118 subs. Single data point; INAH sources needed. Held. |
+| 7 | Antarctica was a jungle | 28 | 21 | 17 | 11 | 2 | 79 | Mr. Science 6,388,513 (23.6x). Crowded; Ep4 (A-84) not even published yet. |
+| 8 | Beaked whales almost nobody has seen alive | 27 | 22 | 17 | 10 | 2 | 78 | 294,145 in ~1 day. Our Ep10 (Jan 9) covers it. |
+| 9 | Teotihuacan's sealed tunnel | 25 | 22 | 18 | 11 | 2 | 78 | 381,348 (~83x). Well covered. |
+| 10 | Greenland shark | 24 | 21 | 17 | 11 | 3 | 76 | 866K (1.3x Depth Theory's median). |
+| 11 | We drained the Amazon | 25 | 19 | 17 | 12 | 3 | 76 | 211,601 (27x). Our Congo drain (Jan 6) is the same format. |
+| 12 | Mystery whale call heard 40,000 times | 22 | 22 | 18 | 9 | 2 | 73 | 14,799 on a 27-sub channel. Ep10 covers it. |
+| 13 | Batavia wreck contradictions | 23 | 21 | 16 | 10 | 3 | 73 | 104K (~68x). Shallow reef; history-heavy. |
+| 14 | Cuba-Florida drain | 20 | 18 | 17 | 12 | 3 | 70 | 13,716 in 17 h (AI). Drain format is saturating. |
+| 15 | Auckland Island castaways | 25 | 21 | 16 | 6 | 2 | 70 | 524,170 in 19 h on a big channel; off our depth identity. |
+| 16 | Yucatán underwater landscape | 21 | 18 | 15 | 10 | 3 | 67 | 153,529 (4.1x). |
+| 17 | Lost Maya city (NatGeo) | 20 | 19 | 16 | 9 | 2 | 66 | 357,773, below NatGeo's norm. |
+| 18 | Unsettling things in the Arctic ice | 20 | 19 | 15 | 8 | 3 | 65 | 97K in 6 days. Listicle. |
+| 19 | Subnautica leviathans "in our ocean" | 26 | 18 | 16 | 1 | 1 | 62 | 58,662/1 d, 525K, 529K. Fictional animals: off-brand. |
+| 20 | Ghost boat in mid-ocean | 24 | 18 | 15 | 4 | 1 | 62 | 2,428,354. Personal vlog. |
+| 21 | Dead Sea sinkholes | 12 | 19 | 16 | 11 | 4 | 62 | 10K in 13 days. |
+| 22 | A civilization older than Sumer | 14 | 19 | 16 | 8 | 3 | 60 | 215,972 on 3.9M subs. |
+| 23 | Unknown bacterium inside sea pigs (Dec 24) | 6 | 17 | 15 | 10 | 9 | 57 | No YouTube numbers. |
+| 24 | Vasa wreck site, new finds (Dec 8) | 6 | 17 | 14 | 10 | 8 | 55 | No numbers; shallow. |
+| 25 | Lucayan bowl in a flooded cave (Dec 18) | 5 | 16 | 13 | 9 | 8 | 51 | No numbers. |
+| 26 | Priapulid genomes stable for 450 Myr (Dec 17) | 4 | 15 | 13 | 8 | 8 | 48 | No numbers. |
+
+### What the winners share (from titles, descriptions and chapters)
+- Under the Water's two hits open on one impossible object (a car three miles down; a copper shell with no ship inside), use real NOAA dive imagery, and leave an explicit open question ("Which one would you most want an answer to?").
+- History X's 2.3M Yorktown film sells "after 83 years" plus "inside"; the car is the item every description names.
+- The weak Yorktown Short (~2K) used a plain report-style title ("NOAA's Robot Found a Car..."): no question, no tension. Ours leads with the question NOAA itself asks.
+
+### Developed concept (88): S32 "Why Is There a Car 5 km Under the Pacific? #shorts" (vertical 3D Short, ~50 s)
+- Why a Short: 93.9% of our views come from the Shorts feed; our two best results are 3D Shorts about a human object in the deep (S16 1,036; S14 replays); long-form is booked to Jan 15 and publishing capacity is currently limited (Metricool error, Windsor 1 upload/day).
+- Title: Why Is There a Car 5 km Under the Pacific? #shorts. First frame / thumbnail: a car's outline in a lamp beam inside a dark hangar, text "A CAR / 5 KM DOWN" (true: ~5 km, NOAA).
+- Hook (0-2 s): ROV-lamp reveal of the car inside the hangar; on-screen "A CAR. 5 KM UNDER THE PACIFIC."; VO "There's a car five kilometres under the Pacific Ocean."
+- Structure: hook → wide 3D carrier on the seabed ("USS Yorktown · sunk June 1942 · Battle of Midway") → to-scale depth bar (Titanic 3,800 m vs Yorktown ~5,000 m) → ROV looks down the aft elevator shaft into the hangar (April 2025, first look inside) → car close-up: woody-wagon shape, spare tire, plate "SHIP SERVICE ___ NAVY", "likely 1941 Ford Super Deluxe 'Woody' (tentative)" → the strange part: timeline card (Pearl Harbor, ~3 days of repairs, car stays aboard) and "thrown overboard: guns ✓ aircraft ✓ car ✗" → "Nobody knows why." pull back into the dark, "protected war grave".
+- Why people would click / watch / share: an object that should not be there (a car in a warship 5 km down) is the strongest single image in the lane; the open question keeps people to the end; "they threw the guns overboard but not the car" is the line people repeat.
+- Honesty: every 3D shot labelled "3D reconstruction · not real footage · simplified models"; identification stated as tentative ("best guess"), as NOAA does; no claim that it is the deepest car; war grave, no sensational wording.
+
+### Fact-check S32 (primary/authoritative sources; checked Dec 29 2026)
+| Claim (as narrated) | Source | Status |
+|---|---|---|
+| USS Yorktown (CV-5) rests about 5 km (more than 3 miles) down in the Pacific | NOAA Ocean Exploration 2025 Annual Report ("approximately 5 kilometers (3 miles)"); NHHC (found 19 May 1998 at 16,650 ft ≈ 5,075 m); Delgado, Naval History Aug 2025 ("some 17,000 feet") | ✔ ("five kilometres", "more than three miles") |
+| Sunk after the Battle of Midway: hit by bombs and aircraft torpedoes 4 June 1942, torpedoed by submarine I-168 on 6 June, sank 7 June 1942 | NHHC (Battle of Midway page; Casualties list; Loss in Action report) | ✔ ("sunk after the Battle of Midway, in June 1942") |
+| April 2025: NOAA's ROV dives (19-20 April) were the first to explore the hangar deck | NOAA "Mission to USS Yorktown: Dive Highlights" (22 Apr 2025) | ✔ |
+| The car's outline was noticed on 19 April looking into the aft hangar deck; the team returned on 20 April | NOAA (same page); Delgado 2025 | ✔ |
+| Tentatively identified as a 1941 Ford Super Deluxe "Woody" (black); plate reading "SHIP SERVICE ___ NAVY" | NOAA; Delgado 2025 | ✔ ("best guess", "tentatively") |
+| Probably used by officers (e.g. RADM Fletcher, Capt. Buckmaster) for business in port | Delgado 2025 ("likely was used for ... to conduct business while the Yorktown was in port") | ✔ ("probably") |
+| Repaired at Pearl Harbor in about three days before Midway; car stayed aboard | NAVSEA (1,400 workers, 72 hours; left 30 May 1942); NOAA ("brief 48-hour repair period") | ✔ ("about three days"; NOAA's 48 h noted, NAVSEA's 72 h used) |
+| During efforts to correct the list, anti-aircraft guns and aircraft were jettisoned, but not the car | NOAA ("why too wasn't this car jettisoned like the anti-aircraft guns and the aircraft?") | ✔ |
+| Nobody knows why | NOAA poses it as an open question | ✔ |
+| Titanic ~3,800 m | NOAA | ✔ |
+| Protected war grave | NOAA: protected sunken military craft managed by NHHC, final resting place of servicemen; 2023 Site of Extraordinary Character | ✔ |
+Left out: which side the wreck lists to (sources are unclear), the exact number of aircraft in the hangar, any claim that this is the deepest car ever found.

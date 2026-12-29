@@ -258,3 +258,48 @@ Notes
 - 3D Shorts are now our three strongest by watch time or first-day views (S16 views, S14 replays at 374.6%, S15 83.6% viewed at 35 s).
 - Ep3 (long-form) has 1 view about 41 hours after going public. Long-form still gets no suggested traffic (RELATED_VIDEO 1 in 30 days) and 4 subscriber-feed views.
 - Search traffic keeps growing: 60 (50 yesterday, 35 on Dec 26).
+
+## 2026-12-29 (pulled ~13:25 UTC, range last 30 days incl. today)
+
+Channel: HadalStories — subscribers 6 (no change), lifetime views 3,375 (+1,085 vs Dec 28; the channel total has caught up with the per-video counts, which add up to 3,398), video count 22 (Data - Channel). Windsor notes the per-video rows come from its cache (the plan has no on-request refresh).
+
+| Video | ID | Published (UTC) | Views (Data API) | Likes | Comments | Analytics: views / engaged views / avg view duration / avg % viewed / subs gained / shares |
+|---|---|---|---|---|---|---|
+| The Deepest Trash on Earth #shorts (S16, 3D) | VMaluCvamhs | 2026-12-27 23:02 | 1,036 (+22 in ~a day) | 3 | 0 | not available yet |
+| The Navy Heard a "Sea Monster" #shorts (S6) | cXAMyV156V8 | 2026-12-24 17:07 | 496 | 6 | 0 | 500 / 206 / 18.1 s / 73.2% / 3 / 0 (62 min) |
+| A Dinosaur-Age Lineage, Alive 10 km Down #shorts | -CvprxTMfxQ | 2026-12-21 23:05 | 432 | 2 | 0 | 437 / 180 / 15.7 s / 62.3% / 1 / 0 |
+| Life That Doesn't Need Sunlight #shorts (S7) | -JtSsrKlK5M | 2026-12-25 17:08 | 361 | 1 | 0 | 345 / 150 / 14.8 s / 63.6% / 0 / 0 (37 min) |
+| Life Found 9.5 km Down #shorts (S9) | jaXPJPUiI8c | 2026-12-27 17:05 | 213 | 0 | 0 | not available yet |
+| Life Found 9.5 km Down (3D Reconstruction) #shorts (S14) | TnushJVC31k | 2026-12-24 23:04 | 186 | 2 | 0 | 191 / 82 / 163.9 s / 370.3% (replays) / 0 / 0 (224 min) |
+| The Ocean's "Bloop" Mystery, Solved #shorts | tAAzpXzfeL4 | 2026-12-21 17:13 | 142 | 1 | 0 | 142 / 48 / 20 s / 82.9% / 0 / 0 |
+| We've Seen Under 0.001% of the Deep Seafloor #shorts | dQybxwQAQ0k | 2026-12-22 23:05 | 96 | 1 | 0 | 100 / 26 / 25.4 s / 141.7% / 0 / 0 |
+| Mount Everest Fits Inside This Trench #shorts | pjJ9E2LjUhg | 2026-12-19 23:04 | 88 | 2 | 0 | 90 / 24 / 15 s / 91.0% / 0 / 0 |
+| We Know Mars Better Than Our Own Seafloor #shorts | SiScW8CJ_8E | 2026-12-20 17:04 | 70 | 2 | 0 | 70 / 24 / 12.5 s / 76.5% / 0 / 0 |
+| Oxygen Made in Total Darkness? #shorts (S15, 3D) | v_rdCpgqAao | 2026-12-25 23:04 | 64 | 0 | 0 | 64 / 25 / 33.6 s / 81.1% / 0 / 0 (14 min) |
+| 3 in 4 of These Animals Make Their Own Light #shorts | LxAf1zZ3Qkk | 2026-12-22 17:10 | 51 | 0 | 0 | 52 / 10 / 12 s / 51.6% / 0 / 0 |
+| 2019 Was 8 Years Ago. Why Does Time Speed Up? #shorts | atAseKIpdSg | 2026-12-20 15:05 | 40 | 1 | 0 | 40 / 18 / 20 s / 44.4% / 0 / 0 |
+| Saved by an Underwater Sound #shorts (S8) | JCevIeoZPMg | 2026-12-26 17:08 | 34 | 0 | 0 | 28 / 11 / 10.9 s / 59.8% / 0 / 0 |
+| No Sunlight. Still Alive. #shorts | -Y3VZSnj8BA | 2026-12-20 23:03 | 31 | 2 | 0 | 33 / 12 / 0 s / 40.8% / 0 / 0 |
+| "Rock Feathers" 10 km Deep #shorts (S10) | vt8rFiD6aA0 | 2026-12-28 17:12 | 28 | 0 | 0 | not available yet |
+| We Drained the Black Sea (Ep6, 4:31) | QbtWl-ecH8c | 2026-12-22 20:05 | 15 | 0 | 0 | 10 / 4 / 45 s / 19.3% / 0 / 0 |
+| What Lives 11 km Under the Ocean? \| The Deep (Documentary) | vb_S-V32k0o | 2026-12-19 17:00 | 7 | 2 | 0 | 7 / 6 / 0 s / 9.9% / 0 / 0 |
+| How Ice Carved a 1,300-Metre-Deep Valley \| Fjords Explained | slWJfFmmCAQ | 2026-12-21 07:05 | 5 | 0 | 0 | 4 / 4 / 30 s / 118.2% / 0 / 0 |
+| We Found Life at the Bottom of the World (Ep3, 3:08) | SxADFeGHuvI | 2026-12-26 20:02 | 1 | 0 | 0 | not available yet |
+| The Ocean's Secret Sound Highway (Ep2) | UTn71mtnzQc | 2026-12-23 17:00 | 1 | 1 | 0 | 1 / 1 / 60 s / 39.7% / 0 / 0 |
+| This Sound Was Heard 12,000 km Away #shorts (S3) | ZhIqYYMrODE | 2026-12-23 23:05 | 1 | 0 | 0 | 1 / 0 / not available / not available / 0 / 0 |
+| The Loudest Animal on Earth (Ep7, private, scheduled Dec 30) | E3QOXgBoAlE | — | 0 | 0 | 0 | not available yet |
+| An Iceberg Broke Off (Ep4) and S18 | — | — | not published | — | — | Metricool ERROR: "You have reached your Metricool account limit." |
+
+Traffic source (analytics, all videos): SHORTS 1,961, YT_SEARCH 64, YT_OTHER_PAGE 42, YT_CHANNEL 13, SUBSCRIBER 4, PLAYLIST 2, EXT_URL 2, RELATED_VIDEO 1, NO_LINK_OTHER 0 (total 2,089; Shorts feed 93.9%).
+Impressions and click-through rate: not available through this tool.
+Comments: the Comments table returned no rows, so there was nothing to reply to.
+
+**Publishing failure (Metricool):** Ep4 "An Iceberg Broke Off..." (477808378, Dec 28 15:00 ET) and S18 (477895429, Dec 28 18:00 ET) both show status ERROR, "You have reached your Metricool account limit." S10 (Dec 28 12:00 ET) was the last post that published. Counting from episodes.md, 20 Metricool posts went out in December before the first failure. Remaining Metricool schedule: 19 PENDING (Dec 29 – Jan 15). The December ones (S19 Dec 29, S20 Dec 30, S21 Dec 31) are expected to hit the same error; whether the limit resets on Jan 1 is not known from the tool.
+**Action taken:** S29 "The Deepest Shipwreck on Earth" re-scheduled through Windsor (youtube_upload_video): YouTube id 9oGfnshsj4E, private, publishes 2026-12-29 23:00 UTC (18:00 ET, the same slot). The Metricool copy (now id 492079567) was set to draft so it cannot post twice. Windsor's free plan allows 1 YouTube upload a day (resets at midnight Pacific), so Ep4, S18, S19, S20 and S21 could not be moved today.
+
+Notes
+- **S16 stalled:** 1,014 → 1,036 views in about a day. Its 1,000 views came almost all in the first ~14 hours (a Shorts-feed test burst), then it stopped. Retention is still not available, so the cause (swipe-away vs. feed test ending) cannot be read yet.
+- S9 (2D, from Ep3) grew 203 → 213; S10 "Rock Feathers" has 28 in ~20 hours: our weakest recent first day. A cute micro-organism with no human object and no superlative is not what our feed audience picks.
+- S7 retention is now in: 63.6% viewed; S8 59.8%; S15 (3D, 35 s) 81.1%.
+- Long-form still gets nothing: Ep3 1 view, Ep6 15 views (19.3% viewed), RELATED_VIDEO 1 in 30 days.
+- Search keeps growing slowly: 64 (60 yesterday).
