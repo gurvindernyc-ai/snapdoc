@@ -374,3 +374,57 @@
 - Both Shorts point to the film. No existing scheduled post was changed.
 
 **Manual:** upload media/ep13_deepest_things_captions.srt in YouTube Studio after Jan 4 (along with the Ep6–Ep9 SRTs).
+
+## 2026-12-31
+
+**Missing logs from earlier runs:** there is no Dec 29 or Dec 30 report. The Dec 29 run committed its research and analytics, but no report and no S32 video. Something on Dec 30 uploaded S20 through Windsor (7wTmixK5Vag, published Dec 30 18:00 ET) and set its Metricool copy to draft, but nothing from that run was committed. Ep7 went out as scheduled (Dec 30 15:00 ET).
+
+**Research:** I scored 25 opportunities (research.md, round 11). I re-read three headline numbers myself and they matched.
+- **The format of the week is a real NOAA dive tape told as a mistaken expectation**, and it is breaking out on 1.7K–12K-subscriber channels:
+  - Under the Water's Enigma Seamount video: 594,025 views in ~19 h (48x its subscriber count).
+  - Its copper-wreck video: now 807,797 views (it was 440,879 on Dec 29).
+  - Two Red Dots "NOAA Expected a Shipwreck 6,000 Feet Down. It Wasn't a Ship.": 180,777 (107.6x).
+  - Drift Lapse: 263,553 (132x) and 224,268 (112x).
+- Top scores:
+  - **Tar lilies (the "shipwreck" made of asphalt): 82.** Developed and fact-checked against the NOAA dive summary.
+  - **Enigma Seamount balls, still unidentified: 81.** Developed. Three claims still need checking before production. The competitor's "it turned to dust when picked up" line appears to conflict with the dive record, so ours would be the accurate version.
+  - Brine-pool fish: 79.
+  - Nevado de Toluca: 79.
+  - The copper ghost ship drops from 87 to 78, because Under the Water now owns the topic.
+
+**Produced:**
+- **S32 "Why Is There a Car 5 km Under the Pacific? #shorts" (47.6 s, score 88): YouTube GsdENx71efU via Windsor, private, publishes Jan 1 18:00 ET.**
+  - Blender 3D: an ROV-lamp reveal of the car in the hangar deck, the carrier on the seabed, a descent down the aft elevator well, and a close-up of a simplified black Ford wagon.
+  - Motion graphics: a to-scale depth bar (Titanic ~3,800 m vs Yorktown ~5,075 m) and a "thrown overboard: guns ✓ aircraft ✓ car ✗" card.
+  - bm_george narration, sound design and burned captions. Every 3D shot is labelled "3D reconstruction · not real footage · simplified models".
+  - Checks: 11 claims checked on Dec 29, plus 7 more today (NOAA image captions, Delgado in Naval History, NHHC, Live Science). Today's checks set two details: the car has no wood panels because they have rotted away, and the ROV entered down the #3 elevator well. Which side of the hangar the car is on was left out, because the sources disagree.
+- Nothing else was produced. Windsor allows 1 YouTube upload a day and Metricool is blocked, so a second finished video could not be published today. The tar lily Short is first in line for tomorrow's upload.
+- **No scheduled post was changed.** S21 (Metricool, today 12:00 ET) is pending and will probably fail on the account limit. I gave today's only upload to S32 instead of S21. S32 scored 88 and the Yorktown story is in demand right now (259,657 views on Under the Water's version). S21 is a second Short for a film that has 0 views, and its first Short got 25.
+
+**Performance (Windsor):**
+- Channel: 6 subscribers (no change), 3,574 lifetime views (+199 since Dec 29).
+- **S16 retention is in: 68.4% average viewed and 606 engaged views from 1,037.** It stopped at ~1,040 views after the Shorts feed's ~14-hour test, not because viewers swiped away.
+- **S29 (the S16 sequel, 49 s): 144 views in ~38 h**, against S16's 1,014 in ~14 h. Retention is not available yet.
+- S20 (Ep7 Short): 25 views in ~14 h. **Ep7 (long-form): 0 views** ~17 h after release.
+- Older: S6 502 analytics views (73.4% viewed, 3 subscribers gained), S7 62.6%, S9 59.6%.
+- Traffic (30 days): Shorts feed 3,197 (94.2%), search 95 (up from 64), other YouTube pages 80, channel pages 13, subscribers 4, suggested videos 1.
+- Not available through this tool: impressions and CTR.
+- Comments: none, so there were no replies.
+
+**Publishing problem (still open):**
+- Ep4 "An Iceberg Broke Off…", S18 and S19 failed on Metricool ("You have reached your Metricool account limit.") and are not on YouTube.
+- 15 posts from Jan 1 to Jan 15 are still pending on Metricool. Whether the limit resets on Jan 1 is not known; S27 (Jan 1, 12:00 ET) is the first test.
+- Windsor's free plan allows only 1 upload a day.
+
+**Lessons:**
+1. The object matters more than the superlative. "Deepest trash" (a plastic bag) took off; "deepest shipwreck" (a warship) did not. S32 bets on the most out-of-place object yet: a car.
+2. The audience this week wants real NOAA dive stories with a wrong first guess. Our edge is showing the whole object in 3D, which the ROV cameras never could, and keeping the facts right.
+3. Long-form still gets nothing: 0 to 15 views per film, 1 suggested view in 30 days. Shorts are the only working entry point.
+4. Shorter is safer: our two biggest Shorts ran 23 s and 36 s, and the 49 s and 57 s ones underperformed.
+
+**Next:**
+1. Jan 1: check S27 on Metricool (does the limit reset?) and S32's first hours (out 18:00 ET).
+2. Build the tar lily Short (82, ~35 s) and use the Jan 1 Windsor upload on it. If Metricool works again, re-queue Ep4/S18/S19 there.
+3. Finish the Enigma Seamount checks (the archived NOAA log of 22 Jun 2016, the sample table, the Gooday 2000 abstract) before building that Short (81).
+4. **Decision for Gavy:** Metricool's limit is blocking the whole January schedule. Upgrading the plan, or paying for more Windsor uploads, would restore capacity; otherwise we publish at most 1 video a day.
+5. Manual: upload the Ep6–Ep9 and Ep13 SRT files in YouTube Studio.
