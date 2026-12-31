@@ -25,9 +25,11 @@ print('END', round(END, 2), [(n, round(a, 2), round(b, 2)) for n, a, b in SEG])
 TEST = os.environ.get('TEST')
 GAMMA = {'reveal': 1.35, 'carrier': 1.0, 'shaft': 1.3, 'car': 1.2}
 NRAW = 28
+CROP = {'car': 'crop=iw*0.78:ih*0.78:iw*0.14:ih*0.12,', 'reveal': 'crop=iw*0.9:ih*0.9:iw*0.05:ih*0.06,'}
 def clip(shot, dur, rev=False, slow=1.0):
     raw = NRAW / 6.0; k = (dur + 0.6) / raw * slow; tag = shot + ('_rev' if rev else '')
-    vf = f'setpts={k:.3f}*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale={SW}:{SH}:flags=lanczos,unsharp=5:5:0.5,eq=contrast=1.06:saturation=1.08:gamma={GAMMA[shot]},format=bgr24'
+    crop = CROP.get(shot, '')
+    vf = f'{crop}setpts={k:.3f}*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale={SW}:{SH}:flags=lanczos,unsharp=5:5:0.5,eq=contrast=1.06:saturation=1.08:gamma={GAMMA[shot]},format=bgr24'
     if rev: vf = 'reverse,' + vf
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '6', '-i', f'{B}/anim/{shot}/%04d.jpg', '-vf', vf,
                     '-f', 'rawvideo', '-pix_fmt', 'bgr24', f'{B}/anim/{tag}.raw'], check=True)
@@ -64,7 +66,7 @@ def depth_frame(tt):
     ctext(c, 'SURFACE', 60, D_TOP - 18, 28, col=CYAN, bold=True); c.set_line_width(1)
     for m in range(1000, 6001, 1000):
         y = dy(m); c.move_to(60, y); c.line_to(130, y); c.set_source_rgba(1, 1, 1, 0.35); c.stroke(); ctext(c, f'{m:,} m', 140, y + 9, 24, col=(0.75, 0.82, 0.88))
-    u = ss(a0 + 0.2, a0 + 2.4, tt); dm = 5075 * u; xL = 660
+    u = ss(a0 + 0.2, a0 + 2.4, tt); dm = 5075 * u; xL = 800
     c.move_to(xL, D_TOP); c.line_to(xL, dy(dm)); c.set_source_rgba(1, 1, 1, 0.5); c.set_dash([8, 8]); c.set_line_width(2); c.stroke(); c.set_dash([])
     if dm >= 3800:
         y = dy(3800); ship_icon(c, xL, y - 14, 1.6, (0.75, 0.78, 0.8), 0.95); c.move_to(300, y); c.line_to(SW - 60, y); c.set_source_rgba(1, 1, 1, 0.25); c.stroke()
@@ -73,7 +75,7 @@ def depth_frame(tt):
         y = dy(5075); carrier_icon(c, xL, y - 14, 1.6, GOLD, 1.0); c.move_to(300, y); c.line_to(SW - 60, y); c.set_source_rgba(*GOLD, 0.5); c.stroke()
         ctext(c, 'USS Yorktown', 300, y - 14, 44, col=GOLD, bold=True); ctext(c, '≈ 5,075 m  (16,650 ft)', 300, y + 34, 30, col=(1.0, 0.88, 0.65))
         b = ss(a0 + 2.6, a0 + 3.2, tt)
-        if b > 0: ctext(c, '+ 3 MILES DOWN', SW / 2, dy(5075) + 160, 56, col=GOLD, bold=True, anchor='c', a=b)
+        if b > 0: ctext(c, 'MORE THAN 3 MILES DOWN', SW / 2 + 60, dy(5075) + 215, 50, col=GOLD, bold=True, anchor='c', a=b)
     else:
         ctext(c, f'{int(dm):,} m', xL + 30, dy(dm) + 10, 44, col=(0.85, 0.93, 1.0), bold=True)
     ctext(c, 'Drawn to scale · Depths: NHHC (Yorktown found 1998 at 16,650 ft), NOAA', 40, SH - 40, 22, col=(0.7, 0.78, 0.82), a=0.85)
@@ -111,8 +113,8 @@ def lab(big, small, a, b, y=980, col=(120, 225, 255)):
 LABELS = [lab('USS YORKTOWN (CV-5)', 'AIRCRAFT CARRIER · BATTLE OF MIDWAY', T0['y2'] + 0.2, Y2_2 - 0.05, col=(255, 210, 140)),
           lab('APRIL 2025', 'NOAA ROBOT · FIRST LOOK INSIDE THE HANGAR DECK', T0['y3'] + 0.3, Y3_2 - 0.1),
           lab('THE FINAL MINUTES', 'OF THE DIVE · 19 APRIL 2025', Y3_2 + 0.2, T1['y3'] + 0.2),
-          lab('1941 FORD SUPER DELUXE?', 'TENTATIVE IDENTIFICATION · NOAA', T0['y4'] + 0.6, Y4_2 - 0.05, col=(255, 210, 140)),
-          lab('"SHIP SERVICE ___ NAVY"', 'WRITTEN ON THE FRONT PLATE', Y4_2 + 0.2, T1['y4'] + 0.25, col=(255, 255, 255)),
+          lab('1941 FORD SUPER DELUXE?', 'TENTATIVE IDENTIFICATION · NOAA', T0['y4'] + 0.6, Y4_2 - 0.05, col=(255, 210, 140), y=330),
+          lab('"SHIP SERVICE ___ NAVY"', 'WRITTEN ON THE FRONT PLATE', Y4_2 + 0.2, T1['y4'] + 0.25, col=(255, 255, 255), y=330),
           lab('NOBODY KNOWS WHY', 'NOAA STILL ASKS THE QUESTION', T0['y6'], Y6_2 - 0.05, col=(255, 255, 255)),
           lab('PROTECTED WAR GRAVE', 'U.S. NAVY (NHHC) · FINAL RESTING PLACE OF SAILORS', Y6_2 + 0.1, END - 2.3)]
 SRC = {'reveal': 'Car details: NOAA Ocean Exploration (2025)', 'carrier': 'Wreck: NHHC; NOAA Ocean Exploration (2025)',
