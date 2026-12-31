@@ -790,3 +790,129 @@ Left out: the 3.9 kg plutonium figure (no official source), the "Kikai Island" l
 | Titanic ~3,800 m | NOAA | ✔ |
 | Protected war grave | NOAA: protected sunken military craft managed by NHHC, final resting place of servicemen; 2023 Site of Extraordinary Character | ✔ |
 Left out: which side the wreck lists to (sources are unclear), the exact number of aircraft in the hangar, any claim that this is the deepest car ever found.
+
+## 2026-12-31 — round 11 (25 opportunities)
+
+### New evidence (real numbers read on YouTube watch and channel pages through a fetch service, vidiq.com/youtube-stats, outlierkit.com channel pages, Trari pages, and NOAA/primary sources; retrieved Dec 31 2026)
+Ratios marked **(computed)** are views divided by subscribers, both read on the same YouTube page. Ratios marked **(vidIQ)** are vidIQ outlier scores. I re-read three headline numbers myself and they matched: 180,777, 594,025 (the research pass had 593,011 a few minutes earlier) and 111,981.
+- **The day's main finding: dive tapes from NOAA's ROV are breaking out on small channels.**
+  - Under the Water (12.3K subs), Monterrey copper wreck (wJK3ypC7aUU): **807,797 views**. Dec 29's 440,879 was the same video before a title change. 65.7x (computed).
+  - Under the Water, Enigma Seamount "ball field" (BiVy7p8u9ug, "NOAA Sent a Robot Into the Mariana Trench. Then This Swam Into the Light"): **594,025 views ~19 h after posting** (Dec 30), 48x (computed).
+  - Under the Water, Yorktown car video (vsHVSzfju7k): 259,657 (159,003 on Dec 29).
+  - Two Red Dots (1.68K subs, labelled "Made with AI"): "NOAA Expected a Shipwreck 6,000 Feet Down. It Wasn't a Ship." (klsFDYys8bU, tar lilies) **180,777** (Dec 10), 107.6x (computed). Also "NOAA's Live Feed Froze. Then a Fish Grabbed a Shark." 111,981 (Dec 21).
+  - Drift Lapse (2K subs): Viosca Knoll wreck 263,553 (Dec 24), 132x. Alvin wreck found while looking for lost gear 224,268 (Dec 20), 112x. "2109" burned ship 96,134 (Dec 14).
+  - Seafloor Files (4.78K subs): brine-pool fish 454,230 (Nov 28), 95x.
+  - The same channels' other formats stay at 690 to 4K views (Under the Water's drowned-town videos). The demand is for NOAA dive stories, not for these channels.
+- **Deep predators and food falls:**
+  - BlackWater (67.3K) "If the Ocean Is Still Hiding a Giant Predator, It's Here": 2,164,187 (Dec 8), vidIQ 4.15x.
+  - Nexorama (2.03K, Portuguese) cow dropped to 1,629 m: 801,934 (Dec 4), 395x. The English version got 2,944.
+- **Big gaps between languages:** Kola Superdeep got 905,605 on a Japanese channel with 1.77K subs (511x), but only 52 and 5 views for this month's English versions.
+- **Re-checks:**
+  - Nevado de Toluca: 81,193 on 118 subs.
+  - Drain videos: Deep Earth with Hector, Cuba–Florida 146K, Gulf 208,065.
+  - Antarctica under the ice: 1,424,641 (Nov 2), but December uploads are tiny.
+  - Red Sea: no recent demand found.
+- **Others:**
+  - Challenger Deep explosive eruption (Deep Below, 119 subs): 24,938 (Dec 12), 210x. Primary source: Frontiers in Earth Science 2026, covered in a Nature news piece.
+  - BBC Earth skate nursery: 411,497 (0.03x).
+  - Cleo Abram, Shackleton's Quest: 1,248,336 (0.13x).
+  - "Why We Truly Can't Explore Deep Alaska": 1,135,618 on 2K subs. OctoLab's "Deep Siberia" has 3.3M (from a suggested-video list).
+  - WIRED, "Marine Biologist Fact Checks Deep Sea Slop": 363,959.
+  - Pelorus Reef pumice raft: 52,141. Hunga Tonga: 21,648.
+  - Camarat 4, France's deepest wreck: 1,136. That video's identification of the ship is contradicted by France's culture ministry (DRASSM).
+- **Our own data (Windsor):** S16 "The Deepest Trash on Earth" held 68.4% average viewed. Its sequel S29 got 144 views in ~38 h, against S16's 1,014 in ~14 h.
+
+### Scores (D30 C25 T20 V15 O10)
+| # | Opportunity | D | C | T | V | O | Total | Evidence / note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Tar lilies: the "shipwreck" that was asphalt (NOAA EX1402L3 Dive 12) | 23 | 20 | 18 | 14 | 7 | **82** | 180,777 views, 107.6x (computed), from a single dedicated video on an AI-labelled channel. The NOAA dive tapes are the format breaking out this week. 3D can show the whole "flower", which the ROV only ever saw in pieces. **Developed below.** |
+| 2 | Enigma Seamount: thousands of balls, still unidentified | 28 | 21 | 18 | 9 | 5 | **81** | 594,025 in ~19 h (48x). Covered by Abyss Report (Nov) and Under the Water (Dec 30). Our edge is the true ending: the name was doubted and no ball was ever collected, while Under the Water says one "turned to dust". **Developed below (fact-check partly pending).** |
+| 3 | Brine-pool lakes and the fish that sits in one | 25 | 21 | 16 | 14 | 3 | 79 | 454,230 (95x). LetsGoSwimmin' has 1,608,773. |
+| 4 | Nevado de Toluca crater-lake offerings | 21 | 19 | 17 | 13 | 9 | 79 | 81,193 on 118 subs. Lane still open, but only one data point. |
+| 5 | Monterrey copper ghost ship (re-check) | 29 | 19 | 16 | 13 | 1 | 78 | 807,797, but Under the Water now owns the topic. Down from 87. |
+| 6 | Kola Superdeep (re-check) | 22 | 20 | 17 | 13 | 6 | 78 | 905,605 in Japanese, but English versions got 52 and 5. |
+| 7 | Where a giant undiscovered predator could hide | 27 | 22 | 17 | 9 | 3 | 78 | 2,164,187 (vidIQ 4.15x). BlackWater owns it. |
+| 8 | Drain the Florida Straits / Gulf | 26 | 18 | 18 | 14 | 2 | 78 | Saturated, and we have made three drain films. |
+| 9 | Challenger Deep explosion that "shouldn't exist" | 16 | 22 | 18 | 13 | 8 | 77 | 24,938 (210x on 119 subs). Strong CG subject; demand still thin. |
+| 10 | Cow at 1,629 m and Pacific sleeper sharks | 24 | 20 | 17 | 12 | 4 | 77 | 801,934 in Portuguese, 2,944 in English. Close to the alligator lane. |
+| 11 | Antarctica under the ice (re-check) | 21 | 20 | 18 | 13 | 5 | 77 | 1.42M and 185K, both from November. |
+| 12 | "Why we can't explore X" title format | 25 | 19 | 17 | 11 | 5 | 77 | 1,135,618 (568x). A title format, not a topic. |
+| 13 | Alvin found a wreck while looking for lost gear | 24 | 17 | 16 | 12 | 7 | 76 | 224,268 (112x). |
+| 14 | Giant squid baited at 7,000 ft | 22 | 22 | 17 | 12 | 3 | 76 | 3.6M, but only 0.72x its channel. |
+| 15 | Viosca Knoll: a pot that contradicts the wreck's date | 25 | 17 | 15 | 11 | 7 | 75 | 263,553 (132x). |
+| 16 | "2109": burned ship found in a test dive (EX1902) | 19 | 18 | 17 | 12 | 7 | 73 | 96,134. |
+| 17 | Skate nursery: ~2 million egg cases on a volcano | 18 | 19 | 16 | 13 | 7 | 73 | BBC 411,497 (0.03x). |
+| 18 | Wreckfish waiting under the ROV during a shark frenzy | 20 | 18 | 17 | 10 | 7 | 72 | 111,981 (67x). |
+| 19 | Shackleton's Quest wreck | 20 | 18 | 15 | 12 | 4 | 69 | 1,248,336 (0.13x). |
+| 20 | Hunga Tonga's late wave / deep crater | 14 | 18 | 15 | 13 | 6 | 66 | 21,648 (3.7x). |
+| 21 | Real vs AI deep-sea footage | 18 | 17 | 16 | 8 | 7 | 66 | WIRED 363,959 (0.03x). Better used as positioning than as a topic. |
+| 22 | Red Sea drain (re-check) | 8 | 17 | 15 | 13 | 8 | 61 | No recent demand. |
+| 23 | Camarat 4, France's deepest wreck (2,500 m) | 8 | 16 | 15 | 13 | 9 | 61 | 1,136. |
+| 24 | Pelorus Reef pumice raft | 10 | 15 | 13 | 12 | 8 | 58 | 52,141 on a 1.42M channel. |
+| 25 | Drowned towns and reservoirs | 5 | 14 | 13 | 12 | 6 | 50 | 690 to 4,009, even on Under the Water. |
+
+### What the winners share
+- **The title is a mistaken expectation, told from a real NOAA or Alvin dive log:** "expected a shipwreck… it wasn't a ship", "went looking for X, found Y". Channels with 1.7K to 12K subs get 48x to 132x their subscriber count.
+- **One physical mystery object carried by one concrete number** (2109, 1,930 m, 6,148 m, 1,629 m). The payoff is the identification, and an honest "still open" ending keeps people watching.
+- **The cameras only ever saw pieces.** None of the winners can show the whole object, and that is where our Blender reconstructions add something: the full tar lily, the full ball field, or the car inside the hangar.
+- From our own data: the S16 → S29 drop suggests that the *object* has to be surprising (a plastic bag, a car), not just the superlative.
+
+### S32 production note (Yorktown car, 88, developed Dec 29): extra checks Dec 31
+| Claim / visual | Source | Status |
+|---|---|---|
+| The ROV entered the hangar deck down the #3 (aft) elevator well | J. Delgado, Naval History, Aug 2025; Maritime Executive, Apr 2025 | ✔ (the shaft shot is a reconstruction) |
+| The car was first seen in the final minutes of the 19 April dive, peering into the aft hangar deck | Delgado 2025 ("During the final minutes of the 19 April dive"); NOAA dive highlights | ✔ ("In the final minutes of a dive") |
+| Black; boxy shape, canvas top (now shredded), chrome bumper, spare tire on the back, split windshield, rectangular rear windows | NOAA image captions ("Sunken Automobile", "Woody"); Maritime Executive | ✔ (the 3D car is a simplified model) |
+| Wood panelling has rotted away | Live Science, May 2025 | ✔ (the 3D car has no wood) |
+| Plate: top line "SHIP SERVICE", bottom line obscured ("CV-5 NAVY" or "US NAVY") | NOAA, "Automobile Front Plate" | ✔ (shown as "SHIP SERVICE ___ NAVY") |
+| First to explore the hangar deck | NOAA "Mission to USS Yorktown: Dive Highlights" (22 Apr 2025) | ✔ |
+| Depth 16,650 ft ≈ 5,075 m (on the to-scale graphic) | NHHC | ✔ |
+Left out: which side of the hangar the car is on (Live Science says port; Maritime Executive says forward starboard), and the number of aircraft in the elevator well.
+
+### Developed concept (82): "Sonar Found a Shipwreck 2 km Down. It Was Made of Asphalt #shorts" (vertical 3D Short, ~35 s)
+- Format: a Short, because 94.2% of our views come from the Shorts feed, and because publishing capacity is down to one Windsor upload a day while Metricool is blocked.
+- Title: Sonar Found a Shipwreck 2 km Down. It Was Made of Asphalt #shorts
+- First frame / thumbnail: a sonar-style image of a ship-shaped target, half of it turning into black 3D "petals", with the text "SONAR SAID: SHIPWRECK". True to the dive: the sidescan target looked like a wreck.
+- Hook (0-2 s): a sonar sweep reveals a 60 m shape in two pieces. VO: "Sonar found a sixty-metre shipwreck, two kilometres down in the Gulf of Mexico."
+- Structure:
+  1. The target: about 60 m, two parts, up to ~5 m high. BOEM and NOAA archaeologists nominated the dive.
+  2. ROV lights at 1,930 m. "Within minutes" it was clear the shape was not man-made.
+  3. A flower of black asphalt: the "tar lily". Its curved, layered petals formed as the rising asphalt lost its gases in seawater.
+  4. Tube worms growing out of a crack, and hydrate staining at the base of the petals.
+  5. The second "piece of the wreck" was another tar lily.
+  6. End: "The Gulf seafloor still has places where asphalt rises from below" (asphalt seafloor features are known from the Campeche Knolls).
+- Why people would click / watch / share: a mistaken expectation, the format breaking out this week. The second identity is stranger than the first. The line people repeat: "the shipwreck was a volcano of tar".
+- Honesty: every 3D shot labelled as a reconstruction; credit NOAA; no claim that the lily is active today.
+
+| Claim | Source | Status |
+|---|---|---|
+| 24 Apr 2014, ROV Deep Discoverer, Okeanos Explorer, Gulf of Mexico, max depth 1,930 m | NOAA EX1402L3 Dive 12 summary | ✔ |
+| Target: ~60 m sidescan target from an industry AUV, two parts, ~5 m relief, "suggested a shipwreck"; nominated by BOEM and NOAA archaeologists | same | ✔ |
+| "Within minutes" it was clear the feature was not man-made | same | ✔ |
+| Flower-like asphalt extrusion, nicknamed "tar lily"; curved petals with internal layering from de-volatilization of the asphalt on contact with seawater | same | ✔ |
+| The second part was a second, less flower-like tar lily | same; NOAA EX1402 highlight images | ✔ |
+| Seafloor staining suggesting hydrate at the base of the petals | same | ✔ ("signs of gas hydrate") |
+| Lamellibranchia tube worms growing from a crack | same (photo caption) | ✔ |
+| Similar asphalt features documented in the Campeche Knolls (SW Gulf) | same | ✔ (no numbers used) |
+| How old the asphalt is, how big each "petal" is | not in the sources | ✘ left out |
+
+### Developed concept (81): "Thousands of Balls Cover the Seafloor 3,800 m Down. Nobody Has Collected One #shorts" (vertical 3D Short, ~35 s)
+- Title as above. First frame / thumbnail: an ROV light pool over a field of round balls, with the text "WHAT ARE THEY?".
+- Hook (0-2 s): the light moves over a field of small spheres. VO: "Nearly four kilometres down near Guam, the seafloor is covered in thousands of little balls."
+- Structure:
+  1. 23 Apr 2016, Enigma Seamount, ~3,780 m.
+  2. The ROV team watched them for at least 1.5 hours before a name came in: *Gromia sphaerica*, a single-celled organism.
+  3. What a Gromia is: up to almost 4 cm, known from the Arabian Sea at ~1,200–1,630 m.
+  4. The specialist doubted it.
+  5. No ball was collected.
+  6. "Ten years later, nobody knows what they are."
+- Edge: the competitor's line that a ball "turned to dust" appears to conflict with the dive record, so ours is the accurate version of a story that is breaking out right now.
+
+| Claim | Source | Status |
+|---|---|---|
+| EX1605L1 Dive 04, Enigma Seamount, southern Marianas, 23 Apr 2016, max depth 3,784 m | NOAA dive summary | ✔ |
+| Large concentrations of small rounded balls; seen for at least 1.5 h before being tentatively identified as *Gromia sphaerica* or a close relative | NOAA dive summary | ✔ |
+| Gromia sphaerica: large testate protist, described in 2000 from the bathyal Arabian Sea | Gooday et al., Deep-Sea Research II 47 (2000) (title) | ✔ |
+| Size 1–2 cm; the specialist (A. Gooday) doubted the ID (no smooth shiny surface; possibly xenophyophores) | NOAA mission log, 22 Jun 2016 (archived), as quoted by Abyss Report | ⚠ open the archived NOAA log itself before production |
+| No ball among the samples collected | Abyss Report reading of the dive summary; the summary lists rock samples | ⚠ confirm against the full sample table before production |
+| Specimens up to almost 40 mm; depth ~1,200–1,630 m | Gooday 2000 (via Abyss Report) | ⚠ check the paper's abstract |

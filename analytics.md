@@ -303,3 +303,47 @@ Notes
 - S7 retention is now in: 63.6% viewed; S8 59.8%; S15 (3D, 35 s) 81.1%.
 - Long-form still gets nothing: Ep3 1 view, Ep6 15 views (19.3% viewed), RELATED_VIDEO 1 in 30 days.
 - Search keeps growing slowly: 64 (60 yesterday).
+
+## 2026-12-31 (pulled ~13:30 UTC, range last 30 days incl. today)
+
+Channel: HadalStories — subscribers 6 (no change), lifetime views 3,574 (+199 vs Dec 29), video count 25 (Data - Channel). cache_age empty (no cached days reported).
+Note: there is no Dec 30 entry. The tools show that something ran on Dec 30 but was never committed: S20 was uploaded through Windsor (7wTmixK5Vag, public Dec 30 23:00 UTC), and its Metricool copy is now a draft (494118322).
+
+| Video | ID | Published (UTC) | Views (Data API) | Likes | Comments | Analytics: views / engaged views / avg view duration / avg % viewed / subs gained / shares |
+|---|---|---|---|---|---|---|
+| The Deepest Trash on Earth #shorts (S16, 3D) | VMaluCvamhs | 2026-12-27 23:02 | 1,041 | 3 | 0 | 1,037 / 606 / 25.8 s / 68.4% / 0 / 0 (261 min) |
+| The Navy Heard a "Sea Monster" #shorts (S6) | cXAMyV156V8 | 2026-12-24 17:07 | 496 | 6 | 0 | 502 / 207 / 18.0 s / 73.4% / 3 / 0 (62 min) |
+| A Dinosaur-Age Lineage, Alive 10 km Down #shorts | -CvprxTMfxQ | 2026-12-21 23:05 | 432 | 2 | 0 | 437 / 180 / 15.7 s / 62.3% / 1 / 0 |
+| Life That Doesn't Need Sunlight #shorts (S7) | -JtSsrKlK5M | 2026-12-25 17:08 | 361 | 1 | 0 | 363 / 155 / 14.3 s / 62.6% / 0 / 0 (37 min) |
+| Life Found 9.5 km Down #shorts (S9) | jaXPJPUiI8c | 2026-12-27 17:05 | 215 | 0 | 0 | 220 / 64 / 15.9 s / 59.6% / 0 / 0 (17 min) |
+| Life Found 9.5 km Down (3D Reconstruction) #shorts (S14) | TnushJVC31k | 2026-12-24 23:04 | 186 | 2 | 0 | 191 / 82 / 163.9 s / 370.3% (replays) / 0 / 0 (224 min) |
+| The Deepest Shipwreck on Earth #shorts (S29, 3D, via Windsor) | 9oGfnshsj4E | 2026-12-29 23:00 | 144 | 0 | 0 | not available yet |
+| The Ocean's "Bloop" Mystery, Solved #shorts | tAAzpXzfeL4 | 2026-12-21 17:13 | 144 | 1 | 0 | 142 / 48 / 20 s / 82.9% / 0 / 0 |
+| We've Seen Under 0.001% of the Deep Seafloor #shorts | dQybxwQAQ0k | 2026-12-22 23:05 | 96 | 1 | 0 | 100 / 26 / 25.4 s / 141.7% / 0 / 0 |
+| Mount Everest Fits Inside This Trench #shorts | pjJ9E2LjUhg | 2026-12-19 23:04 | 88 | 2 | 0 | 90 / 24 / 15 s / 91.0% / 0 / 0 |
+| We Know Mars Better Than Our Own Seafloor #shorts | SiScW8CJ_8E | 2026-12-20 17:04 | 70 | 2 | 0 | 70 / 24 / 12.5 s / 76.5% / 0 / 0 |
+| Oxygen Made in Total Darkness? #shorts (S15, 3D) | v_rdCpgqAao | 2026-12-25 23:04 | 64 | 0 | 0 | 64 / 25 / 33.6 s / 81.1% / 0 / 0 (14 min) |
+| "Rock Feathers" 10 km Deep #shorts (S10) | vt8rFiD6aA0 | 2026-12-28 17:12 | 59 | 1 | 0 | 26 / 12 / 150 s / 654.8% (replays, small sample) / 0 / 0 (30 min) |
+| 3 in 4 of These Animals Make Their Own Light #shorts | LxAf1zZ3Qkk | 2026-12-22 17:10 | 51 | 0 | 0 | 52 / 10 / 12 s / 51.6% / 0 / 0 |
+| 2019 Was 8 Years Ago. Why Does Time Speed Up? #shorts | atAseKIpdSg | 2026-12-20 15:05 | 40 | 1 | 0 | 41 / 19 / 18.9 s / 42.8% / 0 / 0 |
+| Saved by an Underwater Sound #shorts (S8) | JCevIeoZPMg | 2026-12-26 17:08 | 34 | 0 | 0 | 33 / 14 / 8.6 s / 65.1% / 0 / 0 |
+| No Sunlight. Still Alive. #shorts | -Y3VZSnj8BA | 2026-12-20 23:03 | 31 | 2 | 0 | 33 / 12 / 0 s / 40.8% / 0 / 0 |
+| The Loudest Animal on Earth Speaks Through Its Nose #shorts (S20, via Windsor) | 7wTmixK5Vag | 2026-12-30 23:00 | 25 | 1 | 0 | not available yet |
+| We Drained the Black Sea (Ep6, 4:31) | QbtWl-ecH8c | 2026-12-22 20:05 | 15 | 0 | 0 | 15 / 6 / 30 s / 15.4% / 0 / 0 |
+| What Lives 11 km Under the Ocean? \| The Deep (Documentary) | vb_S-V32k0o | 2026-12-19 17:00 | 7 | 2 | 0 | 7 / 6 / 0 s / 9.9% / 0 / 0 |
+| How Ice Carved a 1,300-Metre-Deep Valley \| Fjords Explained | slWJfFmmCAQ | 2026-12-21 07:05 | 5 | 0 | 0 | 5 / 4 / 30 s / 118.2% / 0 / 0 |
+| We Found Life at the Bottom of the World (Ep3, 3:08) | SxADFeGHuvI | 2026-12-26 20:02 | 1 | 0 | 0 | 1 / 1 / 60 s / 61.5% / 0 / 0 |
+| The Ocean's Secret Sound Highway (Ep2) | UTn71mtnzQc | 2026-12-23 17:00 | 1 | 1 | 0 | 1 / 1 / 60 s / 39.7% / 0 / 0 |
+| This Sound Was Heard 12,000 km Away #shorts (S3) | ZhIqYYMrODE | 2026-12-23 23:05 | 1 | 0 | 0 | 1 / 0 / not available / not available / 0 / 0 |
+| The Loudest Animal on Earth Hunts in Total Darkness (Ep7, 3:48) | E3QOXgBoAlE | 2026-12-30 20:00 | 0 | 0 | 0 | not available yet |
+
+Traffic source (analytics, all videos): SHORTS 3,197, YT_SEARCH 95, YT_OTHER_PAGE 80, YT_CHANNEL 13, SUBSCRIBER 4, PLAYLIST 2, EXT_URL 2, RELATED_VIDEO 1, NO_LINK_OTHER 0 (total 3,394; Shorts feed 94.2%).
+Impressions and click-through rate: not available through this tool.
+Comments: the Comments table returned no rows, so there was nothing to reply to.
+Metricool schedule: Ep4 (477808378), S18 (477895429) and S19 (477895452) are ERROR, "You have reached your Metricool account limit." S21 (479259160, today 12:00 ET) is PENDING and will probably hit the same error. S29 (492079567) and S20 (494118322) are drafts, because both went out through Windsor. The 15 January posts (S27 on Jan 1 through Ep12/S26 on Jan 15) are PENDING. Whether the limit resets on Jan 1 cannot be read from the tool; S27 (Jan 1, 12:00 ET) is the first test.
+
+Notes
+- **S16 retention is in: 68.4% average viewed (25.8 s of ~36 s), 606 engaged views from 1,037.** That is good holding for a Short. It stopped at ~1,040 views because the Shorts feed stopped testing it after about 14 hours, not because people swiped away.
+- **The S16 sequel did not repeat it.** S29 "The Deepest Shipwreck on Earth" (3D, 49 s) has 144 views in ~38 hours, against S16's 1,014 in ~14 hours. Same slot, same "deepest X on Earth" title and same 3D style. The differences: S29 is 13 s longer, and a WW2 warship is a less surprising object to find deep than a plastic bag. Retention for S29 is not available yet, so this is not settled.
+- S20 (57 s, Ep7 Short) has 25 views in ~14 hours. Ep7 (long-form) has 0 views ~17 hours after release: long-form still gets no distribution (RELATED_VIDEO 1, SUBSCRIBER 4 in 30 days).
+- Search keeps growing: 95 (64 on Dec 29). YT_OTHER_PAGE 80 (42).
