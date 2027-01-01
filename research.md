@@ -1162,3 +1162,8 @@ Scored by the research pass with the rubric; I re-scored the two rows marked, an
 | Polyp ~0.3 m across; tentacles can be twice as long as the column is wide; column up to 1 m and tentacles ~2 m from in-situ estimates | PeerJ 22011; Daly 2006 via J. Mar. Biol. Assoc. UK (2024) | ✔ use "tentacles up to about two metres" |
 | A similar "orb-like" remnant was collected in 2021 at 2,952 m (Schmidt Ocean Institute, Falkor/SuBastian) | PeerJ 22011 | ✔ (optional line) |
 | Anemones may move and leave trails of cuticle | Sci.News (Apr 2026) | ✘ not primary; leave out |
+
+### S34 production note (Golden Orb, 81): built today, not yet published
+- Rendered and composited today as media/s34_golden_orb.mp4 (37.7 s): Blender 3D orb on a basalt cobble among white glass sponges, push-in to the torn hole, suction sampler, the anemone rebuilt on its base and dissolving away (all labelled reconstructions), DNA-test card, bm_george, sound design, burned captions.
+- Narration line changed to match NOAA's wording: "The first DNA test was inconclusive. Then they sequenced the whole genome." The anemone in 3D is sized to the ~10 cm base, with a label that large ones have tentacles up to ~2 m and this one's size is unknown.
+- Title: "A Robot Found a Golden Orb 2 Miles Down. It Was Part of Something Much Bigger #shorts". Queued for the next free Windsor upload (Jan 2).
