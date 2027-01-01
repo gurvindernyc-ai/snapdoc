@@ -428,3 +428,53 @@
 3. Finish the Enigma Seamount checks (the archived NOAA log of 22 Jun 2016, the sample table, the Gooday 2000 abstract) before building that Short (81).
 4. **Decision for Gavy:** Metricool's limit is blocking the whole January schedule. Upgrading the plan, or paying for more Windsor uploads, would restore capacity; otherwise we publish at most 1 video a day.
 5. Manual: upload the Ep6–Ep9 and Ep13 SRT files in YouTube Studio.
+
+## 2027-01-01
+
+**Research:** I scored 26 new opportunities plus 2 re-checks (research.md, round 12). Numbers come from YouTube watch and search pages, vidIQ and Veedio. outlierkit's channel pages returned 404 today, so none are from outlierkit.
+- **Tar lily re-checked: 84 (up from 82).** A Japanese Short on it has 118K views since Dec 23. The dedicated English long-form is at 180,888 (108x its subscribers). No English Short with real numbers exists yet.
+- **Golden Orb: 85 in the research pass, re-scored 81 by me.** The peer-reviewed paper came out Dec 24, and a Japanese long-form has 191,849 views on 295 subscribers (650x). But two English Shorts already did "solved" in late November (39K and 37K), so the lane is not open.
+- Other 80+ topics, all stories about geography changing or history:
+  - Storegga megatsunami: 84 (1,677,230 views, 24x)
+  - Zanclean megaflood: 82 (5.04M, 99x, but from August)
+  - U-boat wrecks: 82 (1,612,939, 208x). A Short on hitting submarines has 2.2M views; Veedio puts WWII Shorts at a median of 49.6K views/day against 1.4K for deep-sea creature Shorts.
+  - "Most feared water on Earth": 81 (468,968, 103x)
+  - Enigma balls: 80 (now 873,479 on Under the Water, which owns the topic)
+- Pattern this week: outliers are real records (NOAA dive tapes, documents) with a "found where/what no one expected" title. Several of the biggest ones are labelled "Made with AI" and some are openly fictional (the Baltic anomaly, the Cousteau/Baikal story), which leaves room for a channel that gets the facts right.
+
+**Produced:**
+- **S33 "They Went Looking for a Shipwreck 2 km Down. It Was Made of Asphalt #shorts" (36.6 s): YouTube eZHzCggD1o4 via Windsor, private, publishes Jan 2 18:00 ET.**
+  - The sonar opening is an illustration built from a top-down 3D render, and it says it is not the real record.
+  - Blender 3D: an ROV descent onto the tar lily, the layered petals, tube worms growing from a crack, and the second lily. All of it is labelled as reconstruction.
+  - bm_george narration, sound design and burned captions.
+  - Every claim was checked again today against NOAA's dive summary.
+  - I changed the title from "Sonar Found a Shipwreck", because the target only looked like a wreck.
+- **S34 "A Robot Found a Golden Orb 2 Miles Down. It Was Part of Something Much Bigger #shorts" (37.7 s) is built and committed (media/s34_golden_orb.mp4) but not uploaded.** Windsor allows one upload a day, and today's went to S33. It is next in line for Jan 2.
+  - The 3D rebuilds the anemone on its golden base, then dissolves it away.
+  - The narration follows NOAA's wording: "inconclusive", "could have died or moved to a new home".
+- No scheduled post was changed.
+
+**Performance (Windsor):**
+- Channel: 6 subscribers (no change), 3,621 lifetime views (+47 since Dec 31).
+- **S29's retention came in: 63.4% average viewed.** It held like our average Shorts and simply got far fewer views than S16 (which held 68.3%).
+- S16: 1,042 views. S6: 496 (72.2% viewed, 3 subscribers). S20: 30. Ep7: 0.
+- S32, the car Short, goes public tonight at 18:00 ET.
+- Traffic (30 days): Shorts feed 3,291 (94.2%), search 101 (up from 95), other YouTube pages 80, suggested videos 1.
+- Not available through this tool: impressions and CTR.
+- Comments: none, so there were no replies.
+
+**Publishing:**
+- Metricool: S21 failed on Dec 31 with "You have reached your Metricool account limit." S27 (today 12:00 ET) is the first test of whether the limit reset on Jan 1. This run ended before 12:00 ET, so the result is not known yet.
+- 15 January Metricool posts are still pending, including the Baikal film on Jan 3.
+
+**Lessons:**
+1. No Short broke out this week. S16's 1,000 views remain our one outlier, and growth is slowing (+47 views/day).
+2. A dependable signal this week: a topic with a big Japanese Short and no English one (tar lily). The same gap showed up for Kola and the Golden Orb.
+3. Several of this week's biggest outliers are history and war stories (U-boats, Storegga) rather than creatures. That fits what has worked for us: human objects (the trash bag, the car) beat animals.
+
+**Next:**
+1. Jan 2: check whether S27 published on Metricool (did the limit reset?), and pull S32's first day.
+2. Upload S34 (Golden Orb) through Windsor for Jan 3 18:00 ET, unless Metricool is working again (then S34 can go there and Windsor can re-post Ep4/S18/S19).
+3. Test the history-at-depth lane with a U-166 Short, the U-boat 5,000 ft down in the Gulf (82, original angle). A primary-source check (NOAA/BOEM) is needed first.
+4. **Decision for Gavy:** Metricool's account limit is still blocking the January schedule. Upgrading the plan, or buying more Windsor uploads, would restore capacity.
+5. Manual: upload the Ep6–Ep9 and Ep13 SRT files in YouTube Studio.
