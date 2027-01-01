@@ -916,3 +916,249 @@ Left out: which side of the hangar the car is on (Live Science says port; Mariti
 | Size 1–2 cm; the specialist (A. Gooday) doubted the ID (no smooth shiny surface; possibly xenophyophores) | NOAA mission log, 22 Jun 2016 (archived), as quoted by Abyss Report | ⚠ open the archived NOAA log itself before production |
 | No ball among the samples collected | Abyss Report reading of the dive summary; the summary lists rock samples | ⚠ confirm against the full sample table before production |
 | Specimens up to almost 40 mm; depth ~1,200–1,630 m | Gooday 2000 (via Abyss Report) | ⚠ check the paper's abstract |
+
+## 2027-01-01 — round 12 (26 new opportunities + 2 re-checks)
+
+### New evidence (real numbers read on YouTube watch pages, YouTube search results, vidiq.com/youtube-stats channel pages and Veedio trend pages through fetch services; retrieved Jan 1 2027)
+outlierkit.com/channel/<handle> returned HTTP 404 for BeyondTheBlue, NaturalWorldFacts and StefanMilo today, so there are no outlierkit numbers in this round. Ratios marked (computed) are views ÷ the rounded subscriber count on the same watch page; (vidIQ) marks vidIQ outlier scores. I re-read these myself today and they matched: 191,849 views / 295 subs (golden orb, 1kN2pcVNNBo), and the NOAA dive summary details for the tar lily.
+
+#### 0. Re-check of already-covered videos (current counts)
+
+- Under the Water (14.2K subs), "NOAA Sent a Robot Into the Deep. Then Something Swam Past the Camera" (wJK3ypC7aUU), Dec 28 2026: **828,390 views** (58x computed). https://www.youtube.com/watch?v=wJK3ypC7aUU
+- Under the Water, "NOAA Sent a Robot Into the Mariana Trench. Then This Swam Into the Light" (BiVy7p8u9ug, Enigma Seamount balls), Dec 30 2026: **873,479 views** (62x computed). https://www.youtube.com/watch?v=BiVy7p8u9ug
+- Under the Water, "There's a Car Three Miles Under the Pacific. Nobody Knows Why" (vsHVSzfju7k), Dec 27 2026: **261,253 views** (18x computed). https://www.youtube.com/watch?v=vsHVSzfju7k
+- Two Red Dots (1.68K subs), "NOAA Expected a Shipwreck 6,000 Feet Down. It Wasn't a Ship." (klsFDYys8bU), Dec 10 2026: **180,888 views** (108x computed). Labelled "Made with AI". https://www.youtube.com/watch?v=klsFDYys8bU
+- The Under the Water description names its method: real NOAA dive video and audio, "with the voices of the scientists who were there", plus illustrations clearly labelled as illustrations. This is the format to copy.
+
+#### 1. Competitor baseline (vidIQ pages, as of Jan 1 2027)
+
+- **Stefan Milo** (671K subs): "Why did it take us 300,000 years to get going?" Nov 26 2026, **4,047,893 views** (watch page). The vidIQ median for his long-form is 489.31K, so it runs at **8.3x the channel median (computed)**. His other recent uploads: 523,214 / 500,045 / 788,906. https://vidiq.com/youtube-stats/channel/@StefanMilo/videos and https://www.youtube.com/watch?v=FxrCigeDQKw
+- **SEA** (783K subs): "The End of the Universe" Dec 27, 189,535 views. "Cosmic Super Structures" Dec 6, 286,347 views. Against the long-form median of 548.61K these are 0.35x and 0.52x (computed), so SEA is *under*performing this month. https://vidiq.com/youtube-stats/channel/@SEA/videos
+- **Natural World Facts** (1.08M subs): nothing uploaded since Aug 31 2026 ("The Coral Triangle", 887,221 views). The long-form median is 882.86K, so that upload sits at 1.0x (computed). https://vidiq.com/youtube-stats/channel/@NaturalWorldFacts/videos
+- **BeyondTheBlue** (290K subs on the Oct 31 page): "The Scariest Creature in The Mariana Trench", Oct 31 2026, **445,504 views** (1.54x computed). "Everything We Know About What Lived in the Deep Prehistoric Ocean", Nov 9 2026, 91,606 views with 271K subs on that snapshot (0.34x computed). The vidIQ page for this channel redirected (301), so no vidIQ numbers. https://www.youtube.com/watch?v=bAdFKgdOD1c and https://www.youtube.com/watch?v=YaBXi5dcNr4
+- Official sources: EVNautilus has nothing big. The best is a dumbo octopus Short, 39,666 views, **2.51x (vidIQ)**, Nov 17. https://vidiq.com/youtube-stats/channel/@evnautilus/videos. Schmidt Ocean's December Shorts reach 1.4K–4.6K views; the best is a Deepstaria Short at 2.05x (vidIQ). https://vidiq.com/youtube-stats/channel/@schmidtocean/videos
+- **Shorts-feed context (Veedio, read Dec 28):** the "deep sea creatures" Shorts niche has a median of only **1.4K views/day** and ranks 13th of 13 neighbouring niches. World War II Shorts have a median of **49.6K views/day**. Generic creature Shorts are crowded and weak. History, war and story angles move much faster. https://www.veedio.co/trending/youtube-shorts/deep-sea-creatures and https://www.veedio.co/trending/youtube-shorts/world-war-2
+
+---
+
+#### 2. New evidence (by opportunity)
+
+##### 1. The "Golden Orb" was solved, and the paper came out Dec 24 2026
+- 観測の向こう (295 subs), "【実写】水深3,250mで見つかった「金色の球」の正体", Dec 18 2026: **191,849 views**, **650x (computed)**. It has chapters (hook → dive → rocks → "yellow hat" → 3 guesses → collection → lab → answer → end) and the description says it uses "the researchers' voices and actual recorded footage". https://www.youtube.com/watch?v=1kN2pcVNNBo
+- Abyssal Lens, "Scientists Finally Solved This Glowing Deep-Sea Orb 🟡", Short, Dec 23 2026: 7.7K views, subs not available. https://www.youtube.com/shorts/1msUqLeeQ20
+- The original 2023 buzz: KING 5 Seattle (610K), Sep 8 2023, 105,962 views. https://www.youtube.com/watch?v=wP5h1edE3lk
+- Why people clicked: an unsolved object with a "finally solved" payoff (egg? sponge? alien?). Why they stayed: the video runs guess → sample → lab → answer, with the reveal at 11:08 of about 15 min. Why they share it: "it was the shed base of a giant anemone" is a satisfying twist.
+- Saturation: low in English. I found no English long-form made after the 2026 reveal.
+- Primary sources: NOAA release (Apr 22 2026) https://www.noaa.gov/news/scientists-reveal-identity-of-mysterious-golden-orb-collected-during-noaa-expedition · Smithsonian https://ocean.si.edu/human-connections/exploration/identity-mysterious-golden-orb-revealed · **PeerJ paper, published 2026-12-24**: https://peerj.com/articles/22011 (Relicanthus daphneae cuticle; anemone tentacles "over 7 feet").
+
+##### 2. U-boat wreck mysteries ("U-Who" / U-869 and relatives)
+- Immersive Past (7.74K subs), "A U-Boat Vanished in 1945. It Was Found 46 Years Later Off New Jersey.", Nov 14 2026: **1,612,939 views**, **208x (computed)**. Chapters open cold on "2 September 1991", then "A name on a knife". https://www.youtube.com/watch?v=EdKJmd_SoRs
+- Ambrose Discovery (collab), "What Salvage Divers Found Inside Sunken Nazi Germany Submarine…", Sep 6 2026: 191,168 views. Same U-869 story. https://www.youtube.com/watch?v=5RePeQFJ9h0
+- Sketches Under Fire, "How to Hit a Submarine Without Seeing It" (Short), Dec 16 2026: **2.2M views**, 16K likes (subs not available). Veedio lists it at 190.4K views/day. https://www.youtube.com/shorts/PQlebbbPqTg
+- Other U-boat wreck videos are small: U-576, 24,600 views (Nov 12) https://www.youtube.com/watch?v=ZrZeKHR-W7I · USS Eagle 56, 6,227 views https://www.youtube.com/watch?v=B2ZXlPNzW5Q · UNSEALED U-166 (1.03K subs), 1,026 views https://www.youtube.com/watch?v=0blxzSqvmtA
+- Why people clicked: a "vanished / found where no record said" paradox. Why they stayed: six years of detective work and divers who died doing it. Why they share it: history meets the ocean floor.
+- Saturation: U-869 has been done twice in 3 months. Other wrecks are wide open (U-166 sits at 5,000 ft in the Gulf and was found by NOAA/BOEM ROV surveys, which fits Hadal's depth brand better).
+- Primary source: John Chatterton, "Final Report on U869" https://johnchatterton.com/final-report-on-u869
+
+##### 3. Zanclean megaflood (the Atlantic refilling the dry Mediterranean)
+- Deep Science with Mark Watts (50.9K subs), "The Moment the Atlantic Filled a Desert", Aug 22 2026: **5,042,965 views**, **99x (computed)**. It includes chapters on "The megaflood evidence off Sicily" and "Atlantropa". https://www.youtube.com/watch?v=XQURgDXevf0
+- Saturation: PBS Eons (3.22M), 5.7M views (2020) https://www.youtube.com/watch?v=HooZ84rpovQ · García-Castellanos (5.56K), animation, 1,733,301 views (2018) https://www.youtube.com/watch?v=B5uW7Qg6rXM · Rob Butler (19.4K), "the case against a Gibraltar waterfall", 40,177 views (Jan 2026) https://www.youtube.com/watch?v=ZirZ7iwrHJg · 生物ヤバイch (27.7K), 17,790 views (Oct 28) https://www.youtube.com/watch?v=6Y04hizDiIY · Dear Distant Planet, 145 views (Nov 27) https://www.youtube.com/watch?v=ZwA6UCndGBQ
+- Why people clicked: an impossible image (a desert where the sea is, then the largest waterfall on Earth). Why they stayed: a before-and-after geography transformation. It is also perfect for 3D.
+- Primary source: Micallef et al. 2024, *Communications Earth & Environment*, https://www.nature.com/articles/s43247-024-01972-w (300+ streamlined ridges off SE Sicily); Sci Rep 2018 https://www.nature.com/articles/s41598-018-19446-3
+
+##### 4. Storegga megatsunami (the wave that hit Doggerland)
+- Arthur Revives the Past (69.2K subs), "THE MEGATSUNAMI TRAGEDY: The Wave That Hit Europe 8,200 Years Ago | Full Documentary (DOGGERLAND)", Nov 14 2026: **1,677,230 views**, **24x (computed)**. Its channel blurb says it uses "AI-powered recreations". https://www.youtube.com/watch?v=H_ZvrnlISN8
+- Counter-evidence: "Doggerland" on its own title does not pull views. Deep Time Atlas, 40 views https://www.youtube.com/watch?v=Z4tj2LvqIi0 · Hidden Epoch, 263 views (AI) https://www.youtube.com/watch?v=T4A-j1l3Ovw · Echoes of the Unknown, 830 views https://www.youtube.com/watch?v=uNeZ7CcSoxw · Foreign Chronicles Short, 600 views (Nov 30) https://www.youtube.com/shorts/w81QWqP3280. **The wave is the hook, not the drowned land.**
+- Primary sources: Walker et al. 2020, *Antiquity*, "A great wave: the Storegga tsunami and the end of Doggerland?" https://www.cambridge.org/core/journals/antiquity/article/great-wave-the-storegga-tsunami-and-the-end-of-doggerland/CB2E132445086D868BF508041CC1B827 · Gaffney et al. 2020, *Geosciences* https://doi.org/10.3390/geosciences10070270
+
+##### 5. "The most feared water on Earth" (Drake Passage and other deadly straits)
+- Capital Offense (4.57K subs), "Why The Drake Passage Is The Most Feared Sea On Earth", Dec 14 2026: **468,968 views**, **103x (computed)**. Labelled auto-dubbed. It has a chapter on the "2022 Viking Polaris Rogue Wave". https://www.youtube.com/watch?v=xYtfVsYNGLE
+- Saturation: Scary Interesting, "The Most Dangerous Stretch of Water on Earth", 2.7M views 10 months ago (seen in the sidebar on the same page). The same Capital Offense formula has worked for other places (Columbia River Bar, Lake Michigan, Lake Peigneur, in its description links; view counts not read).
+- Primary source: none single. For the ACC bottleneck, use Antarctic Circumpolar Current literature (not verified this round).
+
+##### 6. Rogue waves (and the Hadal twist: internal waves hundreds of metres tall)
+- Veritasium (21.5M subs), "Are Rogue Waves Real?" (shown to some viewers as "Scientists Said This Wave Was Impossible"), Nov 25 2026: **15,240,983 views** (0.71x subs, computed; no channel median available). https://www.youtube.com/watch?v=WbM7GP7QoEM
+- Маршрут планеты (3.19K subs), "Rogue Waves. How Is This Even Possible?", Dec 13 2026: **188,210 views**, **59x (computed)**. Dubbed; story built on Draupner 1995. https://www.youtube.com/watch?v=rkhf6bKCXIU
+- ВСЯКОЕ (91.9K subs), "75 Giant Waves Caught on Camera", Dec 4 2026: 788,956 views (8.6x computed). https://www.youtube.com/watch?v=_DVtD739gig
+- CBS Evening News, "Biggest waves in years hit California coastline", Nov 16 2026: 702,001 views. https://www.youtube.com/watch?v=HFCSG-QNPbQ
+- Primary sources: Draupner lab recreation, *J. Fluid Mech.* 2019 https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/laboratory-recreation-of-the-draupner-wave-and-the-role-of-breaking-in-crossing-seas/65EA3294DAFD97A50C8046140B45F759 · Cavaleri 2016 JGR https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016jc011649
+
+##### 7. Komsomolets (K-278): the nuclear sub still leaking 1,700 m down
+- Scary Interesting (2.08M subs), "The Horrifying End of the World's Deepest Diving Submarine", Nov 1 2026: **1,420,101 views** (0.68x computed). https://www.youtube.com/watch?v=nBefglZCSLI
+- OdwróconaLekcja (296K subs), "It's leaking... radioactively, and we have a problem. KOMSOMOLETS", Dec 20 2026: **232,530 views** (0.79x computed). Read on an archive.li copy. https://archive.li/OdcDE
+- Scary Interesting, "The Most Agonizing Submarine Disaster in History", 1.2M views, 9 months ago (sidebar). Pure Engine, "Raising the Kursk", 1.5M views, 1 year ago (sidebar).
+- Primary sources: **PNAS 2026**, "Status of the sunken nuclear submarine Komsomolets…": reactor releases up to 800,000x normal Cs-137 and 400,000x Sr-90. https://www.pnas.org/doi/10.1073/pnas.2520144123 · Nature research highlight https://www.nature.com/articles/d41586-026-00953-7
+
+##### 8. Devils Hole: the water-filled cave with "no known bottom"
+- Sleepless Documentaries (2.98K subs), "America's Most Disturbing Hole Has No Known Bottom", Oct 14 2026: **440,699 views**, **148x (computed)**, 961 comments. Labelled "Made with AI". Opens on "The 1965 Dive That Went Wrong". https://www.youtube.com/watch?v=6ZMUSffSd6I
+- Saturation: no other 2026 Devils Hole video found.
+- Primary source: not fetched this round (NPS Devils Hole pages are the obvious source; not verified).
+
+##### 9. Drowned coastlines hold the missing chapters of humanity (a bridge from the Stefan Milo outlier)
+- Stefan Milo, "Why did it take us 300,000 years to get going?", **4,047,893 views, 8.3x the channel median (computed)**. Sidebar on the same page: Kurzgesagt, "We Finally Know More About Humanity's First Civilization", 13M views, 2 months ago. https://www.youtube.com/watch?v=FxrCigeDQKw
+- Ocean angle: Ice-Age coastlines, now 120 m underwater, are where the evidence would sit. It ties to the Gulf's "60,000-year-old forest still standing off Alabama" and the "drowned Ice Age coast", both featured in Odd Earth Atlas (6.77K), "We Drained the Gulf of Mexico…", Nov 27, **1,237,844 views, 183x (computed)**. https://www.youtube.com/watch?v=CtJTZ5Voas8
+- Secret Origins, "The Forgotten Age: The Hidden 200,000 Years of Human History", 679K views, 1 month ago (sidebar on https://www.youtube.com/watch?v=Z4tj2LvqIi0).
+- Primary sources: Yunhu coastal shell midden, Ningbo (10,000 years old, buried 40 m deep), SCMP Dec 20 2026 https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china · Tel Nami (see #20).
+
+##### 10. Colossal squid / giant squid
+- BlackWater (66.7K subs), "Colossal Squid Are Everywhere. We've Been Looking Wrong", Jun 11 2026: **4,700,957 views**, **70x (computed)**. https://www.youtube.com/watch?v=-W1Mwd0BWT4
+- DeepseaOddities (326K), "New Giant Squid Footage Filmed in Japan", Mar 30 2026: 489,254 views (1.5x computed). https://www.youtube.com/watch?v=Q9xwU-NjLzE
+- The Sealed Record (6.88K, "Made with AI"), colossal squid "fighting something", Sep 14 2026: 42,740 views (6.2x computed). https://www.youtube.com/watch?v=5lR5HuwwRZQ
+- Shorts: DeepSea Films, "You Are the Giant Squid. This Is What Hunts You 🦑", Dec 21 2026: 61K views (subs not available). https://www.youtube.com/shorts/bJ_buk91U28 · Brain Decode, "Colossal Squid Filmed Alive for First Time", 5.8K views (Veedio).
+
+##### 11. What's at the bottom of deep lakes (Tahoe, Superior, Baikal)
+- Ambrose Discovery (124K subs, collab, auto-dubbed), "What Divers Found at the Bottom of Lake Tahoe", Nov 20 2026: **699,476 views** (5.6x computed). The story claims a "chamber in the rock" with equipment left behind; it looks dubious. https://www.youtube.com/watch?v=r8v2KS0Dqcc
+- Explorer Vault (11K), "Divers Reached the Bottom of Lake Superior…" (Edmund Fitzgerald), Sep 29 2026: 112,042 views (10x computed). https://www.youtube.com/watch?v=Xx9z6lnNmkk
+- Юлия (3.72K, collab), "Jacques-Yves Cousteau Filmed Baikal — and Died 90 Days Later", Sep 26 2026: **1,066,017 views** (287x computed). The premise looks fabricated. https://www.youtube.com/watch?v=jTaQw--akN4
+
+##### 12. Deep-sea scavenger experiments (pig and cow drops)
+- Too Much Science / 과한리뷰 (26.2K subs, "Made with AI", auto-dubbed), "Scientists Submerged a Pig in a Cage to the Deep Sea, and This Happened in 3 Days", Dec 4 2026: **747,257 views**, **28.5x (computed)**. Chapters cover the Strait of Georgia at 300 m with amphipods, a cow at 1,629 m in the South China Sea, and a sleeper shark. https://www.youtube.com/watch?v=Y9mjRxuKRVA
+- Nexorama (2.03K, "Made with AI", Portuguese), "Uma vaca foi afundada a 1.629 metros…", Dec 4 2026: **801,934 views** (395x computed). https://www.youtube.com/watch?v=2FokCxH-qV8
+- Note: this is the same lane as the channel's alligator food-fall film. It confirms the lane is still producing outliers.
+
+##### 13. The first deep-sea dive (Beebe and Barton's Bathysphere, 1930s)
+- Historical Oddities (289K subs, auto-dubbed), "The First Deep Sea Dive Was Terrifying", Dec 31 2026: **104,051 views in about 22 hours** (0.36x computed, but only a day old). Chapters run: The Flooded Ball → Live From the Abyss → Half a Mile Down → Bathyscaphe and Mariana Trench. https://www.youtube.com/watch?v=thI2-K25j1c
+- Primary source: Beebe, *Half Mile Down* (1934). Not fetched.
+
+##### 14. Antarctica's ice revealing a "nightmare world" (lane already covered; re-validation)
+- TheBioGuys (12.3K subs), "Ice is Melting in Antarctica. But It's Revealing A Nightmare World", Nov 2 2026: **1,424,641 views**, **116x (computed)**. Chapters: Blood Falls, subglacial lakes, zombie pathogens. https://www.youtube.com/watch?v=Xw1eQxzUqis
+- Romanchopedia (Bengali), "What Did Scientists Find Beneath Antarctica?", Nov 30: 371,693 views. https://www.youtube.com/watch?v=fJLhK5guchQ
+- VastDocs (184), "What Antarctica Looks Like Without Ice" (Bedmap3), 3,223 views. https://www.youtube.com/watch?v=hkVcv7n_vSw
+
+##### 15. Megalodon re-drawn (longer, slimmer)
+- Squidium (5.05K subs), "Megalodon Looked Nothing Like We Thought (Even More Terrifying)", Nov 6 2026: **495,068 views**, **98x (computed)**. https://www.youtube.com/watch?v=M0w1xQx3Kso
+- Spinosnack, "This New Evidence Just Gave Megalodon a Serious Upgrade", Aug 17 2026: 1.5M views (subs not available). https://www.youtube.com/watch?v=GNKFsMA2j4Y · Mr. Science (223K), Apr 16 2026: 1,069,926 views (4.8x computed) https://www.youtube.com/watch?v=fC4LtXFAa1M · Depth Theory (44.4K), Nov 30: 84,196 views (1.9x computed) https://www.youtube.com/watch?v=ZcVbTGiBi70 · Doctor NOS Short "Drop a megalodon in the ocean": 376,071 views, **2.67x (vidIQ)** https://vidiq.com/youtube-stats/channel/@doctornos/videos · Unreal Beasts (1.42K), prehistoric superpowers: 366,819 views (258x computed) https://www.youtube.com/watch?v=6hfL3mWXrfU
+
+##### 16. The Baltic Sea anomaly (a debunk opportunity)
+- Unseen Extra (5.31K subs, collab, "Made with AI"), "FINALLY! Experts Solved the Baltic Sea Anomaly…", Dec 17 2026: **653K views** (~123x computed from rounded figures). The description admits "the recovery operation and discoveries inside the anomaly are fictional reconstructions". https://www.youtube.com/watch?v=CABxVO62ZDE
+- List 25 (2.86M), "15 Things Found in the Deep Ocean Nobody Can Explain", Nov 8 2026: 675,368 views (0.24x computed). It includes Baltic anomaly, Yonaguni, "two giant blobs" and deep-sea heat waves chapters. https://www.youtube.com/watch?v=PY0LIoKmoJA
+- z8yZo4IXZUQ, "Scientists Finally Solved the Baltic Sea Anomaly", Mar 17 2026: 5,724 views. https://www.youtube.com/watch?v=z8yZo4IXZUQ
+
+##### 17. Drowned forests turned into reefs (Mozambique peat reefs; Alabama's underwater forest)
+- Direct YouTube demand: the 60,000-year-old Alabama forest is the *first chapter* ("The forest under the sea", 1:04) of Odd Earth Atlas's Gulf video: 1,237,844 views, 183x (computed). https://www.youtube.com/watch?v=CtJTZ5Voas8
+- Primary sources: Sci Rep 2026, "Ancient terrestrial forests reborn as modern marine ecosystems" https://www.nature.com/articles/s41598-026-65430-7 · BCSS release https://bcssmz.org/ancient-peat-reefs-mozambique · ScienceDaily, Dec 22 2026 https://www.sciencedaily.com/releases/2026/12/261212075351.htm
+
+##### 18. The Antikythera mechanism
+- Detrás del Enigma (603K subs, Spanish), Dec 16 2026: **716,685 views** (1.19x computed). https://www.youtube.com/watch?v=eJycSuLCsX0
+
+##### 19. World's oldest shipwreck (Turkey, 4,400–4,700 years old)
+- Mark 1333 (64.4K), Oct 14 2026: **153,162 views** (2.4x computed). https://www.youtube.com/watch?v=bm_vNyPAKiw
+- Related: 7NEWS (2.29M), City of Hobart wreck, Mar 2 2026: 307,425 views (0.13x) https://www.youtube.com/watch?v=dXk8HA7GDQs · Ancient Aussie (31.7K, AI), Aug 20: 70,897 views (2.2x) https://www.youtube.com/watch?v=uuEzog0-Ars
+
+##### 20. Sunken cities (Tel Nami Bronze Age town; Poompuhar)
+- No recent English video on Tel Nami found. Tamil Untold (273 subs), Poompuhar, Apr 12 2026: 8,121 views (30x computed). https://www.youtube.com/watch?v=4FFdKEwAg0k · Origins Explained (3.9M), "Most Insane Archaeological Discoveries of 2026", Oct 8: 132,227 views (0.03x). https://www.youtube.com/watch?v=iEcdfvvlIFE
+- Primary sources: *Antiquity*, Dec 9 2026, "Submerged structures illuminate Bronze Age seascape in the Neve Yam Bay, Israel" https://www.cambridge.org/core/journals/antiquity/article/submerged-structures-illuminate-bronze-age-seascape-in-the-neve-yam-bay-israel/A3B7462A5F8A0F4B33F9C5F3AFF1CCB8 · GreekReporter https://greekreporter.com/2026/12/10/submerged-bronze-age-city-israel
+
+##### 21. Victor Vescovo: "what I found should not exist"
+- Danny Jones (1.36M), Dec 21 2026: **609,202 views** (0.45x computed). Chapters include "Strangest thing Victor saw on the seafloor" and "Underwater lakes in the Red Sea". https://www.youtube.com/watch?v=n-d1itEdKio
+
+##### 22. Mariana Trench creature videos (competitor lane)
+- BeyondTheBlue, 445,504 views (1.54x computed), Oct 31. https://www.youtube.com/watch?v=bAdFKgdOD1c
+- DeepseaOddities (326K), "New Deep Ocean ROV Findings From 3 Miles Below" (NOAA footage), Dec 9: 63K views (0.19x). https://www.youtube.com/watch?v=hGtqZQgH1GE
+
+##### 23. Nautilus abyssal-plain and dumbo octopus footage
+- EVNautilus Shorts: dumbo octopus 39,666 views (**2.51x vidIQ**, Nov 17); lizardfish 21,603 (1.34x vidIQ). Long-form: "Biodiversity on the Pacific Abyssal Plain" 25,639 views (trari), 2.13x (vidIQ). https://vidiq.com/youtube-stats/channel/@evnautilus/videos · https://trari.com/en/c/evnautilus
+
+##### 24. Unexplained ocean sounds (weak this month)
+- Doctor NOS (2.49M), "Scariest sound in the ocean" (Short), Dec 27: 271,834 views on the watch page, but **1.08x (vidIQ)**, so not an outlier. The same channel's "Feeding dinosaurs" Short was 9.55x (vidIQ). https://www.youtube.com/watch?v=pZhWiFR_EWc · https://vidiq.com/youtube-stats/channel/@doctornos/videos
+- PicoPry (219K, Persian), "Bloop", Sep 24: 67,852 views (0.31x). https://www.youtube.com/watch?v=3DrvV8CgK5g
+
+##### 25. Human remains pulled up from 2,000 ft (Monterey Bay, forensic)
+- Othram Studios (86.2K), "A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface.", Dec 3 2026: **2,384,459 views**, **27.7x (computed)**. https://www.youtube.com/watch?v=x_-4VTFR5oU
+
+##### 26. "Orca torn in half off Norway" (AI fiction; do not copy)
+- Harold Deep Sea (4.85K, "Made with AI"), Dec 9 2026: **168,328 views** (34.7x computed). It tells a story about a named dive guide and a "sonar record". I found no source for it; treat it as fabricated. https://www.youtube.com/watch?v=44Jgwe-u80A
+
+##### Other data points (not scored)
+- LetsGoSwimmin' (40.5K), "Why No One Talks about the Deepest Hole on Earth" (Kola, already covered), Dec 24: 201,429 views (5.0x). https://www.youtube.com/watch?v=FfOktb-MSb8
+- Deep Earth with Hector: drained oceans 241,195 views / 1.29K subs (Dec 6); drained Cuba–Florida 47,889 / 1.85K (Dec 28). https://www.youtube.com/watch?v=SFYswLzAuG4 · https://www.youtube.com/watch?v=0Om_EfVqwks · ᴛɪʙʀᴀ ocean, drained Puget Sound: 230,215 / 6.24K (Nov 11) https://www.youtube.com/watch?v=VEYu33LmGTw. The "drained" lane is already covered but still hot.
+- Auralis (156K), "Bioluminescence Is Weirder Than You Think", Dec 12: 149K views (0.96x). https://www.youtube.com/watch?v=fPCykD1ndbM
+- Science news this month with no YouTube demand found yet: the Antarctic "chimney" of rising abyssal water (Exeter, Dec 16) https://www.eurekalert.org/news-releases/1156164 · seafloor mud recording unknown Nankai quakes (Dec 27) https://www.earth.com/earth-science/carbon-dating-found-traces-of-unknown-geophysical-disasters-in-normal-looking-seafloor-mud · Mariana explosive volcanism (already covered) https://www.sciencedaily.com/releases/2026/12/261208005148.htm
+
+---
+
+
+#### Checks I ran myself today (Jan 1)
+- **Golden Orb, Shorts lane is not empty.** FactFuel "Scientists Found a Golden Orb 2 Miles Deep. Now We Know What It Is." (d1fmePJAQIQ) 39K views, Nov 29 2026 (subs not available). The Defeat of Science "A NOAA Robot Found a Golden Orb Two Miles Under the Sea…" (abIAAPDAXvA) 37K views, Nov 26 2026, now shows "Video unavailable". Smaller Shorts: 1K (6 months), 938 (3 months), Abyss Scout 1,218 (Oct 28), Unfiled Earth 38 (May 19). Long-form: Abyss Report ep04 (Aug 26 2026, 15:51) already tells the full story in English; SWNS 445 views (Apr 24). So the topic is proven in the Shorts feed (~37–39K) but no longer open: D stays high, O drops from 8 to 5. **Re-scored 81.**
+- **Tar lily (round 11, 82) re-check:** Two Red Dots klsFDYys8bU 180,888 (Dec 10). **New: 未確認生物研究所 Japanese Short "「どう見ても人工物」深海で見つかった、沈没船の正体" (dJBC6TXLgrQ) 118K views, Dec 23 2026** — demand proven in the Shorts feed too. English coverage since then: Unknown Prism (3.38K subs, "Made with AI") long-form b6vRQnhThYc 5,664 views (Dec 24); ScienceAlert Short he0zLXJ7Bn8 4.2K (Aug 25, now unavailable). No English Short with big numbers found. **Re-scored 84** (D 23→25, V 14, O 7).
+- Tar lily dive summary re-read (NOAA EX1402L3 Dive 12 PDF): site WR0325, 24 Apr 2014, max depth 1,930.1 m; ~60 m sidescan target, two parts, ~5 m relief, suggested a shipwreck; nominated by BOEM and NOAA archaeologists; flower-like asphalt extrusion "tar lily"; curved petals with internal layering from devolatilization on contact with seawater; Lamellibranchia sp. from a crack; staining suggesting hydrate; no gas or oil bubbles seen; second, less flower-like tar lily; Campeche Knolls comparison. No age or petal size given (so none used).
+- **Our own data, Metricool:** S21 (Dec 31 12:00 ET) failed with "You have reached your Metricool account limit." S27 (Jan 1 12:00 ET) had not come up yet at the time of the run.
+
+### Scores (D30 C25 T20 V15 O10)
+Scored by the research pass with the rubric; I re-scored the two rows marked, and added the two re-checks.
+
+| # | Opportunity | D | C | T | V | O | Total | Evidence (one line per sub-score) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **Golden Orb solved** (PeerJ, Dec 24 2026) — research pass 85, **re-scored 81** (D 24, O 5: see checks below) | 24 | 22 | 18 | 12 | 5 | 85→**81** | D: 191,849 views / 295 subs = 650x (computed), Dec 18, plus the Under the Water NOAA-voices format at 58–62x; only one outlier so far, and it is Japanese. C: 2.5-year mystery with a "finally solved" payoff. T: glowing gold orb plus "Solved" makes a one-image thumbnail. V: 3D of a 7-ft-tentacle giant anemone growing the orb, then shedding it; cameras never showed this. O: no English post-paper long-form found; the peg is 8 days old. |
+| 2 | **Zanclean megaflood** — **re-scored 82** (D 24: the big outlier is from Aug 22, four months old) | 24 | 22 | 18 | 15 | 3 | 84→**82** | D: Mark Watts 5,042,965 views / 50.9K = 99x (Aug 22); PBS Eons 5.7M; animation 1.73M. C: "the Mediterranean was a desert" is pure awe. T: a waterfall at Gibraltar. V: ideal for 3D terrain plus water simulation. O: heavily covered (PBS, Watts 4 months ago); our edge would be the 2024 Sicily ridge evidence and the "was there a waterfall?" debate (Rob Butler). |
+| 3 | **Storegga megatsunami** | 25 | 21 | 18 | 15 | 5 | **84** | D: 1,677,230 views / 69.2K = 24x (Nov 14). Doggerland-only titles get 40–830 views, so the *wave* drives demand. C: real catastrophe with people. T: wall of water over a Stone Age camp. V: slide → wave propagation → Shetland run-up (20 m+) in 3D. O: one AI-recreation channel owns the big video; scientific nuance (the 2020 Antiquity study says the wave did not finish off Doggerland) is a differentiator. |
+| 4 | **U-boat wreck mysteries** (U-869 / U-166 at 5,000 ft) | 27 | 21 | 18 | 12 | 4 | **82** | D: Immersive Past 1,612,939 views / 7.74K = 208x; Sketches Under Fire Short 2.2M; WWII Shorts median 49.6K/day vs 1.4K for deep-sea creatures. C: vanished crew, wrong ocean, divers died. T: U-boat silhouette on the seabed. V: 3D wreck and attack reconstruction; ROV imagery exists for U-166. O: U-869 was done twice in 3 months; pick U-166 (NOAA/BOEM, deep) to be original. |
+| 5 | **"The most feared water on Earth"** (Drake Passage etc.) | 26 | 19 | 18 | 13 | 5 | **81** | D: Capital Offense 468,968 / 4.57K = 103x (Dec 14); Scary Interesting 2.7M (10 months). C: danger with a geography explanation. T: ship in a 40-ft wave. V: 3D bathymetry bottleneck plus ACC current animation. O: a format that works repeatedly, not owned; the Hadal version would be about the seafloor and the current beneath it. |
+| 6 | Drowned coastlines: where the missing 300,000 years went | 19 | 21 | 17 | 14 | 8 | **79** | D: Stefan Milo 4,047,893 = 8.3x his median; Odd Earth's drowned-forest/Ice-Age-coast chapter at 183x. Demand is proven for the *question* but not yet for the ocean answer, so D is held at 19. C: "the evidence is underwater" is a big reveal. T: a shoreline 120 m below the surface. V: 3D sea-level drop revealing shelves, plus Yunhu/Tel Nami pins. O: nobody links the two. |
+| 7 | Rogue waves → internal waves | 24 | 21 | 18 | 14 | 2 | **79** | D: Veritasium 15.2M (Nov 25); Маршрут планеты 188,210 / 3.19K = 59x; giant-waves compilation 788,956. C: "impossible wave". T: wall of water. V: superposition and crossing-sea 3D. O: Veritasium owns it (5 weeks ago); only the *internal-wave* angle (invisible 100-m waves beneath the surface) is ours. |
+| 8 | Komsomolets still leaking (PNAS 2026) | 19 | 22 | 18 | 13 | 6 | **78** | D: 1,420,101 and 232,530 views, but 0.68x and 0.79x, so big audiences without outlier proof. C: nuclear reactor on the seabed, "800,000x". T: sub plus a radiation plume. V: 3D wreck at 1,680 m with the sampling plume. O: the fresh PNAS data gives us the science angle the story channels lack. |
+| 9 | Devils Hole | 23 | 22 | 17 | 11 | 5 | **78** | D: 440,699 / 2.98K = 148x (Oct 14), but the one outlier is an AI channel. C: "no known bottom" plus the 1965 divers. T: black hole in a desert. V: 3D cave cross-section; the rest is limited. O: only one competitor, but it sits on the edge of our lane (inland water). |
+| 10 | Colossal and giant squid | 24 | 21 | 17 | 12 | 2 | **76** | D: BlackWater 4.7M / 66.7K = 70x (Jun); giant squid 489K. C: largest invertebrate. T: eye to eye. V: 3D scale comparisons. O: BlackWater owns it; we already did the sperm whale film. |
+| 11 | Bottom of deep lakes | 23 | 20 | 18 | 11 | 2 | **74** | D: Tahoe 699,476 (5.6x), Baikal/Cousteau 1,066,017 (287x), Superior 112,042 (10x). C: high. T: strong. V: moderate. O: the lane is full of fabricated stories, and we already did the Baikal drain. |
+| 12 | Scavenger drop experiments (pig/cow) | 25 | 20 | 18 | 9 | 1 | **73** | D: 747,257 (28.5x) and 801,934 (395x), both Dec 4. C: gross and fascinating. T: strong. V: real footage matters more than 3D here. O: already covered by the channel (alligator falls), and two AI channels ran it the same week. |
+| 13 | First deep dive (Bathysphere) | 18 | 21 | 17 | 13 | 4 | **73** | D: 104,051 views in 22 hours on a 289K channel (too early to call). C: two men bolted into a ball. T: tiny sphere in the black. V: good 3D of the descent. O: Historical Oddities just posted it. |
+| 14 | Antarctica ice reveal (covered) | 26 | 20 | 17 | 12 | 0 | **75** | D: 1,424,641 / 12.3K = 116x. O: 0 because the channel already made A-84 and Antarctica-under-ice films. Useful only as re-validation of the lane. |
+| 15 | Megalodon re-drawn | 24 | 18 | 17 | 11 | 1 | **71** | D: Squidium 98x, Spinosnack 1.5M, Mr. Science 1.07M. O: saturated, and Doctor NOS and others repeat it. |
+| 16 | Baltic anomaly debunk | 22 | 20 | 17 | 9 | 2 | **70** | D: 653K (AI fiction) and List 25 675K. C: high. V: low (sonar blob). O: pseudoscience-heavy, so a brand risk. |
+| 17 | Drowned forests → reefs | 17 | 19 | 16 | 14 | 5 | **71** | D: only indirect (a chapter of a 1.2M drain video). V: forest-to-reef 3D time-lapse. Primary sources from Oct/Dec 2026. |
+| 18 | Antikythera | 19 | 19 | 16 | 10 | 4 | **68** | D: 716,685 (1.19x), Spanish. O: done to death in English. |
+| 19 | Oldest shipwreck (Turkey) | 17 | 17 | 16 | 12 | 5 | **67** | D: 153,162 (2.4x). |
+| 20 | Sunken cities (Tel Nami) | 13 | 18 | 16 | 13 | 6 | **66** | D: weak (Poompuhar 8,121; no Tel Nami videos). Fresh Antiquity paper (Dec 9). |
+| 21 | Mariana creature listicles | 18 | 18 | 16 | 10 | 4 | **66** | D: BeyondTheBlue 1.54x; DeepseaOddities 0.19x. |
+| 22 | Vescovo "should not exist" | 17 | 18 | 15 | 9 | 5 | **64** | D: 609,202 (0.45x), podcast; covered Challenger Deep. |
+| 23 | Nautilus abyssal plain / dumbo | 14 | 17 | 15 | 12 | 5 | **63** | D: 2.51x (vidIQ) on a Short with 39,666 views. |
+| 24 | Ocean sounds (Bloop etc.) | 12 | 18 | 15 | 11 | 4 | **60** | D: Doctor NOS 1.08x (vidIQ); PicoPry 0.31x. |
+| 25 | Human bones from 2,000 ft | 23 | 18 | 14 | 3 | 0 | **58** | D: 2,384,459 (27.7x). Off-brand true crime, no 3D role. |
+| 26 | "Orca torn in half" | 20 | 18 | 14 | 2 | 0 | **54** | D: 34.7x, but "Made with AI" and apparently fabricated, so not usable honestly. |
+
+| R1 | **Tar lily** (round 11, re-check) | 25 | 20 | 18 | 14 | 7 | **84** | 180,888 (108x computed, Dec 10) + Japanese Short 118K (Dec 23); no big English Short. **Produced today as S33.** |
+| R2 | Enigma Seamount balls (round 11, re-check) | 28 | 21 | 18 | 9 | 4 | **80** | 873,479 (62x computed) on Under the Water, up from 594,025; that channel owns it now. Three checks still open. |
+
+**80+ (7):** tar lily 84 (produced), Storegga 84, Zanclean 82, U-boat wrecks 82 (U-166 angle), Golden Orb 81, "most feared water" 81, Enigma balls 80.
+
+### What the winners share
+1. **A real record plus a human narrator from the event.** Under the Water (58–62x), 観測の向こう (650x) and Immersive Past (208x) all build on archival ROV or dive footage and the *actual voices* or documents of the people involved, then say what is illustration. Outliers this month reward authenticity over spectacle.
+2. **A paradox in the title ("vanished / found 46 years later", "expected a shipwreck, it wasn't a ship", "finally solved").** Each title sets up an open loop and the video pays it off late (the golden-orb answer lands at 11:08 of about 15 min).
+3. **Transformations of geography beat creature lists.** Megaflood (99x), megatsunami (24x), drained seas (Odd Earth 183x, Hector 187x) and the Drake Passage (103x) are all "watch the planet change shape" stories. This is exactly where 3D bathymetry and water simulation beat footage. Generic creature Shorts are the weakest niche on Veedio (1.4K views/day median).
+4. **The event is the hook, not the place.** "Doggerland" titles get 40–830 views, while "The Megatsunami That Hit Europe" gets 1.68M. The same holds for "U-boat vanished" versus place names.
+5. **Tiny channels win with long, chaptered documentaries** (15–45 min, 8–13 named chapters), often auto-dubbed into several languages. Several of the largest outliers (Baikal/Cousteau, Baltic, orca, pig and cow drops, Devils Hole) are "Made with AI" and some are openly fictional. That leaves room for a *verified* channel to take the same topics with sources in the description.
+6. **Shorts angle:** WWII and submarine Shorts (2.2M for "How to Hit a Submarine Without Seeing It") vastly outrun deep-sea creature Shorts. The U-boat wreck lane and "most feared water" lane are the best Shorts-feed bets. The Golden Orb works as a 45-second "solved" Short cut from the long film.
+7. **Fresh primary peg plus an old viral mystery** is the sweet spot. Golden Orb (paper Dec 24 2026), Komsomolets (PNAS 2026) and peat reefs (Sci Rep, Oct 2026) each revive something audiences already half-know.
+
+### Today's decision
+- One Windsor upload a day and Metricool blocked, so one video can go out. Tar lily (84) goes first: highest score, fully fact-checked, Shorts demand proven (118K Japanese Short), no big English Short yet. Golden Orb (81) is next (developed below).
+- Storegga, Zanclean, U-boat and "most feared water" are geography/history films whose outliers are long-form; our long-form gets almost no distribution (RELATED_VIDEO 1 in 30 days). They are queued as Short-first ideas, not developed today.
+
+### S33 production (84): "They Went Looking for a Shipwreck 2 km Down. It Was Made of Asphalt #shorts"
+- Title changed from round 11's "Sonar Found a Shipwreck…" so it doesn't claim a wreck was found: the target only "suggested a shipwreck".
+- First frame: a sidescan-style illustration (made from a top-down render of the 3D scene, labelled "not the real record") with "ON SONAR: A SHIPWRECK?".
+- Hook (0–2 s): the sonar waterfall drawing the target; VO "Sonar found what looked like a shipwreck, two kilometres down in the Gulf of Mexico."
+- Structure: ≈60 m bracket and "piece 1 / piece 2" → April 2014, NOAA robot, 1,930 m → "within minutes… nobody had built this" → the asphalt flower, layered petals (degassing) → "tar lily", tube worms in a crack → the second half of the "wreck" is another tar lily → "There was never a ship."
+- Claims used are all in the table of 2026-12-31 and re-read today. Nothing about age, petal size or activity.
+
+### Developed concept (81): "A Robot Found a Golden Orb 2 Miles Down. It Was Part of Something Much Bigger #shorts" (vertical 3D Short, ~35 s) — next upload
+- Angle nobody in the Shorts lane uses: show the whole animal. The cameras only ever saw the empty gold base; 3D can put the giant anemone back on top of it (clearly labelled), then take it away again.
+- Thumbnail / first frame: the gold dome with its torn hole in the ROV light, text "WHAT LEFT THIS HERE?".
+- Hook (0–2 s): lamp light finds the gold dome. VO: "Two miles down off Alaska, a robot found a golden orb stuck to a rock. Nobody could say what it was."
+- Structure: 30 Aug 2023, 3,250 m, a little over 10 cm, a hole near its base → guesses (egg case, dead sponge, coral) → collected whole with a suction sampler → first DNA test inconclusive; whole-genome sequencing + stinging cells (spirocysts) → the base (cuticle) of a giant deep-sea anemone, Relicanthus daphneae → 3D: the anemone rebuilt on the orb (polyp ~30 cm across, tentacles up to ~2 m) → the animal itself was gone: died or moved, nobody knows → end: "We found the footprint. Not the animal."
+- Fact-check (primary sources):
+
+| Claim | Source | Status |
+|---|---|---|
+| Found 30 Aug 2023, Dive 07, Seascape Alaska 5 (EX2306), ROV Deep Discoverer from Okeanos Explorer, Gulf of Alaska | NOAA Ocean Exploration (7 Sep 2023); PeerJ 22011 (Auscavitch et al., 24 Dec 2026) | ✔ |
+| Depth 3,250 m (NOAA 2023 said "about 3,300 m") | PeerJ 22011; NOAA release 22 Apr 2026 | ✔ use 3,250 m / "two miles" |
+| Smooth, gold, dome-shaped, a little over 10 cm (4 in), small hole or tear near its base, among white sponges | NOAA 2023 | ✔ |
+| First guesses: dead sponge attachment, coral, egg casing | NOAA 2023; PeerJ ("egg mass to sponge to microbial biofilm") | ✔ |
+| Collected whole with a suction sampler | NOAA 2023; PeerJ | ✔ |
+| Initial DNA barcoding inconclusive; whole-genome sequencing found large amounts of Relicanthus DNA; mitogenomes almost identical to a reference | NOAA release 22 Apr 2026 | ✔ |
+| Spirocyst-type cnidocytes (restricted to Hexacorallia) found | PeerJ 22011 | ✔ |
+| It is a remnant of cuticle/tissue from the base of Relicanthus daphneae, the part attached to the rock | PeerJ 22011; NOAA; Smithsonian Ocean | ✔ |
+| What happened to the anemone is unknown: "It could have died or moved to a new home"; the base "seems to have been left behind" | NOAA release video transcript (22 Apr 2026) | ✔ |
+| Polyp ~0.3 m across; tentacles can be twice as long as the column is wide; column up to 1 m and tentacles ~2 m from in-situ estimates | PeerJ 22011; Daly 2006 via J. Mar. Biol. Assoc. UK (2024) | ✔ use "tentacles up to about two metres" |
+| A similar "orb-like" remnant was collected in 2021 at 2,952 m (Schmidt Ocean Institute, Falkor/SuBastian) | PeerJ 22011 | ✔ (optional line) |
+| Anemones may move and leave trails of cuticle | Sci.News (Apr 2026) | ✘ not primary; leave out |

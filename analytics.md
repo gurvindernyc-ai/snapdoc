@@ -347,3 +347,48 @@ Notes
 - **The S16 sequel did not repeat it.** S29 "The Deepest Shipwreck on Earth" (3D, 49 s) has 144 views in ~38 hours, against S16's 1,014 in ~14 hours. Same slot, same "deepest X on Earth" title and same 3D style. The differences: S29 is 13 s longer, and a WW2 warship is a less surprising object to find deep than a plastic bag. Retention for S29 is not available yet, so this is not settled.
 - S20 (57 s, Ep7 Short) has 25 views in ~14 hours. Ep7 (long-form) has 0 views ~17 hours after release: long-form still gets no distribution (RELATED_VIDEO 1, SUBSCRIBER 4 in 30 days).
 - Search keeps growing: 95 (64 on Dec 29). YT_OTHER_PAGE 80 (42).
+
+## 2027-01-01 (pulled ~13:45 UTC, range last 30 days incl. today)
+
+Channel: HadalStories — subscribers 6 (no change), lifetime views 3,621 (+47 vs Dec 31), video count 25 (Data - Channel). cache_age empty.
+
+| Video | ID | Published (UTC) | Views (Data API) | Likes | Comments | Analytics: views / engaged views / avg view duration / avg % viewed / subs gained / shares (minutes watched) |
+|---|---|---|---|---|---|---|
+| The Deepest Trash on Earth #shorts (S16, 3D) | VMaluCvamhs | 2026-12-27 23:02 | 1,042 | 3 | 0 | 1,036 / 605 / 25.8 s / 68.3% / 0 / 0 (260 min) |
+| The Navy Heard a "Sea Monster" #shorts (S6) | cXAMyV156V8 | 2026-12-24 17:07 | 496 | 6 | 0 | 496 / 205 / 17.9 s / 72.2% / 3 / 0 (61 min) |
+| A Dinosaur-Age Lineage, Alive 10 km Down #shorts | -CvprxTMfxQ | 2026-12-21 23:05 | 432 | 2 | 0 | 432 / 180 / 15.3 s / 62.3% / 1 / 0 (46 min) |
+| Life That Doesn't Need Sunlight #shorts (S7) | -JtSsrKlK5M | 2026-12-25 17:08 | 361 | 1 | 0 | 361 / 155 / 14.3 s / 62.6% / 0 / 0 (37 min) |
+| Life Found 9.5 km Down #shorts (S9) | jaXPJPUiI8c | 2026-12-27 17:05 | 215 | 0 | 0 | 215 / 64 / 15.9 s / 59.6% / 0 / 0 (17 min) |
+| Life Found 9.5 km Down (3D Reconstruction) #shorts (S14) | TnushJVC31k | 2026-12-24 23:04 | 186 | 2 | 0 | 186 / 82 / 163.9 s / 370.3% / 0 / 0 (224 min) |
+| The Deepest Shipwreck on Earth #shorts (S29, 3D) | 9oGfnshsj4E | 2026-12-29 23:00 | 154 | 0 | 0 | 71 / 41 / 30.7 s / 63.4% / 0 / 0 (21 min) |
+| The Ocean's "Bloop" Mystery, Solved #shorts | tAAzpXzfeL4 | 2026-12-21 17:13 | 144 | 1 | 0 | 142 / 48 / 20 s / 82.9% / 0 / 0 (16 min) |
+| We've Seen Under 0.001% of the Deep Seafloor #shorts | dQybxwQAQ0k | 2026-12-22 23:05 | 96 | 1 | 0 | 96 / 26 / 25.4 s / 141.7% / 0 / 0 (11 min) |
+| Mount Everest Fits Inside This Trench #shorts | pjJ9E2LjUhg | 2026-12-19 23:04 | 88 | 2 | 0 | 88 / 24 / 15 s / 91.0% / 0 / 0 (6 min) |
+| We Know Mars Better Than Our Own Seafloor #shorts | SiScW8CJ_8E | 2026-12-20 17:04 | 70 | 2 | 0 | 70 / 24 / 12.5 s / 76.5% / 0 / 0 (5 min) |
+| Oxygen Made in Total Darkness? #shorts (S15, 3D) | v_rdCpgqAao | 2026-12-25 23:04 | 64 | 0 | 0 | 64 / 25 / 33.6 s / 81.1% / 0 / 0 (14 min) |
+| "Rock Feathers" 10 km Deep #shorts (S10) | vt8rFiD6aA0 | 2026-12-28 17:12 | 59 | 1 | 0 | 50 / 23 / 83.5 s / 371.5% / 0 / 0 (32 min) |
+| 3 in 4 of These Animals Make Their Own Light #shorts | LxAf1zZ3Qkk | 2026-12-22 17:10 | 51 | 0 | 0 | 51 / 10 / 12 s / 51.6% / 0 / 0 (2 min) |
+| 2019 Was 8 Years Ago. Why Does Time Speed Up? #shorts | atAseKIpdSg | 2026-12-20 15:05 | 40 | 1 | 0 | 40 / 19 / 18.9 s / 42.8% / 0 / 0 (6 min) |
+| Saved by an Underwater Sound #shorts (S8) | JCevIeoZPMg | 2026-12-26 17:08 | 34 | 0 | 0 | 34 / 14 / 8.6 s / 65.1% / 0 / 0 (2 min) |
+| No Sunlight. Still Alive. #shorts | -Y3VZSnj8BA | 2026-12-20 23:03 | 31 | 2 | 0 | 31 / 12 / 0 s / 40.8% / 0 / 0 (0 min) |
+| The Loudest Animal on Earth Speaks Through Its Nose #shorts (S20) | 7wTmixK5Vag | 2026-12-30 23:00 | 30 | 1 | 0 | not available yet |
+| We Drained the Black Sea (Ep6, 4:31) | QbtWl-ecH8c | 2026-12-22 20:05 | 15 | 0 | 0 | 15 / 6 / 30 s / 15.4% / 0 / 0 (3 min) |
+| What Lives 11 km Under the Ocean? \| The Deep (Documentary) | vb_S-V32k0o | 2026-12-19 17:00 | 7 | 2 | 0 | 7 / 6 / 0 s / 9.9% / 0 / 0 (0 min) |
+| How Ice Carved a 1,300-Metre-Deep Valley \| Fjords Explained | slWJfFmmCAQ | 2026-12-21 07:05 | 6 | 0 | 0 | 5 / 4 / 30 s / 118.2% / 0 / 0 (2 min) |
+| The Ocean's Secret Sound Highway (Ep2) | UTn71mtnzQc | 2026-12-23 17:00 | 1 | 1 | 0 | 1 / 1 / 60 s / 39.6% / 0 / 0 (1 min) |
+| We Found Life at the Bottom of the World (Ep3, 3:08) | SxADFeGHuvI | 2026-12-26 20:02 | 1 | 0 | 0 | 1 / 1 / 60 s / 61.5% / 0 / 0 (1 min) |
+| This Sound Was Heard 12,000 km Away #shorts (S3) | ZhIqYYMrODE | 2026-12-23 23:05 | 1 | 0 | 0 | 1 / 0 / not available / not available / 0 / 0 (0 min) |
+| Why Is There a Car 5 km Under the Pacific? #shorts (S32, private until Jan 1 23:00 UTC) | GsdENx71efU | uploaded 2026-12-31 14:32 | 0 | 0 | 0 | not available yet |
+| The Loudest Animal on Earth Hunts in Total Darkness (Ep7, 3:48) | E3QOXgBoAlE | 2026-12-30 20:00 | 0 | 0 | 0 | not available yet |
+
+Traffic source (analytics, all videos): SHORTS 3,291, YT_SEARCH 101, YT_OTHER_PAGE 80, YT_CHANNEL 13, SUBSCRIBER 4, PLAYLIST 2, EXT_URL 2, RELATED_VIDEO 1, NO_LINK_OTHER 0 (total 3,494; Shorts feed 94.2%).
+Impressions and click-through rate: not available through this tool.
+Comments: the Comments table returned no rows for the last 30 days, so there was nothing to reply to.
+Metricool schedule: S21 "Why Sperm Whales Don't Stun Their Prey" (479259160, Dec 31 12:00 ET) is ERROR, "You have reached your Metricool account limit." (as expected). S27 (488211159, Jan 1 12:00 ET) and the 14 other January posts are PENDING; at the time of the pull it was ~08:45 ET, so whether the limit reset on Jan 1 cannot be known yet. S20's Metricool copy (494118322) is still a draft.
+
+Notes
+- **S29 retention is in: 63.4% average viewed (30.7 s), 41 engaged views from 71 analytics views.** So the Shorts feed did not bury it for poor holding; it held about as well as S7/S9 (60–63%) but below S16 (68.3%) and S6 (72.2%). It simply got far fewer impressions in its test (impressions are not available to confirm). Data API count 154 vs 71 in analytics: analytics lags by a day or more.
+- No Short broke out this week. Daily channel growth is slowing: +47 lifetime views since Dec 31 (+199 over the two days before).
+- S20 (Ep7 Short, 57 s): 30 views in ~38 h. Ep7 long-form: still 0 views.
+- Search keeps growing slowly: 101 (95 on Dec 31, 64 on Dec 29).
+- S10 "Rock Feathers": 371.5% viewed on 50 analytics views: replays on a tiny sample.
